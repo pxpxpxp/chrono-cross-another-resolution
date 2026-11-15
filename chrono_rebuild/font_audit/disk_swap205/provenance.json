@@ -1,0 +1,13 @@
+{
+  "files": {
+    "chrono_rebuild/tools/baseline.c": "a2a02a1830b8727b4ef5387a2252aa64cb1a2a0cb33398d021b895eeb9851f32",
+    "chrono_rebuild/tools/baseline_disk_swap.c": "9de9a32521f627a98aa5030c8fafd52e4cc6520b8087fd5d229bbc91361c9241",
+    "chrono_rebuild/font_audit/disk_swap205/swap.h": "f1629420620739fd24734454accf4a908a16c6c1218c5c027ed30210c6300143",
+    "chrono_private/baseline_disk_swap205": "7455ae2463aa54431038f218ef8c64a195a73773c35d210b9880239908d0e990",
+    "chrono_rebuild/emulator/frontend/libretro.c": "9ec009755b889305c31c08bd785c3e46bb03a483ba82dcff35ee614cd36fcf01"
+  },
+  "build": "cc -O2 -Ichrono_rebuild/emulator/deps/libretro-common/include chrono_rebuild/tools/baseline_disk_swap.c -ldl -lm -o chrono_private/baseline_disk_swap205",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "emulator_run": false,
+  "tests": "ASan/UBSan stub callbacks only, leak detector disabled for environment"
+}

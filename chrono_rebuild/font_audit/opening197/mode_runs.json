@@ -1,0 +1,300 @@
+{
+  "scope": "All diagnostic GP1(08) submissions in these retained runs. Does not detect unlogged emulator/hardware events; initialization excluded by exacttuple; state replay noted viaPC. No equivalence betweenwritecounts andframecounts.",
+  "runs": [
+    {
+      "run": "module195_continue_open197",
+      "log_sha256": "64e520585befd300d9767e6ebc3e37bdbcc613eb6e75a09ff1eddc6bb832ef68",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 249,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 401,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000003",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "module195_continue_cancel_newgame197",
+      "log_sha256": "2404cdf4190ac3385a1cc673f9ff8412eddf3eda9ac5e17df690d339f196643c",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000003",
+          "submissions": 1,
+          "first_pc": "80000080",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "module195_newgame_prompt",
+      "log_sha256": "61ace52706a08d20f8f953fb5c30dbf25ba063d2ec73edbf103c7a5346e37207",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 249,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 401,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000003",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "module195_default_name",
+      "log_sha256": "5a72b3e802e44cf4c6656fb19e7413da18cf5fb13ffd54b03beb74e37266cfb7",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000003",
+          "submissions": 1,
+          "first_pc": "80000080",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 61,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000002",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 77,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 418,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "module195_attract",
+      "log_sha256": "c5e30a0c652024ae31fae339ec448e6a21de6a78c1a66dd38d4d9d712157a7b7",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 2277,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 3063,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "module195_soft_reset_verified",
+      "log_sha256": "f1c3abede2b55260333bb85c1bae4a067ae90c3735bf9615ff626f49f064932c",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000001",
+          "submissions": 62,
+          "first_pc": "80000080",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 1247,
+          "first_pc": "800100a8",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "original195_attract_retry",
+      "log_sha256": "ec2d6c0b93baf3e93e06ed8cd4c994462b1e4b732c9d9b5df1ea793db8439600",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 2277,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 3064,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        }
+      ],
+      "any_interlace": false
+    },
+    {
+      "run": "original197_continue_open",
+      "log_sha256": "09b3c0ac4299848e551ee9d8b7cb20717131b4ecc00490286649bb8ed6e4b500",
+      "boot_init_excluded": 1,
+      "mode_runs": [
+        {
+          "mode": "08000000",
+          "submissions": 1,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 127,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000011",
+          "submissions": 249,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000001",
+          "submissions": 401,
+          "first_pc": "80013c44",
+          "interlace_bit": false,
+          "vertical_high_bit": false
+        },
+        {
+          "mode": "08000027",
+          "submissions": 1,
+          "first_pc": "80013c44",
+          "interlace_bit": true,
+          "vertical_high_bit": true
+        }
+      ],
+      "any_interlace": true
+    }
+  ]
+}

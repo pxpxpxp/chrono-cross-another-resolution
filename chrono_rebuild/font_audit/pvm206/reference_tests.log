@@ -1,0 +1,1 @@
+PASS reference synthetic SourceRead/TargetRead/SourceCopy; wrong hashes, CRC, truncation, bounds, TargetCopy and trailing command reject

@@ -1,0 +1,136 @@
+{
+  "complete_marker_present": true,
+  "declared_restore": true,
+  "restore_sequence_matched": true,
+  "records": 608,
+  "malformed_lines": [],
+  "exact_initial_sequence_verified": true,
+  "classes": {
+    "verified_initial_core_sequence": {
+      "writes": {
+        "0": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "value_changes": {
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "resets": 1
+    },
+    "declared_gpu_freeze_restore_sequence": {
+      "writes": {
+        "8": 1,
+        "7": 1,
+        "5": 1
+      },
+      "value_changes": {
+        "8": 1,
+        "7": 1,
+        "5": 1
+      },
+      "resets": 0
+    },
+    "guarded_game_writer": {
+      "writes": {
+        "5": 601
+      },
+      "value_changes": {
+        "5": 0
+      },
+      "resets": 0
+    }
+  },
+  "ranges": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "start": 16,
+      "end": 255,
+      "span": 239,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "declared_gpu_freeze_restore_sequence",
+      "start": 26,
+      "end": 242,
+      "span": 216,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 16000,
+      "last_frame": 16000
+    }
+  ],
+  "origins": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "x": 0,
+      "y": 2,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "declared_gpu_freeze_restore_sequence",
+      "x": 0,
+      "y": 0,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 16000,
+      "last_frame": 16000
+    },
+    {
+      "classification": "guarded_game_writer",
+      "x": 0,
+      "y": 0,
+      "writes": 601,
+      "changed_writes": 0,
+      "first_frame": 16000,
+      "last_frame": 16600
+    }
+  ],
+  "modes": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "raw": 134217767,
+      "pal": false,
+      "rgb24": false,
+      "interlace": true,
+      "vertical_resolution_bit": true,
+      "horizontal_code": 3,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "declared_gpu_freeze_restore_sequence",
+      "raw": 134217731,
+      "pal": false,
+      "rgb24": false,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 3,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 16000,
+      "last_frame": 16000
+    }
+  ],
+  "anomalies": [],
+  "limits": [
+    "Value change is relative to logged pre-write GPU register, not simply prior line.",
+    "Reset effects are reported separately; this log omits other commands and guest execution.",
+    "GPU frame counter is not necessarily harness frame. Range >240 is a diagnostic flag, not authorization to clamp.",
+    "Only exact first four initial records are excluded from game-request checks; other PC0 contexts remain visible."
+  ],
+  "restore_provenance": {
+    "state": "chrono_private/states/module195_save200_coldyes.state",
+    "sha256": "026b857c3ce83fe2a8b3c5be9cb93219fad7e5719284be8e3f9ec684d0d36aa4"
+  }
+}

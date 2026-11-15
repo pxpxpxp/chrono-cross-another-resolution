@@ -1,0 +1,24 @@
+[
+  {
+    "source_sha256": "01a0716ed46b6bce7717be1f9220f9bf323cee52404c9cd7fd4ef747d41a98da",
+    "target_sha256": "0e41b04394dc211f20908d79a9536d12d48c3d6a175096ac91529b651394cd6e",
+    "target_bytes": 736674624,
+    "patch_bytes": 2413959,
+    "source_crc32": 2692257996,
+    "target_crc32": 2237740656,
+    "patch_crc32": 615038934,
+    "streamed_roundtrip": true,
+    "literal_bytes": 469763
+  },
+  {
+    "source_sha256": "e01c2367204f4d60a92011d4314ddad8db166f9211bdabb16cbf22d33e577899",
+    "target_sha256": "e6d84ccc62d505fea598d4fcdbc491eb69298215c4545fae2e6a2d686512a4aa",
+    "target_bytes": 741820800,
+    "patch_bytes": 2428820,
+    "source_crc32": 3354831731,
+    "target_crc32": 678268114,
+    "patch_crc32": 1938332342,
+    "streamed_roundtrip": true,
+    "literal_bytes": 469630
+  }
+]

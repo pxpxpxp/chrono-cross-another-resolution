@@ -1,0 +1,21 @@
+DISKSWAP registered standard interface
+DISKSWAP frame=10 eject ok index=0 count=1
+DISKSWAP frame=11 replace ok path=synthetic
+DISKSWAP frame=11 index ok index=0
+DISKSWAP frame=70 close ok; native game outcome pending
+DISKSWAP registered standard interface
+DISKSWAP registered standard interface
+DISKSWAP registered standard interface
+DISKSWAP registered standard interface
+DISKSWAP registered standard interface
+DISKSWAP frame=10 eject ok index=0 count=1
+DISKSWAP registered standard interface
+DISKSWAP frame=10 eject ok index=0 count=1
+DISKSWAP frame=11 replace ok path=synthetic
+DISKSWAP registered standard interface
+DISKSWAP frame=10 eject ok index=0 count=1
+DISKSWAP frame=11 replace ok path=synthetic
+DISKSWAP frame=11 index ok index=0
+DISKSWAP registered standard interface
+DISKSWAP frame=10 eject ok index=0 count=1
+PASS standard callback sequence + 12 failure/configuration cases; no emulator

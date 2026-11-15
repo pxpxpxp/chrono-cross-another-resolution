@@ -1,0 +1,7 @@
+  /* Diagnostic only: raw command before optional transforms or duplicate elision. */
+  if ((cmd == 0 || cmd == 5 || cmd == 7 || cmd == 8) && getenv("CC_VIDEO_RANGE_TRACE")) {
+    unsigned vf = gpu.state.frame_count ? *gpu.state.frame_count : 0;
+    fprintf(stderr, "CC_VIDEO_RANGE frame=%u cmd=%02x raw=%08x pc=%08x ra=%08x prev05=%08x prev07=%08x prev08=%08x status=%08x\n",
+      vf, cmd, data, psxRegs.pc, psxRegs.GPR.n.ra,
+      gpu.regs[5], gpu.regs[7], gpu.regs[8], gpu.status);
+  }

@@ -1,0 +1,4 @@
+# Candidate195 card error recovery
+Cold uninterrupted9501-frame run: openingContinue→slot2→NO MEMORY CARD FOUND IN MEMORY CARD SLOT2→automaticreturn→upselectslot1→confirmrecords→nativecardload→worldmap. Errorframe4800 andfinalworldmapvisuallyinspected. Residentstartup+guardidentitiesintact; allretainednonbootmodewritesprogressive. No cardwrites requested. Existingdisposablecardinputonly.
+Earlier resumedstateprobesnamedslot2_empty/slot1_return did notestablishintendedscreen coverage: theirfinalcapturesremainedselection orVibration. Do notinfercoveragefromfilenames. slot2_late/cold errorwastransient; capturedintermediateframeprovedit, notfinalselectorimage. Onlyuninterruptedcold recoverycounted ascompleteflow.
+Typography remainsincomplete. Titlecollector/refactor198 is source-only andnotinstalled.

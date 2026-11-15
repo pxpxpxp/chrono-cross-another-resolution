@@ -1,0 +1,16 @@
+sizes ms152 shared336 tail9432
+root80083784 mask17 wide1 grid1
+STR. label258 value299 y63
+ACC. label384 value425 y63
+MAG. label258 value302 y80
+RES. label384 value425 y80
+AGL. label258 value299 y97
+M.RES. label384 value445 y97
+root8007f6f4 mask17 wide1 grid1
+STR. label258 value299 y63
+ACC. label384 value425 y63
+MAG. label258 value302 y80
+RES. label384 value425 y80
+AGL. label258 value299 y97
+M.RES. label384 value445 y97
+actual RAM plans accepted with explicit SYNTHETIC full-screen clip; NOT inherited clip proof

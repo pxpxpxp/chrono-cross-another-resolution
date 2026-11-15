@@ -1,0 +1,294 @@
+{
+  "snapshots_scanned": 179,
+  "results": [
+    {
+      "snapshot": "module161_newgame_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    },
+    {
+      "snapshot": "module166_default_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    },
+    {
+      "snapshot": "module166_fireball_purchase.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module166_shop_buy.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module166_shop_exited.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module166_shop_list.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module166_shop_purchased.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module166_shop_quantity.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_clean_default_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    },
+    {
+      "snapshot": "module192_default_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    },
+    {
+      "snapshot": "module192_fireball_purchase.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_shop_buy.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_shop_exited.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_shop_list.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_shop_purchased.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module192_shop_quantity.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_default_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    },
+    {
+      "snapshot": "module195_fireball_purchase.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_shop_buy.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_shop_exited.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_shop_list.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_shop_purchased.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "module195_shop_quantity.ram",
+      "root": 226,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 56664
+    },
+    {
+      "snapshot": "original165_default_name.ram",
+      "root": 38,
+      "base": "0x801d2800",
+      "exact48byte_anchors": [
+        "0x200",
+        "0x300",
+        "0x500"
+      ],
+      "whole_root_exact": false,
+      "root_bytes": 15512
+    }
+  ],
+  "limits": "Multiple byte anchors establish loaded code identity, not execution of every branch. Patched or relocated anchors may be missed."
+}

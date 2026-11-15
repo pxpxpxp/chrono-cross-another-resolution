@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    ".font": {
+      "start": "0x801f4f10",
+      "size": 737,
+      "end": "0x801f51f1"
+    },
+    ".text": {
+      "start": "0x801f5340",
+      "size": 3144,
+      "end": "0x801f5f88"
+    },
+    ".data": {
+      "start": "0x801f5f90",
+      "size": 0,
+      "end": "0x801f5f90"
+    },
+    ".got": {
+      "start": "0x801f5f90",
+      "size": 8,
+      "end": "0x801f5f98"
+    },
+    ".bss": {
+      "start": "0x801f5fa0",
+      "size": 0,
+      "end": "0x801f5fa0"
+    }
+  },
+  "candidate": {
+    ".font": {
+      "start": "0x801f4f10",
+      "size": 693,
+      "end": "0x801f51c5"
+    },
+    ".text": {
+      "start": "0x801f5340",
+      "size": 3144,
+      "end": "0x801f5f88"
+    },
+    ".data": {
+      "start": "0x801f5f90",
+      "size": 0,
+      "end": "0x801f5f90"
+    },
+    ".got": {
+      "start": "0x801f5f90",
+      "size": 8,
+      "end": "0x801f5f98"
+    },
+    ".bss": {
+      "start": "0x801f5fa0",
+      "size": 0,
+      "end": "0x801f5fa0"
+    }
+  }
+}

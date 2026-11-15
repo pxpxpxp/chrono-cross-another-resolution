@@ -1,0 +1,26 @@
+{
+  "independent_reference_decode": true,
+  "source_sha256": "01a0716ed46b6bce7717be1f9220f9bf323cee52404c9cd7fd4ef747d41a98da",
+  "target_sha256": "0e41b04394dc211f20908d79a9536d12d48c3d6a175096ac91529b651394cd6e",
+  "patch_sha256": "f1990dff0895a05bc594fdb186504e1ab4c818c62538d3ae7d28241fe6792a71",
+  "source_crc32": "a07898cc",
+  "target_crc32": "85613670",
+  "patch_crc32": "24a8bfd6",
+  "source_bytes": 736651104,
+  "target_bytes": 736674624,
+  "patch_bytes": 2413959,
+  "command_counts": [
+    21706,
+    337084,
+    628534,
+    0
+  ],
+  "bytes_by_mode": [
+    3004536,
+    469763,
+    733200325,
+    0
+  ],
+  "target_disc_written": false,
+  "limitations": "Reference covers emitted SourceRead/TargetRead/SourceCopy; rejects TargetCopy. This validates patch format/content, not hardware behavior or release approval."
+}

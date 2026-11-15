@@ -16,8 +16,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2803,
-      "sha256": "b83c58b247ec586fa181ac803a253acbcee707ce4fd9ce0a7329a3da8fdfe1e6"
+      "bytes": 3186,
+      "sha256": "573ae47f91d4f5605a17a3c46106ae4d7a010837c03c5cd31f843eca0ec8b93c"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -28,6 +28,26 @@
       "path": "archive/development-source-history.tar.gz",
       "bytes": 4416681,
       "sha256": "edabaae950e7f2c7c329e16f989e98d1237828e552109b75c199b7d3e0c342a7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/battle201/REVIEW.md",
+      "bytes": 659,
+      "sha256": "d27c1ea79f7e5da93bf3342f75bbe0d20003f7ec3f565548c6b44b1e57f21c91"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/battle201/defend.txt",
+      "bytes": 27,
+      "sha256": "55d02ab68a4f08ca2235f4a71f366011db039faf9d9f830ad30b80b1824d87f6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/battle201/defend24.txt",
+      "bytes": 756,
+      "sha256": "54b3e777a9c4090bd268b81f000e903e86f2356e413d6d1ecf65374d601f84dd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/battle201/defend80.txt",
+      "bytes": 2604,
+      "sha256": "a1f53d1d04e5b28b026d8b845b7c39e66de22a6a110c5a9cffe767fca5babcf7"
     },
     {
       "path": "chrono_rebuild/font_audit/candidate128/menu_transform.h",
@@ -68,6 +88,331 @@
       "path": "chrono_rebuild/font_audit/capacity183/verify_pixels.py",
       "bytes": 732,
       "sha256": "d81e5cd8dc647dbd602ef818aebedf7293209a298b99cd95c84d20618137f5cd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc1_video199/REVIEW.md",
+      "bytes": 3293,
+      "sha256": "f620c0261d16a00f7145b29c258dd2afd7585c17c90945d075fbd68fdd7e1c87"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc1_video199/results.json",
+      "bytes": 2093,
+      "sha256": "1725a095cb6e5edc431957a7f1b5cb00c1712bc6a1130bcd20101748aa529bcf"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc1_video199/scan.py",
+      "bytes": 3687,
+      "sha256": "fe8c1998521602d413bcdf7a70362bf4653138541abe03efa98038f7bde0e92e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/REVIEW.md",
+      "bytes": 3757,
+      "sha256": "dd682d03985b4499c1afcb25468fe931516e3f694e905466d4e0979b5f22dc66"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/RUNTIME_REVIEW.md",
+      "bytes": 1705,
+      "sha256": "08b471874a8dc34f7ab89b32ead87adeebad1dacbb1217cbb23850488ae63785"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/archive_manifest.json",
+      "bytes": 303,
+      "sha256": "81376df13425476e3bc8cdc16706c6282ff71efd717c21065123145cb160e1eb"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/build_guard.py",
+      "bytes": 2766,
+      "sha256": "38c4bcb4e92ee473571ff26b7f80c5be23a01a4d2d759c406b8164f518928baf"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/calls.json",
+      "bytes": 6392,
+      "sha256": "ff6498b78ba3478d8352c0b0e58c7dccc7e17adc8b2c621f0e8e60b56741cd1e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/calls_disc2.py",
+      "bytes": 1598,
+      "sha256": "5f3e2624db5cbe4e881a52e962e4adb45d23e4dbeb19d6d180021eacc63f3e29"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/calls_summary.txt",
+      "bytes": 1516,
+      "sha256": "f13e94083f853ddd1d6031a290fb69ffe88afa5b1a8e938149770b2aab8b52af"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/cold_results.json",
+      "bytes": 8687,
+      "sha256": "dac794abb2f8876e26b759048238707ad43266eeae6bfdb55eab68f429239f2c"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/compare_overlays.py",
+      "bytes": 1784,
+      "sha256": "d56478fc630101d2190754504637bdfe576d4ea0dd0a01f23e8833888d14b4bc"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/constructors.json",
+      "bytes": 19209,
+      "sha256": "0cacab3b7ed4eee03a01e02007ee2508fce45e984bae2d411fe2421e8d1f1408"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/constructors_disc2.py",
+      "bytes": 1612,
+      "sha256": "bd1a9479286096c05afc270f04588fae00247d12b5f427d1010a4dc8bfbd5966"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/constructors_summary.txt",
+      "bytes": 8070,
+      "sha256": "91e4423614ee0e83f83889b380dd62eb618f69c12b3c38eed0a51514f62067d3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/extract.py",
+      "bytes": 2061,
+      "sha256": "01b7ba733b12e7d290c9c9d28d5ddb559b3203b4325b823676b3906f6be68e63"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/guard_disc_report.json",
+      "bytes": 469,
+      "sha256": "d2c9b0b571883fac270591e9e1e6db7216a89d28a33ff3660ed65578d1e59595"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/guard_manifest.json",
+      "bytes": 469,
+      "sha256": "d2c9b0b571883fac270591e9e1e6db7216a89d28a33ff3660ed65578d1e59595"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/identity.json",
+      "bytes": 778,
+      "sha256": "38ec6b45bd49c21d21e36b840a70b1fa7ab496deed0d2a686cd5a335ea156bdc"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/identity.py",
+      "bytes": 1210,
+      "sha256": "446b2ea211bd0a2ebddc65cffd6b770e76ae91a7d9e655a6a9729cda3d77a5ab"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/open_results.json",
+      "bytes": 9863,
+      "sha256": "64d1f08290b741d78661152b030e06ab97fd0b16d27b731a36e642f43e84b1f7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/overlay_comparison.json",
+      "bytes": 6994,
+      "sha256": "e97d14c758149bb215420188ecfa98aa4dc14a7da415f5333ae34c2f15402ca7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/path_comparison.json",
+      "bytes": 285,
+      "sha256": "0fe8e063a1a3d1db5a865c484cd5fe6450c6bd1f8cc50adb9918a50812b23253"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/replay_open.py",
+      "bytes": 1011,
+      "sha256": "7971552b18e570b5bdd1d3d0ecc1dfe997fd0e8b56c92d4f6adada3c164f0c09"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/results.json",
+      "bytes": 2093,
+      "sha256": "8d16f3cd5af0659eef7dcf80df618fa922a23f9f9a65c57eaf0ee8e85f152f96"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_203/writer_scan.py",
+      "bytes": 3683,
+      "sha256": "6502221b5047b22f0457f87cf2e425e2e4d5d1c433718c2aa3ee79882ba2e52d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/REVIEW.md",
+      "bytes": 3914,
+      "sha256": "e80deba22a6d6b9e3d3a7a4a953df17ef177f21f3b00bc42c8195ca9969e1819"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/RUNTIME_REVIEW.md",
+      "bytes": 1513,
+      "sha256": "40fd226ffa431d25005d68b5b148d54e8250dcbca236e4797cbf178ab038e7f3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/build.json",
+      "bytes": 862,
+      "sha256": "5725c4352d637ca491033447319c5556684959ec04765d07ef746e1e5a21f114"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/changed_roots.json",
+      "bytes": 5468,
+      "sha256": "36f4c6b0c6bf8c310b9af38b022dcdf537849a9211bdaf26b334d87a820d741f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/compare_changes.py",
+      "bytes": 1967,
+      "sha256": "50a9ccf686a359ebe764390cd7ecc9ee2c3327946b424a34f59c31e880a2790b"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/independent_readback.json",
+      "bytes": 783,
+      "sha256": "82c45d17ad5c0bea20d37446dc4886fc68d455ceaf719dc8d1b3dfb0413c6c45"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/load_pixels.json",
+      "bytes": 229,
+      "sha256": "0a29d7bb1579a6dc9e8cf5fae9c43e1b339d3128b08040f506351fb3210b2e55"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/newgame.txt",
+      "bytes": 99,
+      "sha256": "78c55054867c7061b3176452fad1a10c3844fc74abd3556ab11af9598f024d7a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/open_results.json",
+      "bytes": 4310,
+      "sha256": "59eb332c17e1d73237af8903603884f9b18fe1ee0d22cea1de7886fd4108954a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/plan.json",
+      "bytes": 747,
+      "sha256": "e6ec76dbf01f301f3531f711998b7cb7b429651f068c7613293d9e9edcdd4c98"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/port.py",
+      "bytes": 5614,
+      "sha256": "38d0337e17b94c1ec51e6c3b63dfb1fec0901310a395a9cbc578c4da844dd8f1"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/replay_load.py",
+      "bytes": 1009,
+      "sha256": "7409addd2cb496b8bab69d90a97df48c99edfe2a17af11c656184656f8ff03fd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/replay_newgame.py",
+      "bytes": 1009,
+      "sha256": "b7d92c5072bdad874edff6227ee969a80b31a8bd0b87a310ecfca2e342ad8d88"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/replay_open.py",
+      "bytes": 950,
+      "sha256": "f8017e4a1e3a8103e762eea0a219444398bf1a50c6cedb1ab883e661c2726007"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/runtime_audit.py",
+      "bytes": 1260,
+      "sha256": "34922b01daa3ce6eddb35cd87212b587d289534a773598fc7c7ae27226b5355a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/runtime_results.json",
+      "bytes": 14432,
+      "sha256": "1c56c3bcee5aa9bd51880d97d5dd24bd22ce7eee56f77afc5f5ef8101f810294"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_204/verify_output.py",
+      "bytes": 3261,
+      "sha256": "8bee325815adf5349796af25a87cea8e402fe30ede5ff58f8f028c741387e6c4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_attract207/REVIEW.md",
+      "bytes": 939,
+      "sha256": "2f4b5fe480e3877cd40d78dbe05678ff7b5e03c3359a496e8bf02f444e34a9c8"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_attract207/audit.py",
+      "bytes": 1211,
+      "sha256": "5311bff260a5773289fb5f4ab8b1d5c1101c5ab0690218173af6229df36a91b6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_attract207/replay.py",
+      "bytes": 999,
+      "sha256": "7fc388dd3d6b6e243d5dba1a0d87806ef67663a232156b9b75f8a7d9330179a3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disc2_attract207/results.json",
+      "bytes": 8854,
+      "sha256": "98e91179d04370cdaf60c8e146958d0d2bed84c977a2df8331c0816de6011751"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/README.md",
+      "bytes": 3539,
+      "sha256": "f8f6dfe09b1f213f80f2c0955e3027cae10a4bace34d9077ca29c319a6119a1a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/RUNTIME_REVIEW.md",
+      "bytes": 2219,
+      "sha256": "57e3cce870ad1276246c2c3f97b5dbe8fefffeeec23b82e0bc954cdf0ab52dc4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/helper_identity.json",
+      "bytes": 446,
+      "sha256": "ed7ab9855d381bca96f6f8ea35eb29199e03b493df06dd14090b5f3a8732b844"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/menu_controls.txt",
+      "bytes": 91,
+      "sha256": "c303cd017c6e2c8df98bccf3611998278c0baa950dfe4426eb7207a439bdf467"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/menu_runs.json",
+      "bytes": 207,
+      "sha256": "7bc150d12923a5abfa084fc8b86ee951d96e71b15cbad43cfbdf034a48d71912"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/menu_runtime_results.json",
+      "bytes": 4676,
+      "sha256": "f2e48dc0babc0fc9dcb0e5c1ea44fba427826fe6ce34cddbc843f3253f303a8e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/provenance.json",
+      "bytes": 919,
+      "sha256": "3b000c4886315536b9e666bd155fa48a2e16abda18c1331308b0d5cecce5635f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/replay.py",
+      "bytes": 1396,
+      "sha256": "90468ecec3132fd095893ec8b7170efce951b4119ef6f983600146031a30d1da"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/replay_menus.py",
+      "bytes": 1295,
+      "sha256": "61bccb59cf466cefc76fbf52e181f79d1b295f51cb7817d9a4fd71eb43ec8544"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/replay_reset.py",
+      "bytes": 1297,
+      "sha256": "fa32da120e16fd3ea9048d31d115438f9b15b3311539bd330677b37bfde6daac"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/reset_controls.txt",
+      "bytes": 189,
+      "sha256": "060f9ea5ecdaaf2ce0e8aa9f53c1fc0a6df187d17ca08a8d3c8c8751fdbaa85f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/reset_runs.json",
+      "bytes": 207,
+      "sha256": "87ab83187d389cf30283732ee49ce628a4bd2ffd99c43a6cbdbf57ad9f4be8ef"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/reset_runtime_results.json",
+      "bytes": 4683,
+      "sha256": "d689ede6ad643167cfa1c68171129f49504ff0de9e159120a379f3ecd67e2794"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/runs.json",
+      "bytes": 460,
+      "sha256": "f7b220846ec08fe7784ae752d922afd58ab6ff0af54aaefcf4dcb434221d91a0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/runtime_results.json",
+      "bytes": 4362,
+      "sha256": "84f5b6f80da0bdcba080fd5a79591f86b38249eb410217bd6f8c8d0388281cc8"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/swap.h",
+      "bytes": 2349,
+      "sha256": "f1629420620739fd24734454accf4a908a16c6c1218c5c027ed30210c6300143"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/test_swap.c",
+      "bytes": 1986,
+      "sha256": "ede514933f8909e5f7044fb9a4590903e7f02bbd6c9fdcb0b83cd5878c054ed4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/disk_swap205/tests.log",
+      "bytes": 902,
+      "sha256": "a38b5c37cc5f2025fb81e52f8432313e49e638456a11db2fcdfe3aa9d2544d3f"
     },
     {
       "path": "chrono_rebuild/font_audit/integration186/STATUS.md",
@@ -725,6 +1070,221 @@
       "sha256": "0a3206164eb6f0de09c71aa738917174a21a638cd22ea7fb2bd95ee8e5b55cdb"
     },
     {
+      "path": "chrono_rebuild/font_audit/lifecycle199/REVIEW.md",
+      "bytes": 821,
+      "sha256": "9303d7d50dcb5ced1d81278ed9cc37df95fc917523191cca9b362383822216a3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/confirm_slot1.txt",
+      "bytes": 19,
+      "sha256": "c1b5f20fb979e173d4df25711a5ea80a6b7c63bc25bffe023c4d7d7ab55ca0bd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/replay.py",
+      "bytes": 630,
+      "sha256": "dc12681c2170b34930681e4d91a9dd72c3fc6400d1e9e0db4604c4b28436fb61"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/slot1_back.txt",
+      "bytes": 26,
+      "sha256": "4a22f18487b6f8b3f9f01b4ac71fe3f27e189eaa027f53eb21e1685981315238"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/slot2.txt",
+      "bytes": 17,
+      "sha256": "bc7a4e2d8470c1b5e2700f8c1fc651a2e0d8191896e65890ac5870021e1cbbed"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/slot2_cold.txt",
+      "bytes": 69,
+      "sha256": "13296ad89d4b94f434510f66823f494b5c72ee9a8cbe2ec6b050f85ec78479a3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/slot2_late.txt",
+      "bytes": 18,
+      "sha256": "3e836188e891a1bbd5dd56ed9e53571feeb4a9890e3d6a684fc0f47c5e7e77f3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/lifecycle199/slot2_then_slot1_cold.txt",
+      "bytes": 99,
+      "sha256": "8a9efa8a5484fc7c6f189d5978bb8b12d09bb6741d0f0e80419c64e06b367902"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/README.md",
+      "bytes": 4604,
+      "sha256": "56afd6c984bbe42aae1b1cbd449bd85c0fbb5fee01fb7bb19591ca512ae27daf"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/actual.c",
+      "bytes": 3392,
+      "sha256": "4103aa3f0af6d27b2aaf1a1ad296f4b3591d93825d0631127f5ea9cc1dd3406d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/actual_postshop.log",
+      "bytes": 516,
+      "sha256": "e2655fedf4aebfae4c04ac4a5622d966b0a1a6ee0506d2cebe63743a7348c61d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/actual_swap.log",
+      "bytes": 516,
+      "sha256": "b2cad3e659efb9826bed91fef871235d758bc9f80c39e031da91dd7016bd291b"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/exports.c",
+      "bytes": 694,
+      "sha256": "3e97128b94c842a5e0ec0a8edb2c080c85c753a915deb96ec7c7323f87c24746"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/integrate.py",
+      "bytes": 1991,
+      "sha256": "9e72ad8e044f8a67f474adb926a70e294e5a344e97cf88465a30f8a70e07ee90"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/heading.h",
+      "bytes": 2793,
+      "sha256": "5be430db4c68865feeba94a06bd0b81fcfc59f82826b09760f922f9f73cb51b2"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/helper.c",
+      "bytes": 15784,
+      "sha256": "71b34d8c859015ff1f05d6997e39a37932e005759f01ea08c199613e9f9b9cef"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/helper.ld",
+      "bytes": 332,
+      "sha256": "ba773ef9eecb976512eea7b0386eaa1d21354900965a0ebddcc5a77d581beb6d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/hp_row.h",
+      "bytes": 6434,
+      "sha256": "68373cdacc594e3a8d0c8ae3fbad4c659a3201a6dc4cf9e49dceff21015a6d34"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/items_group_guard.h",
+      "bytes": 807,
+      "sha256": "10e6dac774a81c3a126020aee661d32635f4dd41d26bd61c291320daaf0b3c91"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/items_wrap.h",
+      "bytes": 1342,
+      "sha256": "a19a293aa598fe13ae613a3742a80b2e345b057db8553aded4b684c353eb160a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/lower_main.h",
+      "bytes": 9765,
+      "sha256": "479b79582fb0fc20d2733f57ae3d026cfeb220ebfefae24b76492a2cbdc1effb"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/main_cards.h",
+      "bytes": 5696,
+      "sha256": "18de94d287847730671e1ee3b8b7b4fd4af27a6c074d37613dd4a3dd711a8505"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/main_names.h",
+      "bytes": 1822,
+      "sha256": "2fc2a3696f65c9da455ba24c310877eb106ba60949c73b48f7fb7fd1e9110bf5"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/menu_labels.h",
+      "bytes": 934,
+      "sha256": "f0da049d3f5a9f627b543df684a8f2edf35d29447a948cdb355ccb5aa3308225"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/native_grid.h",
+      "bytes": 2998,
+      "sha256": "a7a5b1612e38cf80935b5532b6c1e64e7e32a02b643ffef4c6a218975b01f3f1"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/renderer.h",
+      "bytes": 3438,
+      "sha256": "abe5c3e685174bdcca38cb4e25d79d8347a06461926f1cd9ff5ab01325ada7ec"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/single.h",
+      "bytes": 5604,
+      "sha256": "f2056955e56d97e5773f352a042c2d911c6b52333611399ebc554f8e51468349"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/stat_groups.h",
+      "bytes": 5693,
+      "sha256": "1ad46e13f051e07902103d0c0afa875e9dd2cc8c0881c516ec45e8e45e3875bd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/status_fields.h",
+      "bytes": 3773,
+      "sha256": "fc6c1cf36514d31b85b4b541a31da5e89bb866ec3c49564d157cb2a247f9c0f9"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/status_frame.h",
+      "bytes": 4082,
+      "sha256": "9fe96ea6d089ce99c8ea83363c496373f955aa873e08c87064859bdee9b214a0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/status_grid.h",
+      "bytes": 1354,
+      "sha256": "c0313d6082334e334c73527046e421e758d7aef4ba6449e05d73714e6e00be2f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/status_text_plan.h",
+      "bytes": 1104,
+      "sha256": "5f2ce7866d69329de7703fdcd00aa163c0f630261ccc0aebc6d701f98b4bf9f6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/status_text_runs.h",
+      "bytes": 7733,
+      "sha256": "6ac6fabe24db75566d366744d4cdd57f714806332b6b5c2d81af337a4f0fc177"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked/wide_card.h",
+      "bytes": 5134,
+      "sha256": "d803c3b7388c39027952ad01d55901aa6f1a61dc79ef3ab493b7f8f2af019787"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/linked_size.log",
+      "bytes": 5634,
+      "sha256": "54d45fe78bb0bced9ef54278755369dfc1640d33fa5351b5afe3cf02c14b2151"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/measure.py",
+      "bytes": 997,
+      "sha256": "ea93869220609c139c3c041958e8a03f7dae96a34878381e52180fe61732b492"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/object_measure.py",
+      "bytes": 896,
+      "sha256": "6f69e03c16ab60492a1efc1219af20b2acca14a3a9ad2bab14beb2fcbbf04e29"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/object_size.log",
+      "bytes": 432,
+      "sha256": "c2f1093cb2793bde40b2d1e3c8bd049e493387a2cc6e28e313510e8dea458c01"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/share.py",
+      "bytes": 2656,
+      "sha256": "7836986f6ab26d1df1be2650a0de9053b467848d814ec50924802bb561611b13"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/single.h",
+      "bytes": 5642,
+      "sha256": "7c61c87c91b3041fa3473a2c8c5aa195317fbcb60e7217a8359b3cd859024bd9"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/size.txt",
+      "bytes": 140,
+      "sha256": "bde85a5c411fb47798f7a627a7b2d50886a1c485e96e605a3a0f30b896d3f4cc"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/test.c",
+      "bytes": 2605,
+      "sha256": "09344c4f1ffe0331d1184578e0dee225ec5f4e3c89c5430ed1233a5ddead9f31"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/main_single208/tests.log",
+      "bytes": 69,
+      "sha256": "abaab98a625336b3461d5b3d37b7a0a7a4343cf5426ff6fb9e02b1a72e7cfa52"
+    },
+    {
       "path": "chrono_rebuild/font_audit/master191_8px/REVIEW.md",
       "bytes": 1533,
       "sha256": "3dfa6c59e22a716f8cd49c599b622d2ef3e67dcc471066d4ea3f9288d61ad856"
@@ -815,6 +1375,36 @@
       "sha256": "47381e239be364069868b24b57a8db8093f031efc5643073c8584ac10f072fdd"
     },
     {
+      "path": "chrono_rebuild/font_audit/opening197/REVIEW.md",
+      "bytes": 1034,
+      "sha256": "8a11b2e55231116b2a9136c31a97db7109723c36a9964c85f347efcc89ab4e92"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/opening197/audit.py",
+      "bytes": 1432,
+      "sha256": "5b9a9d12ba93ce58d70917025557d36719c3410691296dbf53807fa937f4e1c0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/opening197/cancel_newgame.txt",
+      "bytes": 26,
+      "sha256": "7f9769773be75281ce86364e8feba5adf893cbc025bc005c21b4dfb329dda23c"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/opening197/continue_open.txt",
+      "bytes": 49,
+      "sha256": "21f53e9d75bcfc3a4fd606446ab3884567d83e45d24496a03125bac911c923f9"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/opening197/mode_runs.json",
+      "bytes": 8230,
+      "sha256": "a4d5ef27cc4bbd79e7c0db8d2dd80b788ef5739bfb7703a40148a053a4f695dd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/opening197/replay.py",
+      "bytes": 1160,
+      "sha256": "6c0708ebf0fca6dd8d7de247494a1e4c01812e5fb50ac6bf1b120bdf5912e646"
+    },
+    {
       "path": "chrono_rebuild/font_audit/pvm192/INTERLACE_AUDIT.md",
       "bytes": 2470,
       "sha256": "6c449ec09a39c5ffd7abd6eb6a39b144568e60ed6605d96888bf24b408a14633"
@@ -843,6 +1433,66 @@
       "path": "chrono_rebuild/font_audit/pvm192/video_evidence.json",
       "bytes": 6000,
       "sha256": "ccb3447a6746c6d0ea0f212c7436b2ac5ba4669821d11ff912f32c80820538fd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/README.txt",
+      "bytes": 4591,
+      "sha256": "f76d6f40a4d2576ceeb343eee07535004004e2c5808dd54b589564229311c8ed"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/build.py",
+      "bytes": 1294,
+      "sha256": "85b1bb30cbe33d74f0d1c060bd736a828d1aae0fe4a80cd4c8f542df433c3c26"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/disc1_reference.json",
+      "bytes": 827,
+      "sha256": "942f2e79821ac5535b027e41b45005b9f05dac0455e410813d182430ab74d814"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/disc2_reference.json",
+      "bytes": 827,
+      "sha256": "f32f357050482e98b0ffda58064b96206bc451a6de09d076541e8ca0ab0c6651"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/emulator_test_scope.json",
+      "bytes": 1161,
+      "sha256": "3b785e4c63df8eeffd340160be8ebfd17da93b47d1a55b3b5bb2a317ad029bf4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/package.py",
+      "bytes": 1573,
+      "sha256": "7c864fbaa0b9bbd15f97a459c83dcf279f139f8d0d5e4b7d99e6988e6af4d5da"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/package_report.json",
+      "bytes": 798,
+      "sha256": "217c87cbff693b4164ffb6db14d78200e9315211f392f3b0e76033f0734b9f1e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/producer_tests.log",
+      "bytes": 102,
+      "sha256": "79f67ba8a97920a34cec119dace8230172188faa3db2533e13a06374aeb2ef49"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/reference_tests.log",
+      "bytes": 137,
+      "sha256": "66f63ce47df4fface169d152e29629c80899a62be58abc382a0688c451cd909e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/reference_verify.py",
+      "bytes": 2827,
+      "sha256": "7bfcea7aea6afbf7af53d709090d1fb8c86c3d07c008fc303eafca786d151f80"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/roundtrip_validation.json",
+      "bytes": 802,
+      "sha256": "811e6633c491c9867110c6501547bddf4c7cf46d621450b84191372ce85a29d9"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm206/test_reference.py",
+      "bytes": 1538,
+      "sha256": "190955d0cd61730c6d42861f817ea3ad2901861196ef2446ae784b6bac155361"
     },
     {
       "path": "chrono_rebuild/font_audit/resident_guard195/PROGRESS.md",
@@ -935,6 +1585,41 @@
       "sha256": "424060206dbd8a2b30e45a9a0628d216bf844a96c64ac5765a980e754fbdaa8e"
     },
     {
+      "path": "chrono_rebuild/font_audit/save200/REVIEW.md",
+      "bytes": 730,
+      "sha256": "9ccc266481670244da9beb29109bff6493c0b6fd8f3827cedc157066ba679084"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/card_evidence.json",
+      "bytes": 357,
+      "sha256": "72e3f8f7ebb00bf3b4f3869edf784e67850c452ed084fc8c250e29a93750827f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/cold_save.txt",
+      "bytes": 170,
+      "sha256": "8c1e095362acd866bf660a94962bf227095673815894271d1ea0f124e99de02b"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/cold_save_yes.txt",
+      "bytes": 192,
+      "sha256": "b5bc91d00dc51c6fea35a36e61e0cfca524198f6196b3e381bee6dd9d9779b17"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/confirm_yes.txt",
+      "bytes": 18,
+      "sha256": "16a0e3a37d1750d59e40b76444a439de1ee962efbff2e3f8bcc1efd7ac802bb6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/confirmed_evidence.json",
+      "bytes": 477,
+      "sha256": "6ca2b163cfd16054a59dbc1d5d18a545c4d7b90ef8b7346fc299bf579d61dcb8"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/save200/replay.py",
+      "bytes": 1657,
+      "sha256": "33af4a32252c9c8ba3b49079b00fe5fc57e7ab0b5c1d03ce217d6229c3ae136b"
+    },
+    {
       "path": "chrono_rebuild/font_audit/status_footer187/REVIEW.md",
       "bytes": 1094,
       "sha256": "8eeedd163f2e2ef1b96ef317d7c120a902e3c3252c5bfd3d07d853d9cf9b10e4"
@@ -985,6 +1670,261 @@
       "sha256": "a5cc530f781a94bffb3d466628dabf7ccc3cb92fe4fb499eac8fe666ea6f4218"
     },
     {
+      "path": "chrono_rebuild/font_audit/title_master198/BUDGET.md",
+      "bytes": 2416,
+      "sha256": "de63a395867dd81e2578a9722f8dd6ac86bdc079b40b925e5bb6a6eaab64dc98"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/COMPACT_RESULTS.md",
+      "bytes": 3432,
+      "sha256": "b846a34d3c6b956077b97e40aac45f04cae127783a08e73d68f9def2649f36a5"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/EXTENT_AND_UNIFIED.md",
+      "bytes": 4250,
+      "sha256": "16f5666636306ee2d739eb8e197293ca8426ceabbab71810ef70b28fc651f369"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/GRAPH_REVIEW.md",
+      "bytes": 3550,
+      "sha256": "96a2ba7918cb7e3365f531707d33c9fcf25e0328d4aeaf49b5b0dab378e6c377"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/REVIEW.md",
+      "bytes": 5141,
+      "sha256": "b83959b5c278aaabb80a94dd0608dfb184f331930abb6dc468be82325c693cf2"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/audit_graph.py",
+      "bytes": 1663,
+      "sha256": "b5db27f1ffc81c3c79febe3f9bdcb05d0b643c2f56394fbb80d2a97356f4af95"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/compact_equivalence.log",
+      "bytes": 96,
+      "sha256": "5badcdcea55f3ca32043352874afcb86c16af4a7113c23ad90c875f1f6e97125"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/contiguous_tests.log",
+      "bytes": 200,
+      "sha256": "6c95c3eeefc7c5ad3a9e525d87c9cfee4f498a784253dbd797ea5068f15b4533"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/heap_extent.json",
+      "bytes": 5863,
+      "sha256": "613d882614dd0863f82915ff5ba76e102e4499e4e8ba88dc233e460da1f8c01c"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/heap_extent.py",
+      "bytes": 1042,
+      "sha256": "acc6cbbb5b52131f8906d6df9377f8c34330eaf84ca35b4cb99edfb94dc404c0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/panel_compact.c",
+      "bytes": 1716,
+      "sha256": "659268f303e582bae2b596d63c156addaa73f5efb6f47dc6691ca0a7b6fbc34d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/panel_contiguous.c",
+      "bytes": 2341,
+      "sha256": "f47d82b18228b8e227d665777824bfcc8be6a14f755b48b84f92c48c6ef27d0e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/panel_linkprobe.c",
+      "bytes": 1782,
+      "sha256": "e413f2cb444f1bb526816a2ad81a8f2bb74dbe9bded630f03bd15b2e04163093"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/panel_probe.c",
+      "bytes": 5077,
+      "sha256": "33a35329da542d6c8094ec3215aa6ee0ef491afb5bd4f334d5dfbd77975b0da2"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/panel_unified.c",
+      "bytes": 2093,
+      "sha256": "a89a1df229f552557053d0aefaeb0421adf0db0e259f6fba05d676b6246713c1"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/REVIEW.md",
+      "bytes": 1947,
+      "sha256": "44bcc6875af5d154c5132e710a80f52731abc15ce3021f833398d53b66e216a1"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/baseline.log",
+      "bytes": 5484,
+      "sha256": "bfdba891270fdf251c9926c34561044cac03cb650fa6ea522a1d651712260a0e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/build.log",
+      "bytes": 5776,
+      "sha256": "804d083c0a472eaa870599c283c81a3e2270ed643a37aa2b950e1359e273a1f5"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/edge.log",
+      "bytes": 5804,
+      "sha256": "9431de5658c14f4e77925aad494bebd458125a43b9ff4144928a61dec93337da"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/equivalence.log",
+      "bytes": 200,
+      "sha256": "69252a2723d7cd449f228e856ec2619934c40e745349c28d966c5864533aa4ee"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/font.diff",
+      "bytes": 1024,
+      "sha256": "eb5d3affb3a361c70dddbd8118aa155eb32e0715660c4565978267fbee2b010c"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/font_original.c",
+      "bytes": 2449,
+      "sha256": "f016854b753eab6debbe40cf669922bb59801cc39c7f50dd8c0ac4741392f205"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/sizes.json",
+      "bytes": 989,
+      "sha256": "dbdb07bdf4ba7ec6b32ac8d6f71125704b4340a5516b06325ca75ddaa054e48b"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/stage_edge.c",
+      "bytes": 4671,
+      "sha256": "661d919ed6a148c76c034443b75a3345d6128dbff93e7caaa4edd65f6216132e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/stage_title_draw.c",
+      "bytes": 4654,
+      "sha256": "b266640b5afe4c9de5e3f7992dcf3e6cf750e7f62d0156752289a381c83eae10"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/stage_xy.c",
+      "bytes": 4671,
+      "sha256": "b2c636936a1be65fe594094523ab4a6334cb9af53d9471e355d7fdc18963c781"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/test_equivalence.c",
+      "bytes": 1559,
+      "sha256": "1aa09fca65dcbda64cd6064f76bee211bab11ef1c6d3c49ff846f69a4846e841"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/title_draw.log",
+      "bytes": 5800,
+      "sha256": "9dfbb16a36bf002141cf3979d3dfdfc775a23e0079b8bd46e60521e58d137e59"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/title_font.c",
+      "bytes": 2499,
+      "sha256": "0160db4d6351667f2f0d45e9b55d7a903c750fe07f3622175c8528037394ffd4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/title_stage.c",
+      "bytes": 4637,
+      "sha256": "bcd3b7dc97da863b2b2f70e0eae4962b63a0adc99d41ebb91d8bcc8429239a55"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/title_stage.ld",
+      "bytes": 422,
+      "sha256": "74e3d1eda0ea1bcb0e16bd676332a6ed18a84ea44db86372c2447b13c4bc8280"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/refactor/xy.log",
+      "bytes": 5750,
+      "sha256": "1b2e907c64f86207f5d1c598ebdf412b71df4dae6010a32a028df33745c9c173"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/rejected_combined.log",
+      "bytes": 5484,
+      "sha256": "9945b9dcb72ba1a891f2e1c7cbe3229a312e290e4d2566e380b64b53be3c2732"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/retained_combined.log",
+      "bytes": 6613,
+      "sha256": "f030dbb4bea4b900dbf1d494113d5ae884f1e91483e5a94cb84d6f4b7691b452"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/test_compact.c",
+      "bytes": 1059,
+      "sha256": "b9e3d0496125a3c151be9d1c3c4db9801ca0eb1195a2efbc81d7aa46bc2382ef"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/test_contiguous.c",
+      "bytes": 1197,
+      "sha256": "44c21405096bdf4817f63d728148db707368c87d9eb484d55c717435e5198ecf"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/test_panel_probe.c",
+      "bytes": 1017,
+      "sha256": "6f57d3fe3d4dfe5dc67614e3ae96c8b9973ddf58790ccc661aa30b4e31f11347"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/test_unified.c",
+      "bytes": 1194,
+      "sha256": "c4f4f30ffac1bb461a13e9cf57facf6b8b3bbb5e4f2ef237ef80c3d449914f2a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/test_unified_diff.c",
+      "bytes": 1899,
+      "sha256": "ff5979865bc10ff36c12a5255fcad90019d76510e7bd49844748f2b3334a22f7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/title_master198/unified_tests.log",
+      "bytes": 187,
+      "sha256": "d08a9854ef2d9358c0fdb327b07c4dded412cf73380a09d5de6a147015366959"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/REVIEW.md",
+      "bytes": 3390,
+      "sha256": "ae2b415b50e8c3c99527cb32b294ab25bcaf13825298a40ec41ce32c6788b779"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/ROOT_MAPPING.md",
+      "bytes": 1601,
+      "sha256": "9994da1a33c66ed509e04bce62fd4ab81bd4c48766ebb96adafaff6b8137841d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/calls.json",
+      "bytes": 6543,
+      "sha256": "ee4e08ecbe2a16efcba3dc3998e78fbad80c9ccf4e6d3fd87224772d2d353403"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/constructors.json",
+      "bytes": 19209,
+      "sha256": "333d82eb42f8916831fd11eca35e3aad5f65bef79ff876dc57f03bab33bd724f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/constructors.py",
+      "bytes": 1616,
+      "sha256": "5c4c587d0096b3ee610ed49c82e70ae628568fb56c45405ff8f34c8cd5361111"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/map_roots.log",
+      "bytes": 1250,
+      "sha256": "e170dc9d90bd0f51ccdf6cd0c4d770616f48dd5f3bdf560a780b201a245fa107"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/map_roots.py",
+      "bytes": 1764,
+      "sha256": "184684ebb5ece8d9a2cde7ed29867fb946bcf342b0ab74705c2a4c1689ca6fc7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/producer_candidates.json",
+      "bytes": 7439,
+      "sha256": "b96ad86152b5e08967f6747cfab833a707442a3b1e373be621f4b006125017f8"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/producers.py",
+      "bytes": 1069,
+      "sha256": "eefcf6c80eba4a0c14878b996af2a99338e91c1c639b0538e7ccff88659d4cff"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/root_mapping.json",
+      "bytes": 6363,
+      "sha256": "4c8f12469f0cf584c9780576709f73c9fb89ae0c5bd2dbb80441db3796db8b7f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/vertical_paths201/scan.py",
+      "bytes": 1602,
+      "sha256": "5d1904be0fe754dd3ebffcab29391570a5c97009a1758af40d32b623c96a2411"
+    },
+    {
       "path": "chrono_rebuild/font_audit/video_paths196/REVIEW.md",
       "bytes": 3765,
       "sha256": "2c55a205b33ae9ae6419442d12929765b1469c06e99f6fdabd0a20736ca9bccb"
@@ -998,6 +1938,116 @@
       "path": "chrono_rebuild/font_audit/video_paths196/scan.py",
       "bytes": 1324,
       "sha256": "7ed94b5874d423bfdd5f3bb86a3c104a7485850c6ba561f50e8949e6707fb121"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/COLD_REVIEW.md",
+      "bytes": 1729,
+      "sha256": "1b1921ccbe37a03ba5024c4d2c63b5880c9be6e6b45d5e8db9b7f48abf2a5db5"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/FINAL_SCOPE.md",
+      "bytes": 972,
+      "sha256": "d1b40bd1d5070418a7e48bf95bf1c717828b8071f6d43b4adfc283468a5d76ba"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/README.md",
+      "bytes": 2039,
+      "sha256": "8b2b761803416df4579b9afddfd9ddf601adf8a4e95dce7a9e81082f65a2f6bb"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/RESTORED_REVIEW.md",
+      "bytes": 1777,
+      "sha256": "b34da15fccf1dc14a663acf6340297db1b3e42c5e7c9fae372f72e9b8e1a1496"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/attract_pixels.json",
+      "bytes": 65,
+      "sha256": "e0e5ca2bb8e85dce751ca5ad0600e9a5102b38c7623bf9f527f3b6ece749c475"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/attract_results.json",
+      "bytes": 4008,
+      "sha256": "80fc641fdb5c59078ad0eff022fc13673d61c93ef0868003acb708a4f30def39"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/battle_visible_results.json",
+      "bytes": 4017,
+      "sha256": "6e4a17b567ebd24c227cd248c64c7acce2c8cb4b96f416417d125187a6732bb6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/battle_visible_summary.txt",
+      "bytes": 1486,
+      "sha256": "727a60aaaabd59997ff7cc1424143c1a7f478d0f969e2de50a779058e99f7b41"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/build_identity.json",
+      "bytes": 510,
+      "sha256": "30face222c0f9c84f62e888abb7f8518479e2dfcd7b97a8ea770f13dbcf95100"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/cold_pixel_comparison.json",
+      "bytes": 79,
+      "sha256": "4aa8da75c59ad22bd9c8bc0d88734c72412f9c498c3118e9c4d3461501fc54b7"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/cold_results.json",
+      "bytes": 4244,
+      "sha256": "a2a4a447d8ce027c4a02e81e2a4c2f727cc775189e034d820f24fd2f3630e080"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/continue_open197_results.json",
+      "bytes": 3205,
+      "sha256": "c70373c57d4cadee6b8dbc87b0f192f2e0a1d31fbac2bcab45f054174e956414"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/continue_open197_summary.txt",
+      "bytes": 1197,
+      "sha256": "0b98718ee4274a68fb0b56407f8932e05c8118fd9b244c07c231e34d3766eff2"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/parse_trace.py",
+      "bytes": 5210,
+      "sha256": "440f67cd5775374c018d79382167ac108ff8b8014423b57578d848cb78eb65ce"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/postshop_status_results.json",
+      "bytes": 3212,
+      "sha256": "f6c3ef0affdee8af321d6e4ec107011e349ad3f57c406bf5661c6d0e20372769"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/postshop_status_summary.txt",
+      "bytes": 1199,
+      "sha256": "9582e688ef1a58e15dbd741d9312b555b4bd40df6054ad50f9884e4c595f5cf0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/replay_scenes.py",
+      "bytes": 1098,
+      "sha256": "85b5397be500bf8189f9a67f5cbd3818cbfe8976a793a1ff40341033cd5d8b26"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/save200_coldyes_results.json",
+      "bytes": 3209,
+      "sha256": "7571d12340d9303cb560f09adf95c80358242d04cc7cebfed14bb4e68596a5ca"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/save200_coldyes_summary.txt",
+      "bytes": 1197,
+      "sha256": "cee17ddba1290971d6cf2cf1a554cccea03dd07deb8d83d61848188bcb80ffc3"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/source_manifest.json",
+      "bytes": 251,
+      "sha256": "f600a76607b8f151cc14dfc5e70ba91151ec7eedc8764b20bf4e4da804300ea0"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/test_parser.py",
+      "bytes": 2165,
+      "sha256": "4c225f70834f03368abd3a54b6c8fb996ee1a094a1377c494dcc16b009e88c5a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_range202/trace_insert.c.txt",
+      "bytes": 490,
+      "sha256": "53483f3d0089bb292505d774690c9146255e1b8b69b41c18fe4ab15376972cb4"
     },
     {
       "path": "chrono_rebuild/tools/accessory_select_fixture_controls.txt",
@@ -1163,6 +2213,11 @@
       "path": "chrono_rebuild/tools/baseline_card2.c",
       "bytes": 11113,
       "sha256": "1a0967d045d61486bee28b0ea6daafa3fa47ed0ba77ed5d93a4101a73c4955ac"
+    },
+    {
+      "path": "chrono_rebuild/tools/baseline_disk_swap.c",
+      "bytes": 10331,
+      "sha256": "9de9a32521f627a98aa5030c8fafd52e4cc6520b8087fd5d229bbc91361c9241"
     },
     {
       "path": "chrono_rebuild/tools/bed_adjust151.txt",
@@ -3213,6 +4268,12 @@
       "path": "docs/RESUME.md",
       "bytes": 2549,
       "sha256": "0780bb714ac40bcce77f8b695b4c77d7c2712d99382f0f6f0dc8dbeae9d5a34a"
+    },
+    {
+      "path": "docs/TEST206_AND_DISC2.md",
+      "bytes": 2947,
+      "sha256": "488f6656751bc560d23ca6ab8cb348deed7ea773dfa32774c3891b3221eb4c06"
     }
-  ]
+  ],
+  "latest_snapshot": "Test206/Disc2 evidence and source-only198/208 prototypes"
 }

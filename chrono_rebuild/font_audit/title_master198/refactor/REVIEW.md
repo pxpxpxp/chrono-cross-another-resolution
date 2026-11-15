@@ -1,0 +1,9 @@
+# Isolated pixel-identical title font compaction
+No shared sources, disc or runtime modified. Candidate changes only the row-bit scan in title_font; native glyphs, run origins, advance cache, color, Y rules, rect opcode/height, DMA chaining and output guard are unchanged.
+Old scanner shifts0x8000 right bycolumn and tests column<11; candidate masks source11columns0xffe0 then shifts an unsigned32-bit bitstream left untilzero. Leading zeros incrementcolumn, consecutivehighbits emit the same maximal runs in the same row/order. Bitsbelow native11columns are intentionally ignored just as before. All shifts areby1 and unsigned, no undefinedshift or variabledivision introduced.
+
+Same isolated production compiler/options/linker: font737→693bytes, saves44B. Fontregion now75Bfree before801f5210; stage text3144 andfinalBSSalignment801f5fa0 unchanged (8Btailmargin). Both linker ownership assertions passed. This is real savings but NOT enough evidence a whole Continue collector/geometry redesign fits.
+
+UBSan differential test executes both original andcandidate actualsource. Uses actual native197font/inputRAM and all aligned recognized packet candidates; run_x follows their actual retainednext links, not fabricatedtext. It compares exact outputwords, returnedpointer, cache and surroundingbuffer underlarge andtightlimits. Actual Continue112recognizedcandidates; nextscreen result in equivalence.log. All65536possible16-bit rowmasks (all11rows) additionally prove identicalscan/output, including ignoredlowbits. This is bounded retainedpacket testing, not proof everyRAM candidate is in the displayedOT, and not a runtime test. FixedRAMmmap makesASanunsuitable here; UBSanenabled. No fontbitmapdata written to auditoutputs.
+
+Safe next action: review this44Bcompaction, then consider a separate isolated geometry/call-code compaction. Do not turn these savings into a partial X2 conversion. Complete-panel transaction/layout stillrequired.

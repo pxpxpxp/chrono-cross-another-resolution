@@ -1,0 +1,4 @@
+# Battle reset and defeat coverage
+Actual195battle state→nativeL1/L2/R1/R2/Start/Select→intro/movie(scene8)completed, exactresidentguard/startupintact andallnonbootmodewritesprogressive. Notfrontendreset.
+OrdinaryDefend commands causeenemyturns/damage;24cyclebatchcompletedwithaliveparty, soNOTgameoverproof.80cyclebatchsession75571is pending. Dreamdefeat maybestoryspecific; evenifpartyfallsitmustnotautomaticallybe labeledgenericGameOver. NoHP/RAM edits.
+Nextdiagnostic: separatelybuiltread-onlyGP1(07) verticalrange trace, afteractivebatchends,preserveoriginalcoreandprovenance. Do notblindclampnativewindoworconflate08noninterlacewithallwindowbounds.

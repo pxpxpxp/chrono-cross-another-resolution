@@ -1,0 +1,12 @@
+{
+  "status": "Disc2 controlled guard-only cold-test, no menu geometry conversion, no release",
+  "source_sha256": "e01c2367204f4d60a92011d4314ddad8db166f9211bdabb16cbf22d33e577899",
+  "output_sha256": "85e8915af0571da9bea41726157636686710bf7df317963d09718f97a0c75b61",
+  "startup_sha256": "e318d5d9c099acc5f6b7c0100469301d4bb1b584e8a3f3067f2ad59f5c3eb251",
+  "changed_sectors": [
+    39,
+    46
+  ],
+  "writer_jump": "80013c34 ->80010084",
+  "edc_ecc_verified": true
+}

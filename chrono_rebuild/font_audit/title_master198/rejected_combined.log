@@ -1,0 +1,72 @@
+warning: MIPS-I support is experimental
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: MIPS-I support is experimental
+     VMA      LMA     Size Align Out     In      Symbol
+   10000        0 801e4f10     1 . = 0x801f4f10
+801f4f10 801f4f10      2b5     4 .font
+801f4f10 801f4f10      234     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.font)
+801f4f10 801f4f10      234     1                 title_font
+801f5144 801f5144       7c     2         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.rodata.font)
+801f5144 801f5144       7c     1                 keys
+801f51c0 801f51c0        5     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.data.font)
+801f51c0 801f51c0        4     1                 scratch
+801f51c4 801f51c4        1     1                 failed
+801f51c5 801f51c5        0     1 
+801f51c5 801f51c5      17b     1 . = 0x801f5340
+801f5340 801f5340      c40    16 .text
+801f5340 801f5340        0    16         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text)
+801f5340 801f5340       10     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.continue_run)
+801f5340 801f5340       10     1                 continue_run
+801f5350 801f5350       60     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.release)
+801f5350 801f5350       60     1                 release
+801f53b0 801f53b0       30     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_common)
+801f53b0 801f53b0       30     1                 title_common
+801f53e0 801f53e0      114     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_disp)
+801f53e0 801f53e0      114     1                 title_disp
+801f54f4 801f54f4      63c     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_draw)
+801f54f4 801f54f4      63c     1                 title_draw
+801f5b30 801f5b30       f0     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_env)
+801f5b30 801f5b30       f0     1                 title_env
+801f5c20 801f5c20       68     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_rebuild)
+801f5c20 801f5c20       68     1                 title_rebuild
+801f5c88 801f5c88       10     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.title_run)
+801f5c88 801f5c88       10     1                 title_run
+801f5c98 801f5c98       b8     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.code_for)
+801f5c98 801f5c98       b8     1                 code_for
+801f5d50 801f5d50      230     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.text.run_x)
+801f5d50 801f5d50      230     1                 run_x
+801f5f80 801f5f80        0    16 .data
+801f5f80 801f5f80        0    16         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.data)
+801f5f80 801f5f80        8    16 .got
+801f5f80 801f5f80        8    16         <internal>:(.got)
+801f5f90 801f5f90        0    16 .bss
+801f5f90 801f5f90        0    16         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.bss)
+801f5f90 801f5f90        0     1 
+       0        0        0     1 .mdebug.abi32
+       0        0        0     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.mdebug.abi32)
+       0        0      160     4 .pdr
+       0        0      160     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.pdr)
+       0        0      bb3     1 .debug_loc
+       0        0      bb3     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_loc)
+       0        0      298     1 .debug_abbrev
+       0        0      298     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_abbrev)
+       0        0      969     1 .debug_info
+       0        0      969     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_info)
+       0        0      188     1 .debug_ranges
+       0        0      188     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_ranges)
+       0        0      29a     1 .debug_str
+       0        0      29a     1         <internal>:(.debug_str)
+       0        0      130     4 .debug_frame
+       0        0      130     4         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_frame)
+       0        0      830     1 .debug_line
+       0        0      830     1         chrono_rebuild/font_audit/title_master198/rejected_combined.elf.lto.o:(.debug_line)
+       0        0      110     4 .symtab
+       0        0      110     4         <internal>:(.symtab)
+       0        0       a1     1 .shstrtab
+       0        0       a1     1         <internal>:(.shstrtab)
+       0        0       97     1 .strtab
+       0        0       97     1         <internal>:(.strtab)
+ld.lld: warning: cannot find entry symbol __start; not setting start address

@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   5241	      0	      0	   5241	   1479	chrono_rebuild/font_audit/main_single208/exports.o

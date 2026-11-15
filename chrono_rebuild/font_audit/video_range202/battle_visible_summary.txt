@@ -1,0 +1,79 @@
+{
+  "complete_marker_present": true,
+  "records": 2431,
+  "exact_initial_sequence_verified": true,
+  "classes": {
+    "verified_initial_core_sequence": {
+      "writes": {
+        "0": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "value_changes": {
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "resets": 1
+    },
+    "declared_gpu_freeze_restore_sequence": {
+      "writes": {
+        "8": 1,
+        "7": 1,
+        "5": 1
+      },
+      "value_changes": {
+        "8": 1,
+        "7": 1,
+        "5": 1
+      },
+      "resets": 0
+    },
+    "guarded_game_writer": {
+      "writes": {
+        "5": 808,
+        "8": 808,
+        "7": 808
+      },
+      "value_changes": {
+        "5": 808,
+        "8": 0,
+        "7": 0
+      },
+      "resets": 0
+    }
+  },
+  "ranges": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "start": 16,
+      "end": 255,
+      "span": 239,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "declared_gpu_freeze_restore_sequence",
+      "start": 26,
+      "end": 242,
+      "span": 216,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 21409,
+      "last_frame": 21409
+    },
+    {
+      "classification": "guarded_game_writer",
+      "start": 26,
+      "end": 242,
+      "span": 216,
+      "writes": 808,
+      "changed_writes": 0,
+      "first_frame": 21409,
+      "last_frame": 23209
+    }
+  ]
+}

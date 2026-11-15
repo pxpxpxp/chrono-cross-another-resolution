@@ -1,0 +1,15 @@
+--- chrono_rebuild/font_audit/title_master198/refactor/font_original.c	2026-11-15 16:37:22.142189660 -0500
++++ chrono_rebuild/font_audit/title_master198/refactor/title_font.c	2026-11-15 16:37:22.153740262 -0500
+@@ -31,10 +31,10 @@
+  int x=run_x(p,limit,code),y=(int16_t)(p[2]>>16)>>1;
+  if(y==123)y=121;else if(y==134)y=132;else if(y==175)y=181;else if(y==184)y=195;
+  unsigned rgb=((p[1]&0x7f7f7f)*2)|(((p[1]&0x808080)>>7)*255);
+- for(int row=0;row<11;row++)for(int c=0;c<11;){if(!(g[row]&(0x8000u>>c))){c++;continue;}int start=c;while(c<11&&(g[row]&(0x8000u>>c)))c++;
++ for(int row=0;row<11;row++){unsigned bits=(unsigned)(g[row]&0xffe0)<<16;int c=0;while(bits){while(!(bits&0x80000000u)){bits<<=1;c++;}int start=c;do{bits<<=1;c++;}while(bits&0x80000000u);
+   if(out+4>=limit)return (U*)1;
+   if(*last)**last=(**last&0xff000000)|((uintptr_t)out&0xffffff);
+   out[0]=0x03ffffff;out[1]=0x60000000|rgb;out[2]=(uint16_t)(x+start)|((U)(uint16_t)(y+row)<<16);out[3]=0x10000|(c-start);*last=out;out+=4;
+- }
++ }}
+  return out;
+ }

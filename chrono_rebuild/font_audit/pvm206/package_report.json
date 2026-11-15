@@ -1,0 +1,22 @@
+{
+  "zip_name": "ChronoCross_AnotherResolution_PVM_Test206.zip",
+  "zip_bytes": 463514,
+  "zip_sha256": "ae872f02b6c98915d02ff140bc7ecc1f6654eadbe60d0cc180b9d9430ac6b8ad",
+  "entries": [
+    "ChronoCross_AnotherResolution_PVM_Test206_Disc1.bps",
+    "ChronoCross_AnotherResolution_PVM_Test206_Disc2.bps",
+    "ChronoCross_AnotherResolution_Test206_Disc1.cue",
+    "ChronoCross_AnotherResolution_Test206_Disc2.cue",
+    "Disc1_revision.json",
+    "Disc2_revision.json",
+    "README.txt",
+    "SHA256SUMS.txt",
+    "disc1_independent_reference.json",
+    "disc2_independent_reference.json",
+    "emulator_test_scope.json",
+    "roundtrip_validation.json"
+  ],
+  "all_entries_verified": true,
+  "contains_full_disc_or_rom": false,
+  "status": "Experimental PVM test, not final visual-parity release"
+}

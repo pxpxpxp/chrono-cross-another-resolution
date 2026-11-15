@@ -1,0 +1,45 @@
+baseline returncode 0 
+logical bytes 38728
+candidate returncode 1 In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:9:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/native_grid.h:36:86: warning: for loop has empty body [-Wempty-body]
+   36 |  unsigned c,i;for(c=0;c<3;c++)if(g->ready&(1u<<c)){for(i=0;i<13&&g->id[c][i]!=id;i++);if(i<13)break;}if(c==3)return 0;
+      |                                                                                      ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/native_grid.h:36:86: note: put the semicolon on a separate line to silence this warning
+In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:13:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/wide_card.h:57:264: warning: for loop has empty body [-Wempty-body]
+   57 | static int wc_move(const struct wc_plan*g,uintptr_t id,uint32_t*out,unsigned n,unsigned single){if(!g->ready||!id||!out||n!=9||(out[0]>>24)!=0x2c||(out[4]>>16&511)!=0x6d)return 0;unsigned c,i;for(c=0;c<3;c++)if(g->ready&(1u<<c)){for(i=0;i<36&&g->id[c][i]!=id;i++);if(i<36)break;}if(c==3)return 0;const struct wc_spec*s=&wc_specs[i];unsigned x=s->x+16*c,y=(s->y+84*c)>>1,b=(s->y+84*c+s->h)>>1;
+      |                                                                                                                                                                                                                                                                        ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/wide_card.h:57:264: note: put the semicolon on a separate line to silence this warning
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/wide_card.h:65:375: warning: for loop has empty body [-Wempty-body]
+   65 | static int wc_grid_move(const struct wc_plan*g,const struct ng_plan*ng,uintptr_t id,uint32_t*out,unsigned n){if(!g->ready||ng->ready!=g->ready||!id||!out||n!=9||(out[0]>>24)!=0x2c||out[2]!=0x36f6b0f0||(out[4]>>16&511)!=0x0d||(out[4]&65535)!=0xb0f5||out[6]!=0xb3f0||out[8]!=0xb3f5)return 0;unsigned c,i;for(c=0;c<3;c++)if(g->ready&(1u<<c)){for(i=0;i<13&&ng->id[c][i]!=id;i++);if(i<13)break;}if(c==3)return 0;unsigned col=i<12?i/3:4,row=i<12?i%3:1,x=381+16*c+4*col,y=29+42*c+row;
+      |                                                                                                                                                                                                                                                                                                                                                                                       ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/wide_card.h:65:375: note: put the semicolon on a separate line to silence this warning
+In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:14:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_frame.h:74:50: warning: for loop has empty body [-Wempty-body]
+   74 |  unsigned i;for(i=0;i<SF_COUNT&&g->id[i]!=id;i++);if(i==SF_COUNT)return 0;const struct sf_spec*s=sf_specs+i;unsigned y=s->y/2,b=(s->y+s->h)/2,x=s->x;
+      |                                                  ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_frame.h:74:50: note: put the semicolon on a separate line to silence this warning
+In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:15:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_fields.h:19:44: warning: for loop has empty body [-Wempty-body]
+   19 |  unsigned d;for(d=0;d<10&&st_uv[d]!=uv;d++);if(d==10||cl!=0x34f6||page!=0x6d||h!=10||w!=(d==1?6:(d==0||d==6?7:8)))goto bad;
+      |                                            ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_fields.h:19:44: note: put the semicolon on a separate line to silence this warning
+In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:16:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_grid.h:16:43: warning: for loop has empty body [-Wempty-body]
+   16 |  unsigned i;for(i=0;i<3&&g->id[i]!=id;i++);if(i==3)return 0;unsigned x=173+4*i;
+      |                                           ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/status_grid.h:16:43: note: put the semicolon on a separate line to silence this warning
+In file included from /workspace/project/chrono_rebuild/font_audit/main_single208/linked/helper.c:18:
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/single.h:43:97: warning: for loop has empty body [-Wempty-body]
+   43 |  if(!p->ready||!w||w->ready!=1||!id||!out)return 0;unsigned i;for(i=0;i<36&&w->id[0][i]!=id;i++);if(i==36)return 0;
+      |                                                                                                 ^
+/workspace/project/chrono_rebuild/font_audit/main_single208/linked/single.h:43:97: note: put the semicolon on a separate line to silence this warning
+warning: MIPS-I support is experimental
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+7 warnings generated.
+ld.lld: error: helper allocation overflow
+

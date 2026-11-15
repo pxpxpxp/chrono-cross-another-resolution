@@ -1,0 +1,390 @@
+{
+  "original": {
+    "complete_marker_present": true,
+    "declared_restore": false,
+    "restore_sequence_matched": false,
+    "records": 3309,
+    "malformed_lines": [],
+    "exact_initial_sequence_verified": true,
+    "classes": {
+      "verified_initial_core_sequence": {
+        "writes": {
+          "0": 1,
+          "5": 1,
+          "7": 1,
+          "8": 1
+        },
+        "value_changes": {
+          "5": 1,
+          "7": 1,
+          "8": 1
+        },
+        "resets": 1
+      },
+      "ram_execution_other_writer": {
+        "writes": {
+          "0": 1,
+          "5": 1742,
+          "8": 781,
+          "7": 781
+        },
+        "value_changes": {
+          "5": 779,
+          "8": 5,
+          "7": 2
+        },
+        "resets": 1
+      }
+    },
+    "ranges": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "start": 16,
+        "end": 255,
+        "span": 239,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "start": 16,
+        "end": 256,
+        "span": 240,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 222,
+        "last_frame": 222
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "start": 26,
+        "end": 242,
+        "span": 216,
+        "writes": 780,
+        "changed_writes": 1,
+        "first_frame": 467,
+        "last_frame": 3277
+      }
+    ],
+    "origins": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "x": 0,
+        "y": 2,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "x": 0,
+        "y": 0,
+        "writes": 1353,
+        "changed_writes": 390,
+        "first_frame": 222,
+        "last_frame": 4301
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "x": 320,
+        "y": 0,
+        "writes": 262,
+        "changed_writes": 262,
+        "first_frame": 469,
+        "last_frame": 3135
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "x": 480,
+        "y": 0,
+        "writes": 127,
+        "changed_writes": 127,
+        "first_frame": 846,
+        "last_frame": 1845
+      }
+    ],
+    "modes": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "raw": 134217767,
+        "pal": false,
+        "rgb24": false,
+        "interlace": true,
+        "vertical_resolution_bit": true,
+        "horizontal_code": 3,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "raw": 134217728,
+        "pal": false,
+        "rgb24": false,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 0,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 222,
+        "last_frame": 222
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "raw": 134217729,
+        "pal": false,
+        "rgb24": false,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 1,
+        "writes": 526,
+        "changed_writes": 2,
+        "first_frame": 467,
+        "last_frame": 3136
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "raw": 134217745,
+        "pal": false,
+        "rgb24": true,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 1,
+        "writes": 253,
+        "changed_writes": 1,
+        "first_frame": 846,
+        "last_frame": 1845
+      },
+      {
+        "classification": "ram_execution_other_writer",
+        "raw": 134217767,
+        "pal": false,
+        "rgb24": false,
+        "interlace": true,
+        "vertical_resolution_bit": true,
+        "horizontal_code": 3,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 3276,
+        "last_frame": 3276
+      }
+    ],
+    "anomalies": [
+      {
+        "line": 3135,
+        "frame": 3276,
+        "classification": "ram_execution_other_writer",
+        "changed": true,
+        "pc": 2147564612,
+        "ra": 2147559868,
+        "raw": 134217767,
+        "pal": false,
+        "rgb24": false,
+        "interlace": true,
+        "vertical_resolution_bit": true,
+        "horizontal_code": 3,
+        "kind": "noninitial_highvertical_or_interlace_request"
+      }
+    ],
+    "limits": [
+      "Value change is relative to logged pre-write GPU register, not simply prior line.",
+      "Reset effects are reported separately; this log omits other commands and guest execution.",
+      "GPU frame counter is not necessarily harness frame. Range >240 is a diagnostic flag, not authorization to clamp.",
+      "Only exact first four initial records are excluded from game-request checks; other PC0 contexts remain visible."
+    ],
+    "writer_first8_hex": "0680023ce83e428c"
+  },
+  "guard": {
+    "complete_marker_present": true,
+    "declared_restore": false,
+    "restore_sequence_matched": false,
+    "records": 3309,
+    "malformed_lines": [],
+    "exact_initial_sequence_verified": true,
+    "classes": {
+      "verified_initial_core_sequence": {
+        "writes": {
+          "0": 1,
+          "5": 1,
+          "7": 1,
+          "8": 1
+        },
+        "value_changes": {
+          "5": 1,
+          "7": 1,
+          "8": 1
+        },
+        "resets": 1
+      },
+      "ram_execution_other_writer": {
+        "writes": {
+          "0": 1
+        },
+        "value_changes": {},
+        "resets": 1
+      },
+      "guarded_game_writer": {
+        "writes": {
+          "5": 1742,
+          "8": 781,
+          "7": 781
+        },
+        "value_changes": {
+          "5": 779,
+          "8": 5,
+          "7": 2
+        },
+        "resets": 0
+      }
+    },
+    "ranges": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "start": 16,
+        "end": 255,
+        "span": 239,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "guarded_game_writer",
+        "start": 16,
+        "end": 256,
+        "span": 240,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 222,
+        "last_frame": 222
+      },
+      {
+        "classification": "guarded_game_writer",
+        "start": 26,
+        "end": 242,
+        "span": 216,
+        "writes": 780,
+        "changed_writes": 1,
+        "first_frame": 467,
+        "last_frame": 3276
+      }
+    ],
+    "origins": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "x": 0,
+        "y": 2,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "guarded_game_writer",
+        "x": 0,
+        "y": 0,
+        "writes": 1353,
+        "changed_writes": 390,
+        "first_frame": 222,
+        "last_frame": 4299
+      },
+      {
+        "classification": "guarded_game_writer",
+        "x": 320,
+        "y": 0,
+        "writes": 262,
+        "changed_writes": 262,
+        "first_frame": 469,
+        "last_frame": 3135
+      },
+      {
+        "classification": "guarded_game_writer",
+        "x": 480,
+        "y": 0,
+        "writes": 127,
+        "changed_writes": 127,
+        "first_frame": 846,
+        "last_frame": 1845
+      }
+    ],
+    "modes": [
+      {
+        "classification": "verified_initial_core_sequence",
+        "raw": 134217767,
+        "pal": false,
+        "rgb24": false,
+        "interlace": true,
+        "vertical_resolution_bit": true,
+        "horizontal_code": 3,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 0,
+        "last_frame": 0
+      },
+      {
+        "classification": "guarded_game_writer",
+        "raw": 134217728,
+        "pal": false,
+        "rgb24": false,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 0,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 222,
+        "last_frame": 222
+      },
+      {
+        "classification": "guarded_game_writer",
+        "raw": 134217729,
+        "pal": false,
+        "rgb24": false,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 1,
+        "writes": 526,
+        "changed_writes": 2,
+        "first_frame": 467,
+        "last_frame": 3136
+      },
+      {
+        "classification": "guarded_game_writer",
+        "raw": 134217745,
+        "pal": false,
+        "rgb24": true,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 1,
+        "writes": 253,
+        "changed_writes": 1,
+        "first_frame": 846,
+        "last_frame": 1845
+      },
+      {
+        "classification": "guarded_game_writer",
+        "raw": 134217731,
+        "pal": false,
+        "rgb24": false,
+        "interlace": false,
+        "vertical_resolution_bit": false,
+        "horizontal_code": 3,
+        "writes": 1,
+        "changed_writes": 1,
+        "first_frame": 3276,
+        "last_frame": 3276
+      }
+    ],
+    "anomalies": [],
+    "limits": [
+      "Value change is relative to logged pre-write GPU register, not simply prior line.",
+      "Reset effects are reported separately; this log omits other commands and guest execution.",
+      "GPU frame counter is not necessarily harness frame. Range >240 is a diagnostic flag, not authorization to clamp.",
+      "Only exact first four initial records are excluded from game-request checks; other PC0 contexts remain visible."
+    ],
+    "writer_first8_hex": "2140000800000000"
+  }
+}

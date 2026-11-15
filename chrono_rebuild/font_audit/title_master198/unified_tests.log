@@ -1,0 +1,2 @@
+PASS exact old/new state equality 59 packets,18880 bit mutations,100000random,IDbounds
+PASS20Bstate;bothbanks59complete,118omissions,dotsduplicates,noncontiguousIDs,terminal/epochfailure

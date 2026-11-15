@@ -1,0 +1,33 @@
+{
+  "bin_sha256": "e01c2367204f4d60a92011d4314ddad8db166f9211bdabb16cbf22d33e577899",
+  "volume": "CHRONOCROSS",
+  "files": [
+    {
+      "name": "\u0000",
+      "lba": 22,
+      "size": 2048,
+      "flags": 2
+    },
+    {
+      "name": "\u0001",
+      "lba": 22,
+      "size": 2048,
+      "flags": 2
+    },
+    {
+      "name": "SLUS_010.80;1",
+      "lba": 38,
+      "size": 606208,
+      "flags": 0,
+      "sha256": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47"
+    },
+    {
+      "name": "SYSTEM.CNF;1",
+      "lba": 334,
+      "size": 69,
+      "flags": 0,
+      "sha256": "0f38949c7f4f287869f9b21c3b1205ebceb9761f2d86a4f7cf6b28e4ea2277dc"
+    }
+  ],
+  "cue": "FILE \"Chrono Cross (Disc 2).bin\" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n"
+}

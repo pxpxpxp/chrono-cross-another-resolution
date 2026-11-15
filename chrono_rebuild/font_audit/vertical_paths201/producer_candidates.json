@@ -1,0 +1,349 @@
+[
+  {
+    "root": 0,
+    "candidates": [
+      {
+        "constant_offset": 103124,
+        "constant": 512,
+        "store_offset": 103152,
+        "field_offset": 6,
+        "base_reg": 3
+      }
+    ]
+  },
+  {
+    "root": 4,
+    "candidates": [
+      {
+        "constant_offset": 41576,
+        "constant": 512,
+        "store_offset": 41612,
+        "field_offset": 16,
+        "base_reg": 16
+      },
+      {
+        "constant_offset": 211676,
+        "constant": 480,
+        "store_offset": 211692,
+        "field_offset": 16,
+        "base_reg": 29
+      }
+    ]
+  },
+  {
+    "root": 40,
+    "candidates": [
+      {
+        "constant_offset": 5432,
+        "constant": 448,
+        "store_offset": 5452,
+        "field_offset": 6,
+        "base_reg": 18
+      },
+      {
+        "constant_offset": 5432,
+        "constant": 448,
+        "store_offset": 5468,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 5632,
+        "constant": 448,
+        "store_offset": 5652,
+        "field_offset": 6,
+        "base_reg": 18
+      },
+      {
+        "constant_offset": 5632,
+        "constant": 448,
+        "store_offset": 5668,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 8720,
+        "constant": 448,
+        "store_offset": 8744,
+        "field_offset": 6,
+        "base_reg": 18
+      },
+      {
+        "constant_offset": 8720,
+        "constant": 448,
+        "store_offset": 8760,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 29352,
+        "constant": 448,
+        "store_offset": 29364,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 29352,
+        "constant": 448,
+        "store_offset": 29384,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 30396,
+        "constant": 448,
+        "store_offset": 30408,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 30396,
+        "constant": 448,
+        "store_offset": 30428,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 33272,
+        "constant": 448,
+        "store_offset": 33284,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 33272,
+        "constant": 448,
+        "store_offset": 33304,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 47468,
+        "constant": 448,
+        "store_offset": 47480,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 47468,
+        "constant": 448,
+        "store_offset": 47500,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 48660,
+        "constant": 448,
+        "store_offset": 48672,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 48660,
+        "constant": 448,
+        "store_offset": 48696,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 60180,
+        "constant": 448,
+        "store_offset": 60192,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 60180,
+        "constant": 448,
+        "store_offset": 60212,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 68164,
+        "constant": 448,
+        "store_offset": 68176,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 68164,
+        "constant": 448,
+        "store_offset": 68196,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 68252,
+        "constant": 448,
+        "store_offset": 68272,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 68252,
+        "constant": 448,
+        "store_offset": 68284,
+        "field_offset": 6,
+        "base_reg": 3
+      },
+      {
+        "constant_offset": 68420,
+        "constant": 448,
+        "store_offset": 68432,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 68420,
+        "constant": 448,
+        "store_offset": 68460,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 69068,
+        "constant": 448,
+        "store_offset": 69080,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 69124,
+        "constant": 448,
+        "store_offset": 69136,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 69124,
+        "constant": 448,
+        "store_offset": 69156,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77172,
+        "constant": 448,
+        "store_offset": 77184,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77172,
+        "constant": 448,
+        "store_offset": 77208,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77248,
+        "constant": 448,
+        "store_offset": 77260,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77248,
+        "constant": 448,
+        "store_offset": 77284,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77320,
+        "constant": 448,
+        "store_offset": 77332,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77320,
+        "constant": 448,
+        "store_offset": 77356,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77564,
+        "constant": 448,
+        "store_offset": 77576,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77564,
+        "constant": 448,
+        "store_offset": 77600,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77672,
+        "constant": 448,
+        "store_offset": 77684,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 77672,
+        "constant": 448,
+        "store_offset": 77704,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 98884,
+        "constant": 512,
+        "store_offset": 98900,
+        "field_offset": 16,
+        "base_reg": 29
+      },
+      {
+        "constant_offset": 98884,
+        "constant": 512,
+        "store_offset": 98912,
+        "field_offset": 20,
+        "base_reg": 29
+      },
+      {
+        "constant_offset": 100424,
+        "constant": 448,
+        "store_offset": 100436,
+        "field_offset": 6,
+        "base_reg": 2
+      },
+      {
+        "constant_offset": 100424,
+        "constant": 448,
+        "store_offset": 100456,
+        "field_offset": 6,
+        "base_reg": 2
+      }
+    ]
+  },
+  {
+    "root": 2054,
+    "candidates": [
+      {
+        "constant_offset": 11952,
+        "constant": 480,
+        "store_offset": 11984,
+        "field_offset": 6,
+        "base_reg": 16
+      }
+    ]
+  },
+  {
+    "root": 2058,
+    "candidates": [
+      {
+        "constant_offset": 11356,
+        "constant": 480,
+        "store_offset": 11388,
+        "field_offset": 6,
+        "base_reg": 16
+      }
+    ]
+  }
+]

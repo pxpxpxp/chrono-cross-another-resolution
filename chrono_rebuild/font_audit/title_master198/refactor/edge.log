@@ -1,0 +1,79 @@
+warning: MIPS-I support is experimental
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: MIPS-I support is experimental
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'warning: cannot use small-data accesses for '-mabicalls'
+
+warning: cannot use small-data accesses for '-mabicalls'
+warning: MIPS-I support is experimental
+ld.lld: error: title stage exceeds owned extension
+     VMA      LMA     Size Align Out     In      Symbol
+   10000        0 801e4f10     1 . = 0x801f4f10
+801f4f10 801f4f10      2b5     4 .font
+801f4f10 801f4f10      234     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.font)
+801f4f10 801f4f10      234     1                 title_font
+801f5144 801f5144       7c     2         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.rodata.font)
+801f5144 801f5144       7c     1                 keys
+801f51c0 801f51c0        5     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.data.font)
+801f51c0 801f51c0        4     1                 scratch
+801f51c4 801f51c4        1     1                 failed
+801f51c5 801f51c5        0     1 
+801f51c5 801f51c5      17b     1 . = 0x801f5340
+801f5340 801f5340      c88    16 .text
+801f5340 801f5340        0    16         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text)
+801f5340 801f5340       10     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.continue_run)
+801f5340 801f5340       10     1                 continue_run
+801f5350 801f5350       60     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.release)
+801f5350 801f5350       60     1                 release
+801f53b0 801f53b0       30     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_common)
+801f53b0 801f53b0       30     1                 title_common
+801f53e0 801f53e0      114     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_disp)
+801f53e0 801f53e0      114     1                 title_disp
+801f54f4 801f54f4      660     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_draw)
+801f54f4 801f54f4      660     1                 title_draw
+801f5b54 801f5b54       f0     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_env)
+801f5b54 801f5b54       f0     1                 title_env
+801f5c44 801f5c44       68     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_rebuild)
+801f5c44 801f5c44       68     1                 title_rebuild
+801f5cac 801f5cac       10     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.title_run)
+801f5cac 801f5cac       10     1                 title_run
+801f5cbc 801f5cbc       24     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.edge)
+801f5cbc 801f5cbc       24     1                 edge
+801f5ce0 801f5ce0       b8     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.code_for)
+801f5ce0 801f5ce0       b8     1                 code_for
+801f5d98 801f5d98      230     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.text.run_x)
+801f5d98 801f5d98      230     1                 run_x
+801f5fd0 801f5fd0        0    16 .data
+801f5fd0 801f5fd0        0    16         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.data)
+801f5fd0 801f5fd0        8    16 .got
+801f5fd0 801f5fd0        8    16         <internal>:(.got)
+801f5fe0 801f5fe0        0    16 .bss
+801f5fe0 801f5fe0        0    16         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.bss)
+801f5fe0 801f5fe0        0     1 
+       0        0        0     1 .mdebug.abi32
+       0        0        0     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.mdebug.abi32)
+       0        0      180     4 .pdr
+       0        0      180     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.pdr)
+       0        0      bcf     1 .debug_loc
+       0        0      bcf     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_loc)
+       0        0      23a     1 .debug_abbrev
+       0        0      23a     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_abbrev)
+       0        0      892     1 .debug_info
+       0        0      892     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_info)
+       0        0      198     1 .debug_ranges
+       0        0      198     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_ranges)
+       0        0      248     1 .debug_str
+       0        0      248     1         <internal>:(.debug_str)
+       0        0      144     4 .debug_frame
+       0        0      144     4         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_frame)
+       0        0      7e3     1 .debug_line
+       0        0      7e3     1         chrono_rebuild/font_audit/title_master198/refactor/edge.elf.lto.o:(.debug_line)
+       0        0      120     4 .symtab
+       0        0      120     4         <internal>:(.symtab)
+       0        0       a1     1 .shstrtab
+       0        0       a1     1         <internal>:(.shstrtab)
+       0        0       9c     1 .strtab
+       0        0       9c     1         <internal>:(.strtab)

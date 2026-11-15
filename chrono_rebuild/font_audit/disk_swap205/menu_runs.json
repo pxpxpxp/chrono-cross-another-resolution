@@ -1,0 +1,10 @@
+[
+  {
+    "name": "disc2_candidate_swapmenus205",
+    "cue_before": "disc2_module204.cue",
+    "cue_after": "chrono_module195.cue",
+    "swap_frame": 7600,
+    "frames": 12001,
+    "exit_success": true
+  }
+]

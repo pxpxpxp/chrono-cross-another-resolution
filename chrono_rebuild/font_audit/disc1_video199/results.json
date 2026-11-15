@@ -1,0 +1,88 @@
+{
+  "source_sha256": "01a0716ed46b6bce7717be1f9220f9bf323cee52404c9cd7fd4ef747d41a98da",
+  "table_entries": 6059,
+  "empty_marked_entries": 441,
+  "sentinel_lba": 313052,
+  "table_lbas_monotonic": true,
+  "sector_types": {
+    "form1": 313198,
+    "form2": 4,
+    "other": 0
+  },
+  "patterns": {
+    "PSX_EXE_header": [
+      {
+        "lba": 38,
+        "payload_offset": 0,
+        "candidate_root": 0,
+        "root_sector_offset": 0
+      }
+    ],
+    "original_writer36": [
+      {
+        "lba": 46,
+        "payload_offset": 1076,
+        "candidate_root": 0,
+        "root_sector_offset": 8
+      }
+    ],
+    "original_startup172": [
+      {
+        "lba": 39,
+        "payload_offset": 8,
+        "candidate_root": 0,
+        "root_sector_offset": 1
+      }
+    ],
+    "literal_GP1": [
+      {
+        "lba": 206,
+        "payload_offset": 1392,
+        "candidate_root": 0,
+        "root_sector_offset": 168
+      },
+      {
+        "lba": 206,
+        "payload_offset": 1412,
+        "candidate_root": 0,
+        "root_sector_offset": 168
+      },
+      {
+        "lba": 206,
+        "payload_offset": 1768,
+        "candidate_root": 0,
+        "root_sector_offset": 168
+      },
+      {
+        "lba": 218,
+        "payload_offset": 1024,
+        "candidate_root": 0,
+        "root_sector_offset": 180
+      }
+    ],
+    "writer_address": [
+      {
+        "lba": 206,
+        "payload_offset": 1448,
+        "candidate_root": 0,
+        "root_sector_offset": 168
+      }
+    ],
+    "dispatch_slot_address": [],
+    "attract_caller_da390_32bytes": [
+      {
+        "lba": 445,
+        "payload_offset": 120,
+        "candidate_root": 4,
+        "root_sector_offset": 110
+      }
+    ]
+  },
+  "lui_direct_mmio_candidates": [],
+  "limits": [
+    "Form1 payload scan only; Form2 excluded, compressed or encoded code unclassified.",
+    "Aligned literal/signature matches are not executable classification.",
+    "LUI/direct-MMIO candidates may clobber base register in intervening instructions.",
+    "Root attribution is interval-based, not proof of native loader execution."
+  ]
+}

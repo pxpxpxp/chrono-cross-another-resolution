@@ -1,0 +1,5 @@
+{
+  "original_gpu_c_sha256": "62f98d37d8956a740f33b284547326c1da807bc294058d23e5a0539c0cb7adb8",
+  "candidate_gpu_c_sha256": "a540ffa5b40a042605bb7bd6f2c61a24a7b1ea603f9110487a1eea254e47729e",
+  "status": "source-only unapplied, no build authorized"
+}

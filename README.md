@@ -1,8 +1,10 @@
 # Chrono Cross: Another Resolution
 
-Private development backup for a game-side 240p menu research patch. **Not a release or a validated test patch.** No game, disc, BIOS, save, RAM, texture, or extracted font data is included. MiSTer Main is not modified.
+Private development backup for a game-side 240p research patch. **This repository is not a release.** Experimental Test206 was delivered separately with explicit limitations; final visual parity and whole-game/hardware validation remain open. No game, disc, BIOS, save, RAM, texture, or extracted font data is included. MiSTer Main is not modified.
 
 ## Where to resume
+
+Start with `docs/TEST206_AND_DISC2.md` for current195/204 implementations, Test206 verification, Disc2 source/runtime evidence and explicitly uninstalled198/208 prototypes. The older192 checkpoint below remains relevant to the retained menu appearance.
 
 - `chrono_rebuild/font_audit/integration192/` and `items_helper192/`: S-corrected 8px experiment derived from the consistent 9px master.
 - `integration186/` and `items_helper186/`: retained 9px Status baseline with native turquoise grid restoration.

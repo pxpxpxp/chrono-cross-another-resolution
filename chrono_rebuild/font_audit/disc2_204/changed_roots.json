@@ -1,0 +1,222 @@
+{
+  "discs": [
+    {
+      "path": "chrono_private/migrated_tmp/chrono_input/Chrono Cross (Disc 1).bin",
+      "sectors": 313202,
+      "last_nonzero_table_index": 6059,
+      "last_table_word": "0x84c6dc"
+    },
+    {
+      "path": "chrono_private/chrono_module195.bin",
+      "sectors": 313212,
+      "last_nonzero_table_index": 6063,
+      "last_table_word": "0x84c709"
+    },
+    {
+      "path": "chrono_private/disc2_input/extracted/Chrono Cross (Disc 2).bin",
+      "sectors": 315390,
+      "last_nonzero_table_index": 6059,
+      "last_table_word": "0x84cf68"
+    }
+  ],
+  "unchanged_native_files": 5614,
+  "changed_native_files": [
+    {
+      "root": 0,
+      "disc1_original": {
+        "lba": 38,
+        "end_lba": 334,
+        "bytes": 606208,
+        "sha256": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47",
+        "table_word": "0x26"
+      },
+      "disc1_195": {
+        "lba": 38,
+        "end_lba": 334,
+        "bytes": 606208,
+        "sha256": "63df4bbf083142b09df8bbdee0accbdfbb11631d9d42b284c14cec0ac84006c5",
+        "table_word": "0x26"
+      },
+      "disc2_original": {
+        "lba": 38,
+        "end_lba": 334,
+        "bytes": 606208,
+        "sha256": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47",
+        "table_word": "0x26"
+      },
+      "disc2_matches_original": true
+    },
+    {
+      "root": 38,
+      "disc1_original": {
+        "lba": 920,
+        "end_lba": 928,
+        "bytes": 15512,
+        "sha256": "3532bc6432f0a8482139d10a9fc9af2f9d7a63c13f772e9186b22310b5a362a0",
+        "table_word": "0x6d000398"
+      },
+      "disc1_195": {
+        "lba": 920,
+        "end_lba": 936,
+        "bytes": 32768,
+        "sha256": "aa481a346e60d90e765e25421a0c4b8fd5db14b2ddcfcca8f07736ca8793832e",
+        "table_word": "0x398"
+      },
+      "disc2_original": {
+        "lba": 920,
+        "end_lba": 928,
+        "bytes": 15512,
+        "sha256": "3532bc6432f0a8482139d10a9fc9af2f9d7a63c13f772e9186b22310b5a362a0",
+        "table_word": "0x6d000398"
+      },
+      "disc2_matches_original": true
+    },
+    {
+      "root": 40,
+      "disc1_original": {
+        "lba": 929,
+        "end_lba": 998,
+        "bytes": 140304,
+        "sha256": "a5f7b75b16cec65d01d27d45aefda690dea4d522090ffdcc17ca3acc3abe1780",
+        "table_word": "0x7e0003a1"
+      },
+      "disc1_195": {
+        "lba": 937,
+        "end_lba": 1008,
+        "bytes": 145320,
+        "sha256": "4b8950e3e99ae54f860e17e99d58d836211cad3ed52b3263eab19e7b5ba0877d",
+        "table_word": "0xb0003a9"
+      },
+      "disc2_original": {
+        "lba": 929,
+        "end_lba": 998,
+        "bytes": 140304,
+        "sha256": "a5f7b75b16cec65d01d27d45aefda690dea4d522090ffdcc17ca3acc3abe1780",
+        "table_word": "0x7e0003a1"
+      },
+      "disc2_matches_original": true
+    },
+    {
+      "root": 226,
+      "disc1_original": {
+        "lba": 5669,
+        "end_lba": 5697,
+        "bytes": 56664,
+        "sha256": "54acb56bcde178a195454ee6a320070cf22da11f95ce2c3a57a4ec82efa657eb",
+        "table_word": "0x55001625"
+      },
+      "disc1_195": {
+        "lba": 5679,
+        "end_lba": 5707,
+        "bytes": 57344,
+        "sha256": "eca25bb88c4354d0214fed5fdc07af3da66d18ebd987eadfca880778cc65cf8e",
+        "table_word": "0x162f"
+      },
+      "disc2_original": {
+        "lba": 5669,
+        "end_lba": 5697,
+        "bytes": 56664,
+        "sha256": "54acb56bcde178a195454ee6a320070cf22da11f95ce2c3a57a4ec82efa657eb",
+        "table_word": "0x55001625"
+      },
+      "disc2_matches_original": true
+    }
+  ],
+  "added_files": [
+    {
+      "root": 6060,
+      "disc1_original": null,
+      "disc1_195": {
+        "lba": 313062,
+        "end_lba": 313070,
+        "bytes": 16128,
+        "sha256": "e3c3df39373c8396af0b28b71be945d82ffd548e72dd76640a27dee49d815336",
+        "table_word": "0x2004c6e6"
+      },
+      "disc2_original": null,
+      "disc2_matches_original": false
+    },
+    {
+      "root": 6061,
+      "disc1_original": null,
+      "disc1_195": {
+        "lba": 313070,
+        "end_lba": 313078,
+        "bytes": 16128,
+        "sha256": "f7513b95403e4f900eb901fb0859b349ae606c0896c00557f68b99e23e42d999",
+        "table_word": "0x2004c6ee"
+      },
+      "disc2_original": null,
+      "disc2_matches_original": false
+    },
+    {
+      "root": 6062,
+      "disc1_original": null,
+      "disc1_195": {
+        "lba": 313078,
+        "end_lba": 313097,
+        "bytes": 38728,
+        "sha256": "3c204a15f90d2471a1e48487a6fba76a9231d85bb124bf51cfda66f4f190e5ce",
+        "table_word": "0x1704c6f6"
+      },
+      "disc2_original": null,
+      "disc2_matches_original": false
+    }
+  ],
+  "table_tail": {
+    "0": [
+      "0x46d9a",
+      "0x84c6dc",
+      "0x84c6dc",
+      "0x84c6dc",
+      "0x84c6dc",
+      "0x84c6dc",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "1": [
+      "0x46da4",
+      "0x84c6e6",
+      "0x84c6e6",
+      "0x84c6e6",
+      "0x84c6e6",
+      "0x84c6e6",
+      "0x2004c6e6",
+      "0x2004c6ee",
+      "0x1704c6f6",
+      "0x84c709",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "2": [
+      "0x84cf68",
+      "0x84cf68",
+      "0x84cf68",
+      "0x84cf68",
+      "0x84cf68",
+      "0x84cf68",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ]
+  }
+}

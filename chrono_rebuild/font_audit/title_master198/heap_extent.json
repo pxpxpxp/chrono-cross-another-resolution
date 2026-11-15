@@ -1,0 +1,254 @@
+[
+  {
+    "file": "chrono_private/module195_cold.ram",
+    "sha256": "bda38846fca6ee30042ce3947ac308d79465a75e96e28d41918a4da51c299e32",
+    "overlay_global": "0x801d2800",
+    "high_live_heap": [
+      {
+        "header": "0x801feff8",
+        "end": "0x0",
+        "status": 1,
+        "previous": "0x801f8f10",
+        "bytes": null
+      },
+      {
+        "header": "0x801f8f10",
+        "end": "0x801feff8",
+        "status": 1,
+        "previous": "0x801f8ee4",
+        "bytes": 24800
+      },
+      {
+        "header": "0x801f8ee4",
+        "end": "0x801f8f10",
+        "status": 1,
+        "previous": "0x801f5fbc",
+        "bytes": 36
+      },
+      {
+        "header": "0x801f5fbc",
+        "end": "0x801f8ee4",
+        "status": 1,
+        "previous": "0x8016eaec",
+        "bytes": 12064
+      }
+    ]
+  },
+  {
+    "file": "chrono_private/module195_continue_open197.ram",
+    "sha256": "e6484971bf138d2a423afdc7e0a13a271b1fcf8ebead516b4b218ee8e2b3408e",
+    "overlay_global": "0x801d2800",
+    "high_live_heap": [
+      {
+        "header": "0x801feff8",
+        "end": "0x0",
+        "status": 1,
+        "previous": "0x801f8f10",
+        "bytes": null
+      },
+      {
+        "header": "0x801f8f10",
+        "end": "0x801feff8",
+        "status": 1,
+        "previous": "0x801f8ee4",
+        "bytes": 24800
+      },
+      {
+        "header": "0x801f8ee4",
+        "end": "0x801f8f10",
+        "status": 1,
+        "previous": "0x801f5fbc",
+        "bytes": 36
+      },
+      {
+        "header": "0x801f5fbc",
+        "end": "0x801f8ee4",
+        "status": 1,
+        "previous": "0x801f5fa8",
+        "bytes": 12064
+      },
+      {
+        "header": "0x801f5fa8",
+        "end": "0x801f5fbc",
+        "status": 0,
+        "previous": "0x801d27f8",
+        "bytes": 12
+      },
+      {
+        "header": "0x801d27f8",
+        "end": "0x801f5fa8",
+        "status": 7,
+        "previous": "0x801caaf0",
+        "bytes": 145320
+      },
+      {
+        "header": "0x801caaf0",
+        "end": "0x801d27f8",
+        "status": 1,
+        "previous": "0x801c13c0",
+        "bytes": 32000
+      },
+      {
+        "header": "0x801c13c0",
+        "end": "0x801caaf0",
+        "status": 0,
+        "previous": "0x801c0198",
+        "bytes": 38696
+      },
+      {
+        "header": "0x801c0198",
+        "end": "0x801c13c0",
+        "status": 6,
+        "previous": "0x801bef70",
+        "bytes": 4640
+      }
+    ]
+  },
+  {
+    "file": "chrono_private/module195_continue_cancel_newgame197.ram",
+    "sha256": "531ca6e8a33432fe380bc5e74a203afb1bd72c1857a206f4173903abbb014419",
+    "overlay_global": "0x801d2800",
+    "high_live_heap": [
+      {
+        "header": "0x801feff8",
+        "end": "0x0",
+        "status": 1,
+        "previous": "0x801f8f10",
+        "bytes": null
+      },
+      {
+        "header": "0x801f8f10",
+        "end": "0x801feff8",
+        "status": 1,
+        "previous": "0x801f8ee4",
+        "bytes": 24800
+      },
+      {
+        "header": "0x801f8ee4",
+        "end": "0x801f8f10",
+        "status": 1,
+        "previous": "0x801f5fbc",
+        "bytes": 36
+      },
+      {
+        "header": "0x801f5fbc",
+        "end": "0x801f8ee4",
+        "status": 1,
+        "previous": "0x801f5fa8",
+        "bytes": 12064
+      },
+      {
+        "header": "0x801f5fa8",
+        "end": "0x801f5fbc",
+        "status": 0,
+        "previous": "0x801d27f8",
+        "bytes": 12
+      },
+      {
+        "header": "0x801d27f8",
+        "end": "0x801f5fa8",
+        "status": 7,
+        "previous": "0x801caaf0",
+        "bytes": 145320
+      },
+      {
+        "header": "0x801caaf0",
+        "end": "0x801d27f8",
+        "status": 1,
+        "previous": "0x801beae8",
+        "bytes": 32000
+      }
+    ]
+  },
+  {
+    "file": "chrono_private/original_cold_cancel_exact.ram",
+    "sha256": "45aee1288243c5b3b06228fd24a323068017729dc3ec4be4415c249d89f8e16f",
+    "overlay_global": "0x801d2800",
+    "high_live_heap": [
+      {
+        "header": "0x801feff8",
+        "end": "0x0",
+        "status": 1,
+        "previous": "0x801f8f10",
+        "bytes": null
+      },
+      {
+        "header": "0x801f8f10",
+        "end": "0x801feff8",
+        "status": 1,
+        "previous": "0x801f8ee4",
+        "bytes": 24800
+      },
+      {
+        "header": "0x801f8ee4",
+        "end": "0x801f8f10",
+        "status": 1,
+        "previous": "0x801f5fbc",
+        "bytes": 36
+      },
+      {
+        "header": "0x801f5fbc",
+        "end": "0x801f8ee4",
+        "status": 1,
+        "previous": "0x801f4c10",
+        "bytes": 12064
+      },
+      {
+        "header": "0x801f4c10",
+        "end": "0x801f5fbc",
+        "status": 0,
+        "previous": "0x801d27f8",
+        "bytes": 5028
+      },
+      {
+        "header": "0x801d27f8",
+        "end": "0x801f4c10",
+        "status": 7,
+        "previous": "0x801caaf0",
+        "bytes": 140304
+      },
+      {
+        "header": "0x801caaf0",
+        "end": "0x801d27f8",
+        "status": 1,
+        "previous": "0x8018d864",
+        "bytes": 32000
+      }
+    ]
+  },
+  {
+    "file": "chrono_private/original_cold_native_loaded.ram",
+    "sha256": "039be6e35b5c2b712682910933a026b65cd72c50666f88aba2c1f309c5871c41",
+    "overlay_global": "0x801d2800",
+    "high_live_heap": [
+      {
+        "header": "0x801feff8",
+        "end": "0x0",
+        "status": 1,
+        "previous": "0x801f8f10",
+        "bytes": null
+      },
+      {
+        "header": "0x801f8f10",
+        "end": "0x801feff8",
+        "status": 1,
+        "previous": "0x801f8ee4",
+        "bytes": 24800
+      },
+      {
+        "header": "0x801f8ee4",
+        "end": "0x801f8f10",
+        "status": 1,
+        "previous": "0x801f5fbc",
+        "bytes": 36
+      },
+      {
+        "header": "0x801f5fbc",
+        "end": "0x801f8ee4",
+        "status": 1,
+        "previous": "0x8016eaec",
+        "bytes": 12064
+      }
+    ]
+  }
+]

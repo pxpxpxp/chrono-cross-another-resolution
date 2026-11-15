@@ -1,0 +1,17 @@
+# Continued exact graph / state audit (source only)
+
+## New completeness blocker
+The prior 56-letter probe omitted native ellipsis: three period FT4 packets at (429,344), (433,344), (437,344), UV0e2c. Actual complete text is 59 packets, not56. A replacement must retain the ellipsis and include its width/fit. Prior width210/420 estimates were for words without these periods. Prior differential tests were valid only for the selected56 signatures, not whole prompt completeness.
+
+`audit_graph.py` parses four genuine retained chains: both buffers in module195_continue_open197 and the separate range202 capture. Bounded alignment/range/cycle/terminal checks pass. Exact head1cb65c (+3e80 secondbank),85 nodes. First59 text packets are contiguous40-byte records in reverse DMA order. Then12 textured FT4 frame pieces, three textured sprites interleaved with E1 page setters, native flat triangle cursor, four zero-length nodes, E6 packet and two native tail nodes before terminal. Metadata in graph_metadata.json contains geometry only, not texture/font pixels.
+
+Frame envelope x138..498,y320..416. Top/bottom tiled strips and corners must all participate in a widening; simply moving one right edge is incomplete. Cursor actual vertices (202,350),(202,362),(225,356), opcode20. Only slot1 selection observed here; no fabricated slot2 cursor signature accepted. Three E1 records setpage6d before each sprite. Frame FT4 page upper bits vary (one106d); preserve relevant page flags and avoid assuming allraw pagewords equal6d. Unused UV upper halfwords contain unrelated allocator contents; compare meaningful UV low16 only as existing compact parser does.
+
+No E3/E4/E5 command occurs in these85 nodes. Therefore there is no local clip epoch change, BUT the actual incoming draw environment remains external. Final GPU state or terminal alone cannot prove the inherited clip at submission. Any complete production guard must validate the submitted DRAWENV / known title_env copy context, not accept an arbitrary source chain solely from this collector. The two native tail nodes are not ordinary panel primitives and must remain untouched. No complete production frame mover or clip-ready gate is claimed.
+
+## Concrete state compaction, with bounded new assumptions
+`panel_contiguous.c` stores onebase instead of56packetIDs. Newstate20B versus240B, saving220B while covering59glyphs including ellipsis. Every acceptedpacket must have id==base+40*ordinal, alignedandRAMbounded. All59uniquebits required. Thus a different allocation/order layout failsclosed, not guessed. Afterready IDs reconstructexactly. Duplicate/missingperiods fail justlikeletters. No staleIDs can be queried after reset/failure. Terminal andepoch parameters remain supplied bycaller, NOT self-proven.
+
+ASan/UBSan `test_contiguous.c` passesbothbuffers inbothactualRAMs: complete59,each59omissions,duplicateperiod,noncontiguousID,terminal/epoch failure,IDbounds. Source may be used as a state-design prototype only.
+
+This is NOT a code-size win. Same isolated MIPS object compile: size total1404 vs896 oldobject (includingABIsectionoverhead); explicit extra period/fullIDguards cost508B. Earlier retained link still824Bover; this work neither removes that failure nor creates an installable wholepanel. No ownership bound changed. Frame/cursor checks would add furtherbudget. A sharedshape-table period entry could reduce this added branch cost in a subsequent source-only experiment, but must retain complete59/IDtests. No partialX2font conversion, runtime or disc edits performed.

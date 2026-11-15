@@ -1,0 +1,10 @@
+{
+  "input_sha256": "b1503dbca897a1ee7ed2172725f39209c2bf5fa471da6738d2c69a32b15b38bd",
+  "saved_sha256": "099572aae8789985531f2ac3817eda3c9f78bf63882b708257033921cdf6a46a",
+  "changed_bytes": 225,
+  "directory_xor_valid": true,
+  "native_save_header": "SC",
+  "cold_reload_completed": true,
+  "card_slot1_filename": "BASLUSP01041USCHRO00",
+  "scope": "Uninterrupted195coldload/saveconfirmed todisposablecopy thenfreshcoldload thatoutput. No game/user originals overwritten."
+}

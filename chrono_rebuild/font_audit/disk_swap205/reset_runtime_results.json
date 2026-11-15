@@ -1,0 +1,202 @@
+{
+  "complete_marker_present": true,
+  "declared_restore": false,
+  "restore_sequence_matched": false,
+  "records": 13734,
+  "malformed_lines": [],
+  "exact_initial_sequence_verified": true,
+  "classes": {
+    "verified_initial_core_sequence": {
+      "writes": {
+        "0": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "value_changes": {
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "resets": 1
+    },
+    "ram_execution_other_writer": {
+      "writes": {
+        "0": 3
+      },
+      "value_changes": {},
+      "resets": 3
+    },
+    "guarded_game_writer": {
+      "writes": {
+        "5": 6445,
+        "8": 3641,
+        "7": 3641
+      },
+      "value_changes": {
+        "5": 3635,
+        "8": 11,
+        "7": 4
+      },
+      "resets": 0
+    }
+  },
+  "ranges": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "start": 16,
+      "end": 255,
+      "span": 239,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "guarded_game_writer",
+      "start": 16,
+      "end": 256,
+      "span": 240,
+      "writes": 2,
+      "changed_writes": 2,
+      "first_frame": 222,
+      "last_frame": 15292
+    },
+    {
+      "classification": "guarded_game_writer",
+      "start": 26,
+      "end": 242,
+      "span": 216,
+      "writes": 3639,
+      "changed_writes": 2,
+      "first_frame": 467,
+      "last_frame": 17997
+    }
+  ],
+  "origins": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "x": 0,
+      "y": 2,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "guarded_game_writer",
+      "x": 0,
+      "y": 0,
+      "writes": 4628,
+      "changed_writes": 1818,
+      "first_frame": 222,
+      "last_frame": 17997
+    },
+    {
+      "classification": "guarded_game_writer",
+      "x": 320,
+      "y": 0,
+      "writes": 1429,
+      "changed_writes": 1429,
+      "first_frame": 469,
+      "last_frame": 15866
+    },
+    {
+      "classification": "guarded_game_writer",
+      "x": 480,
+      "y": 0,
+      "writes": 388,
+      "changed_writes": 388,
+      "first_frame": 846,
+      "last_frame": 17993
+    }
+  ],
+  "modes": [
+    {
+      "classification": "verified_initial_core_sequence",
+      "raw": 134217767,
+      "pal": false,
+      "rgb24": false,
+      "interlace": true,
+      "vertical_resolution_bit": true,
+      "horizontal_code": 3,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 0,
+      "last_frame": 0
+    },
+    {
+      "classification": "guarded_game_writer",
+      "raw": 134217728,
+      "pal": false,
+      "rgb24": false,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 0,
+      "writes": 2,
+      "changed_writes": 2,
+      "first_frame": 222,
+      "last_frame": 15292
+    },
+    {
+      "classification": "guarded_game_writer",
+      "raw": 134217729,
+      "pal": false,
+      "rgb24": false,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 1,
+      "writes": 2862,
+      "changed_writes": 5,
+      "first_frame": 467,
+      "last_frame": 15869
+    },
+    {
+      "classification": "guarded_game_writer",
+      "raw": 134217745,
+      "pal": false,
+      "rgb24": true,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 1,
+      "writes": 775,
+      "changed_writes": 2,
+      "first_frame": 846,
+      "last_frame": 17997
+    },
+    {
+      "classification": "guarded_game_writer",
+      "raw": 134217731,
+      "pal": false,
+      "rgb24": false,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 3,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 3277,
+      "last_frame": 3277
+    },
+    {
+      "classification": "guarded_game_writer",
+      "raw": 134217730,
+      "pal": false,
+      "rgb24": false,
+      "interlace": false,
+      "vertical_resolution_bit": false,
+      "horizontal_code": 2,
+      "writes": 1,
+      "changed_writes": 1,
+      "first_frame": 12596,
+      "last_frame": 12596
+    }
+  ],
+  "anomalies": [],
+  "limits": [
+    "Value change is relative to logged pre-write GPU register, not simply prior line.",
+    "Reset effects are reported separately; this log omits other commands and guest execution.",
+    "GPU frame counter is not necessarily harness frame. Range >240 is a diagnostic flag, not authorization to clamp.",
+    "Only exact first four initial records are excluded from game-request checks; other PC0 contexts remain visible."
+  ],
+  "resident_guard_intact": true
+}

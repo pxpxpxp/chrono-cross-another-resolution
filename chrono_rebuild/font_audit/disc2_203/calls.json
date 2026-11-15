@@ -1,0 +1,318 @@
+{
+  "target": "800127e0 PutDispEnv",
+  "calls": [
+    {
+      "lba": 133,
+      "offset": 1016,
+      "candidate_root": 0,
+      "root_byte_offset": 195576,
+      "nearby_constants": []
+    },
+    {
+      "lba": 135,
+      "offset": 808,
+      "candidate_root": 0,
+      "root_byte_offset": 199464,
+      "nearby_constants": []
+    },
+    {
+      "lba": 135,
+      "offset": 996,
+      "candidate_root": 0,
+      "root_byte_offset": 199652,
+      "nearby_constants": [
+        {
+          "relative_bytes": -68,
+          "register": 16,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 338,
+      "offset": 1348,
+      "candidate_root": 4,
+      "root_byte_offset": 7492,
+      "nearby_constants": []
+    },
+    {
+      "lba": 338,
+      "offset": 1820,
+      "candidate_root": 4,
+      "root_byte_offset": 7964,
+      "nearby_constants": []
+    },
+    {
+      "lba": 343,
+      "offset": 1992,
+      "candidate_root": 4,
+      "root_byte_offset": 18376,
+      "nearby_constants": []
+    },
+    {
+      "lba": 345,
+      "offset": 1440,
+      "candidate_root": 4,
+      "root_byte_offset": 21920,
+      "nearby_constants": []
+    },
+    {
+      "lba": 347,
+      "offset": 1936,
+      "candidate_root": 4,
+      "root_byte_offset": 26512,
+      "nearby_constants": []
+    },
+    {
+      "lba": 439,
+      "offset": 940,
+      "candidate_root": 4,
+      "root_byte_offset": 213932,
+      "nearby_constants": []
+    },
+    {
+      "lba": 442,
+      "offset": 1160,
+      "candidate_root": 4,
+      "root_byte_offset": 220296,
+      "nearby_constants": []
+    },
+    {
+      "lba": 445,
+      "offset": 128,
+      "candidate_root": 4,
+      "root_byte_offset": 225408,
+      "nearby_constants": []
+    },
+    {
+      "lba": 470,
+      "offset": 916,
+      "candidate_root": 5,
+      "root_byte_offset": 916,
+      "nearby_constants": [
+        {
+          "relative_bytes": -100,
+          "register": 4,
+          "constant": 1
+        },
+        {
+          "relative_bytes": -76,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 537,
+      "offset": 1000,
+      "candidate_root": 6,
+      "root_byte_offset": 134120,
+      "nearby_constants": [
+        {
+          "relative_bytes": -108,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 592,
+      "offset": 1020,
+      "candidate_root": 7,
+      "root_byte_offset": 5116,
+      "nearby_constants": [
+        {
+          "relative_bytes": -60,
+          "register": 4,
+          "constant": 1
+        },
+        {
+          "relative_bytes": -36,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 610,
+      "offset": 2020,
+      "candidate_root": 9,
+      "root_byte_offset": 8164,
+      "nearby_constants": [
+        {
+          "relative_bytes": -68,
+          "register": 4,
+          "constant": 1
+        },
+        {
+          "relative_bytes": -36,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 920,
+      "offset": 1236,
+      "candidate_root": 38,
+      "root_byte_offset": 1236,
+      "nearby_constants": [
+        {
+          "relative_bytes": -64,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 931,
+      "offset": 300,
+      "candidate_root": 40,
+      "root_byte_offset": 4396,
+      "nearby_constants": [
+        {
+          "relative_bytes": -48,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 931,
+      "offset": 1704,
+      "candidate_root": 40,
+      "root_byte_offset": 5800,
+      "nearby_constants": [
+        {
+          "relative_bytes": -48,
+          "register": 2,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 933,
+      "offset": 836,
+      "candidate_root": 40,
+      "root_byte_offset": 9028,
+      "nearby_constants": [
+        {
+          "relative_bytes": -68,
+          "register": 19,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 933,
+      "offset": 1612,
+      "candidate_root": 40,
+      "root_byte_offset": 9804,
+      "nearby_constants": []
+    },
+    {
+      "lba": 5670,
+      "offset": 1196,
+      "candidate_root": 226,
+      "root_byte_offset": 3244,
+      "nearby_constants": [
+        {
+          "relative_bytes": -112,
+          "register": 2,
+          "constant": 1
+        },
+        {
+          "relative_bytes": -64,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 5676,
+      "offset": 1572,
+      "candidate_root": 226,
+      "root_byte_offset": 15908,
+      "nearby_constants": [
+        {
+          "relative_bytes": -64,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 5680,
+      "offset": 1920,
+      "candidate_root": 226,
+      "root_byte_offset": 24448,
+      "nearby_constants": [
+        {
+          "relative_bytes": -64,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 116532,
+      "offset": 1428,
+      "candidate_root": 2054,
+      "root_byte_offset": 15764,
+      "nearby_constants": []
+    },
+    {
+      "lba": 116533,
+      "offset": 232,
+      "candidate_root": 2054,
+      "root_byte_offset": 16616,
+      "nearby_constants": []
+    },
+    {
+      "lba": 116542,
+      "offset": 1480,
+      "candidate_root": 2055,
+      "root_byte_offset": 5576,
+      "nearby_constants": [
+        {
+          "relative_bytes": -52,
+          "register": 16,
+          "constant": 1
+        },
+        {
+          "relative_bytes": -44,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    },
+    {
+      "lba": 116565,
+      "offset": 980,
+      "candidate_root": 2058,
+      "root_byte_offset": 15316,
+      "nearby_constants": []
+    },
+    {
+      "lba": 116565,
+      "offset": 1832,
+      "candidate_root": 2058,
+      "root_byte_offset": 16168,
+      "nearby_constants": []
+    },
+    {
+      "lba": 128381,
+      "offset": 1000,
+      "candidate_root": 2538,
+      "root_byte_offset": 134120,
+      "nearby_constants": [
+        {
+          "relative_bytes": -108,
+          "register": 4,
+          "constant": 1
+        }
+      ]
+    }
+  ],
+  "limitations": "Raw aligned JAL matches, not all indirect calls; preceding constants are candidates not proven DISPENV assignments."
+}

@@ -1,0 +1,8 @@
+warning: MIPS-I support is experimental
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+warning: cannot use small-data accesses for '-mabicalls'
+baseline section-layout logical 38728 end 0x80197950
+candidate section-layout logical 42056 end 0x80198650

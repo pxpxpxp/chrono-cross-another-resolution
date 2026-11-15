@@ -1,0 +1,14 @@
+{
+  "source_sha256": "b1503dbca897a1ee7ed2172725f39209c2bf5fa471da6738d2c69a32b15b38bd",
+  "output_sha256": "b1503dbca897a1ee7ed2172725f39209c2bf5fa471da6738d2c69a32b15b38bd",
+  "changed_bytes": 0,
+  "directory": [
+    {
+      "frame": 1,
+      "state": "0x51",
+      "length": 8192,
+      "name": "BASLUSP01041USCHRO00",
+      "xor_valid": true
+    }
+  ]
+}

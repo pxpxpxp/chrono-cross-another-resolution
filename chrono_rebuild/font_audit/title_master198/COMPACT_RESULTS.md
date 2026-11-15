@@ -1,0 +1,17 @@
+# Shared-shape collector compression results
+Isolated source only. panel_compact.c uses56ushortXpositions+56byteglyphindices+14shared4Bshape records=224Bdata, replacing1792Bper-packet metadata. Row membership332/350/368 selects26/15/15positions. ConstantCLUT2c3c/page0f, exactpacket9wordcount, reconstructedfourXY/fourUVcorners and all original maskedUVpadding rules retained. No color changes. Actual metadata generator proved reconstruction identities for all56records.
+
+ASan/UBSan differential against earlierexactprobe passed56signatures,17920single-bitpacketmutations and100000randompackets, including target-like styles/rows. Both collector versions retain explicitcomplete masks andduplicatebadflag. Actualbothbuffer/missingfield tests are retained separately. This proves equivalence to the conservative probe, NOT new terminal/epoch or wholepanelclip validation absent from thatprobe.
+
+MIPS object:624Btext+224Brodata=848B, versus2232B, saves1384B. Production-equivalent linked sizing includes retainedusedexports (important: an initialunreferencedLTOprobe removedunusedcollector and is NOT budgetevidence). With verifiedfont693B and title_drawminsize stage, unchangedlinker rejects:
+- text801f5340..801f61e8,3752B;
+- rodata224B ending801f62c8;
+- alignedBSSendpoint801f62e0;
+- ownedlimit801f5fa8: **824Bover**.
+No bound expanded. retained_combined.log preserves actualfailure. Up to75Bfont-gap could be deliberately reused but stillleavesatleast749Bdeficit before traversal integration, geometry andX2rendering. State240B also needs ownership. Therefore currentcompactiondoesnotjustify installation.
+
+## Justified ownership avenues, not permissions to install
+Current native title acquire calls allocator8003d8f4(size0xc000,policy1,group2), owns48KiB and drainsGPU beforefree8003d504. It releases before backgroundreload801d4330 and aftertitle/Continuefunctionreturn. These are proven currentlifetime entry/exit hooks. Existing retained originalContinue heap metadata reports92140Bfree interval; that oldsnapshot is evidenceofavailablecapacity atthatinstant, NOT reservation or fixedaddressownership acrossloads. A separately allocated smallrenderer/plan buffer using the nativeallocator could be viable if currentcold/rebuild/card-load snapshots prove space and full rollback/drain/release/quarantine paths. Prefer extending the sameowned allocation layout only after actualnativeallocation-capacity tests, never tailoverlap. Statebuffer expansion doesnotitselfprovideexecutableloader/storage.
+A separate codehelper needs an explicitlyauthorized owned allocation and nativehidden-fileloader at a main-thread safe point, validatedlength/hash/revision and a declaredPIC/relocation or provenfixedreservation address. Partyloader demonstrates API use but cannot simply be invoked whileCDbusy or beforetitle state permits; title helper must be loaded beforecallbackpublication and released before nativegroup/resource reload. No such title-specificloadsite/ownershipmanifest has yetbeenproved. Do not call the partyhelper or assume oldfreeinterval/zero bytesareowned. Current residentGP1guarddoesnot provideadditionaltypographycodeownership.
+
+Next bounded work should finish exact nativeframe/cursor/clip epoch membership and minimizeplan state, while parent decides whether a separately audited title-owned allocation/loader is justified. Current824Bdeficit remainsvisible; no partialX2conversion, installer or disc produced.

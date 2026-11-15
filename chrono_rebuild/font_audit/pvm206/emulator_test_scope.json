@@ -1,0 +1,36 @@
+{
+  "release": "PVM Test206",
+  "final_release": false,
+  "hardware_tested": false,
+  "late_disc2_save_available": false,
+  "disc1_candidate": 195,
+  "disc2_candidate": 204,
+  "observed_game_mode_result": "No unexpected interlaced/high-vertical requests in retained candidate tests; not exhaustive whole-game proof.",
+  "disc1_coverage": [
+    "cold boot/Continue/NewGame",
+    "early menu routes",
+    "native save/fresh reload",
+    "early battle/field return",
+    "opening movie/native reset",
+    "missing-card recovery"
+  ],
+  "disc2_coverage": [
+    "cold boot/Continue card selection",
+    "NewGame and early Disc1 save request correct disc",
+    "standard frontend Disc2-to-Disc1 swap followed by worldmap",
+    "post-swap Main menu owned helper identity",
+    "post-swap native reset/opening movie"
+  ],
+  "known_visual_gaps": [
+    "narrow/crowded typography and incomplete menu layout",
+    "goal mockups not fully implemented"
+  ],
+  "unverified": [
+    "authentic late Disc2 gameplay/save",
+    "story Disc1-to-Disc2 transition",
+    "endings/credits",
+    "generic GameOver",
+    "all possible scenes",
+    "physical PVM/MiSTer/PlayStation"
+  ]
+}

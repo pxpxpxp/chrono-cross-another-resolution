@@ -1,0 +1,17 @@
+{
+  ".entry": {
+    "address": "0x8018e220",
+    "bytes": 32,
+    "sha256": "f6899f42f88ce53e449d318bc94db3a0704f6979f2dc6aea59136c0c06f89c6f"
+  },
+  ".text": {
+    "address": "0x8018e240",
+    "bytes": 36628,
+    "sha256": "8ade4a147b38703c6466fb42855abb06332a8a1f33c5e6585f4871cafbf8416b"
+  },
+  ".rodata": {
+    "address": "0x80197154",
+    "bytes": 1981,
+    "sha256": "1f9b923116857731bbe24c27360c758b81b308fb6e22d525fd0f1e58c14f9e11"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": "isolated linked prototype, not runtime tested",
+  "main_bytes_occupied": 16080,
+  "main_remaining": 48,
+  "main_sha256": "edef3aa601bcef061caa80c2ccd11013e2840466e7a1b10e5f7bfe087cf0a6fb",
+  "main_sum": 845189,
+  "installer": "0x8018d8f0",
+  "helper": {
+    "bytes": 38280,
+    "entry": 24,
+    "checksum": 2208275304,
+    "sha256": "6dac72fb054cfd27ac242e88214831ef7c2e57af70a59798435b76efc81d1822",
+    "base": "0x8018e208",
+    "status": "linked helper prototype, no runtime ownership/load evidence",
+    "mips_guards": true
+  },
+  "boot_sha256": "8d746673598b06da5e383612036f53a1b1a89cbd0a2314f800b21abb5c537082",
+  "boot_boundaries": {
+    "prefix_end": "0x801f4f10",
+    "cleanup_end": "0x801f52c8",
+    "fallback_end": "0x801f5310"
+  },
+  "regenerated_hooks": [
+    "cc_elements_prepare",
+    "cc_equip_prepare",
+    "cc_elements_init",
+    "cc_equip_init",
+    "cc_saveload_init",
+    "cc_items_init",
+    "cc_equip_prepare",
+    "cc_allocate_prepare",
+    "cc_main_init",
+    "cc_putdrawenv",
+    "cc_status_publish",
+    "cc_status_submit",
+    "cc_status_prepare",
+    "cc_status_prepare"
+  ]
+}

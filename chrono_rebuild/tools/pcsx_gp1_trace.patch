@@ -1,0 +1,21 @@
+diff --git a/plugins/gpulib/gpu.c b/plugins/gpulib/gpu.c
+index f04e3a5..8a3e797 100644
+--- a/plugins/gpulib/gpu.c
++++ b/plugins/gpulib/gpu.c
+@@ -13,6 +13,8 @@
+ #include <string.h>
+ 
+ #include "gpu.h"
++#include "../../libpcsxcore/r3000a.h"
++#include "../../libpcsxcore/psxmem.h"
+ #include "gpu_timing.h"
+ #include "gpu_async.h"
+ #include "../../libpcsxcore/gpu.h" // meh
+@@ -376,6 +378,7 @@ long GPUshutdown(void)
+ void GPUwriteStatus(uint32_t data)
+ {
+   uint32_t cmd = data >> 24;
++  if (cmd == 8) fprintf(stderr, "CHRONO_GP1 mode=%08x pc=%08x ra=%08x env=%08x caller=%08x\n", data, psxRegs.pc, psxRegs.GPR.n.ra, psxRegs.GPR.n.s1, psxMemRead32(&psxRegs, psxRegs.GPR.n.sp+0x1c));
+   uint32_t fb_dirty = 1, frame;
+   int src_x, src_y, changed;
+ 

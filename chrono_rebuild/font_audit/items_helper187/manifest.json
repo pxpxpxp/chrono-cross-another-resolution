@@ -1,0 +1,9 @@
+{
+  "bytes": 38824,
+  "entry": 24,
+  "checksum": 3248290352,
+  "sha256": "8b8bef77a0c72159f4bce96063aff4314d6a001f0e79280aaa15acb760c9b63b",
+  "base": "0x8018e208",
+  "status": "linked helper prototype, no runtime ownership/load evidence",
+  "mips_guards": true
+}

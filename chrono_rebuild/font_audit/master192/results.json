@@ -1,0 +1,10 @@
+{
+  "glyphs": 78,
+  "pairs": 6084,
+  "independent_expected_hint_raster_match": true,
+  "opcode": "0x60",
+  "canaries": true,
+  "overlap_pairs": [],
+  "max_words_per_glyph": 76,
+  "scope": "Source-only role14, private actual RAM font input, not game runtime or optical parity"
+}

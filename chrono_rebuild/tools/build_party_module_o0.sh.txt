@@ -1,0 +1,38 @@
+#!/bin/sh
+# Private research module build. Not a release patch.
+set -eu
+cd "$(dirname "$0")/../.."
+export ZIG_GLOBAL_CACHE_DIR=/tmp/zigcache
+Z=/tmp/chrono_zig/ziglang/zig
+F="-target mipsel-freestanding -march=mips1 -msoft-float -mno-abicalls -fno-pic -G0 -fno-sanitize=all -ffreestanding -fno-builtin -fno-unwind-tables -fno-asynchronous-unwind-tables"
+$Z cc $F -Os -c chrono_rebuild/tools/status_text_runs_export.c -o /tmp/status_text_runs.o
+$Z cc $F -O0 -nostdlib -Wl,-T,chrono_rebuild/tools/party_hook.ld,-e,cc_draw,--no-gc-sections chrono_rebuild/tools/party_hook.c /tmp/status_text_runs.o -o /tmp/chrono_hook.elf
+$Z objcopy -O binary /tmp/chrono_hook.elf /tmp/chrono_hook.bin
+cp /tmp/chrono_hook.bin /tmp/party_next.bin
+python - <<'PY'
+from pathlib import Path
+import subprocess
+b=Path('/tmp/party_next.bin').read_bytes();assert 0<len(b)<0x3f00
+b=b.ljust(0x3f00,b'\0');Path('/tmp/party_next.bin').write_bytes(b)
+s=Path('chrono_rebuild/tools/party_module_boot.S').read_text().replace('MODULE_SIZE',str(len(b))).replace('MODULE_SUM',str(sum(b)))
+sym=subprocess.check_output(['nm','/tmp/chrono_hook.elf'],text=True)
+a=next(l.split()[0] for l in sym.splitlines() if l.endswith(' cc_status_prepare'))
+s=s.replace('STATUS_PREPARE','0x'+a)
+for token,name,op in [('ELEMENT_PREP','cc_elements_prepare',0),('EQUIP_PREP','cc_equip_prepare',0),('ELEMENT_INIT','cc_elements_init',0),('EQUIP_INIT','cc_equip_init',0),('ITEM_INIT','cc_items_init',0),('EQUIP_DIRECT_JAL','cc_equip_prepare',0x0c000000),('DIRECT_PREP_JAL','cc_status_prepare',0x0c000000),('MAIN_INIT','cc_main_init',0),('STATUS_PUBLISH_JUMP','cc_status_publish',0x08000000),('STATUS_SUBMIT_JAL','cc_status_submit',0x0c000000)]:
+ addr=int(next(l.split()[0] for l in sym.splitlines() if l.endswith(' '+name)),16)
+ value=addr if not op else op|((addr>>2)&0x3ffffff)
+ s=s.replace(token,hex(value))
+Path('/tmp/party_module_boot.S').write_text(s)
+PY
+/tmp/chrono_zig/ziglang/zig cc -target mipsel-freestanding -march=mips1 -msoft-float -mno-abicalls -fno-pic -nostdlib -Wl,-T,chrono_rebuild/tools/party_boot.ld,-e,boot /tmp/party_module_boot.S -o /tmp/party_module_boot.elf
+python - <<'PY'
+from pathlib import Path
+import struct
+b=Path('/tmp/party_module_boot.elf').read_bytes();off=struct.unpack_from('<I',b,32)[0];esz,n,idx=struct.unpack_from('<HHH',b,46)
+hs=[struct.unpack_from('<10I',b,off+i*esz)for i in range(n)];h=hs[idx];names=b[h[4]:h[4]+h[5]]
+for h in hs:
+ if names[h[0]:].split(b'\0')[0]==b'.text':
+  assert h[3]==0x801f4c10 and h[5]<=5016
+  Path('/tmp/party_module_boot.bin').write_bytes(b[h[4]:h[4]+h[5]])
+  print('bootstrap bytes',h[5])
+PY

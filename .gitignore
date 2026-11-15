@@ -1,0 +1,33 @@
+# Private game/fixture and generated output must never enter this repository.
+chrono_private/
+*.bin
+*.iso
+*.cue
+*.chd
+*.rom
+*.mcd
+*.mcr
+*.ram
+*.state
+*.sav
+*.elf
+*.o
+*.so
+*.dll
+*.exe
+*.bps
+*.ips
+*.xdelta
+*.png
+*.jpg
+*.gif
+__pycache__/
+zigcache/
+.cache/
+.env
+.env.*
+# The only permitted archive is the audited source-only history.
+*.zip
+*.7z
+*.gz
+!archive/development-source-history.tar.gz

@@ -1,0 +1,69 @@
+diff --git a/frontend/libretro.c b/frontend/libretro.c
+index 734fc30..c588548 100644
+--- a/frontend/libretro.c
++++ b/frontend/libretro.c
+@@ -1,3 +1,5 @@
++
++#include <unistd.h>
+ /*
+  * (C) notaz, 2012,2014,2015
+  *
+@@ -3566,6 +3568,8 @@ void retro_run(void)
+    psxRegs.stop = 0;
+    psxCpu->Execute(&psxRegs);
+ 
++   if(getenv("CC_GAMEHOOK")){static unsigned cf;if(++cf%100==0){char m[128];int n=snprintf(m,sizeof(m),"CC_CPU %u pc=%08x sp=%08x ra=%08x gp=%08x\n",cf,psxRegs.pc,psxRegs.GPR.n.sp,psxRegs.GPR.n.ra,psxRegs.GPR.n.gp);write(2,m,n);}}
++
+    if (pl_rearmed_cbs.fskip_dirty) {
+       if (frameskip_counter >= frameskip_interval || !pl_rearmed_cbs.fskip_force)
+          frameskip_counter = 0;
+diff --git a/plugins/gpulib/gpu.c b/plugins/gpulib/gpu.c
+index f04e3a5..5ccce73 100644
+--- a/plugins/gpulib/gpu.c
++++ b/plugins/gpulib/gpu.c
+@@ -13,6 +13,10 @@
+ #include <string.h>
+ 
+ #include "gpu.h"
++#include "chrono_transform.h"
++static int cc_active,cc_naming;
++#include "../../libpcsxcore/r3000a.h"
++#include "../../libpcsxcore/psxmem.h"
+ #include "gpu_timing.h"
+ #include "gpu_async.h"
+ #include "../../libpcsxcore/gpu.h" // meh
+@@ -376,6 +380,8 @@ long GPUshutdown(void)
+ void GPUwriteStatus(uint32_t data)
+ {
+   uint32_t cmd = data >> 24;
++  if(cmd==8) { cc_naming=(data==0x08000026);cc_active=cc_naming && getenv("CC_TRANSFORM"); if(cc_active)data&=~0x24; }
++  if (cmd == 8) fprintf(stderr, "CHRONO_GP1 mode=%08x pc=%08x ra=%08x env=%08x caller=%08x\n", data, psxRegs.pc, psxRegs.GPR.n.ra, psxRegs.GPR.n.s1, psxMemRead32(&psxRegs, psxRegs.GPR.n.sp+0x1c));
+   uint32_t fb_dirty = 1, frame;
+   int src_x, src_y, changed;
+ 
+@@ -962,6 +968,7 @@ long GPUdmaChain(uint32_t *rambase, uint32_t start_addr,
+   int cpu_cycles_sum = 0;
+   int cpu_cycles_last = 0;
+ 
++  if(cc_naming || getenv("CC_DUMP_VRAM")){ FILE*f=fopen("/tmp/chrono_runtime/vram.bin","wb");if(f){fwrite(gpu.vram,2,1024*512,f);fclose(f);} }
+   preload(rambase + (start_addr & 0x1fffff) / 4);
+ 
+   if (unlikely(gpu.cmd_len > 0))
+@@ -994,7 +1001,10 @@ long GPUdmaChain(uint32_t *rambase, uint32_t start_addr,
+     }
+ 
+     if (len) {
+-      left = do_cmd_buffer(&gpu, list + 1, len, &cpu_cycles_sum, &cpu_cycles_last);
++      uint32_t transformed[512];
++      uint32_t *cmds=list+1; int transformed_len=len;
++      if(cc_active && len<256){transformed_len=cc_packet(cmds,len,transformed);cmds=transformed;}
++      left = do_cmd_buffer(&gpu, cmds, transformed_len, &cpu_cycles_sum, &cpu_cycles_last);
+       if (left) {
+         memcpy(gpu.cmd_buffer, list + 1 + len - left, left * 4);
+         gpu.cmd_len = left;
+@@ -1279,3 +1289,5 @@ void SysPrintf(const char *fmt, ...)
+ #endif
+ 
+ // vim:shiftwidth=2:expandtab
++
++void cc_dump_vram(void) {FILE*f=fopen("/tmp/chrono_runtime/vram.bin","wb"); if(f){fwrite(gpu.vram,2,1024*512,f);fclose(f);}}

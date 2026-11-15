@@ -1,0 +1,320 @@
+{
+  "log_files_with_mode_trace": 51,
+  "executed_game_modes": {
+    "08000002": 32,
+    "08000001": 11255,
+    "08000000": 1,
+    "08000011": 249,
+    "08000003": 2
+  },
+  "executed_interlaced_writes": [],
+  "emulator_initialization_interlaced_writes": [
+    {
+      "file": "module192_allocate_actual.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_allocate_cancelled.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_allocate_field.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_approach.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_award.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_back2.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_back_main.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_counter.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_dismiss.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_door.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_escape.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_exit_field.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_items.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_items_again.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_items_reentry.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_main.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_reentered_main.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_restaurant.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_room.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_route_start.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_status.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_bone_status_back.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_cold.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_controller_battle.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_controller_custom.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_controller_field.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_controller_focus.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_controller_quit.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_counter_talk.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_counter_talk2.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_element_shop.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_fireball_purchase.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_more_customize.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_more_elements.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_more_equip.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_more_saveload_menu.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_postshop_main.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_postshop_status.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_postshop_status_back.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_buy.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_choice.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_exited.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_front.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_list.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_probe.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_purchased.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_shop_quantity.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_southeast_probe.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_vendor_approach.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_vendor_dialogue.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    },
+    {
+      "file": "module192_vendor_probe.log",
+      "mode": "08000027",
+      "pc": "00000000",
+      "ra": "f0001234"
+    }
+  ],
+  "scope": "All retained Test192 logs, not exhaustive game coverage."
+}

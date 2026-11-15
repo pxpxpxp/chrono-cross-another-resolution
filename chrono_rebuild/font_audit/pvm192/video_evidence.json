@@ -1,0 +1,306 @@
+{
+  "scope": "192 emulator HLE/interpreter: cold native-card load and retained-state menu/field transitions. Initial HLE BIOS GPU initialization listed separately, not a game CPU write. Not physical hardware proof; not every menu/battle/Disc2 tested.",
+  "source_reference": "Emulator libpcsxcore/psxbios.c gpu_ctl_def and boot initialization emit08000027 withPC0/RAf0001234 beforegameCPU. GPUfreeze may separately replay savedregisters.",
+  "scenes": {
+    "cold": {
+      "live_gp1_modes": [
+        "08000000",
+        "08000001",
+        "08000003",
+        "08000011"
+      ],
+      "live_writes": 960,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          256,
+          240
+        ],
+        [
+          320,
+          240
+        ],
+        [
+          640,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ]
+    },
+    "postshop_main": {
+      "live_gp1_modes": [
+        "08000001",
+        "08000002"
+      ],
+      "live_writes": 53,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          320,
+          240
+        ],
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "postshop_status": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "postshop_status_back": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "allocate_field": {
+      "live_gp1_modes": [
+        "08000001",
+        "08000002"
+      ],
+      "live_writes": 199,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          320,
+          240
+        ],
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        320,
+        240
+      ]
+    },
+    "bone_items": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "bone_status": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "bone_items_again": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "bone_reentered_main": {
+      "live_gp1_modes": [
+        "08000001",
+        "08000002"
+      ],
+      "live_writes": 53,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          320,
+          240
+        ],
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "more_equip": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "more_elements": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "more_customize": {
+      "live_gp1_modes": [
+        "08000002"
+      ],
+      "live_writes": 1,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        512,
+        240
+      ]
+    },
+    "more_saveload_menu": {
+      "live_gp1_modes": [
+        "08000002",
+        "08000003"
+      ],
+      "live_writes": 2,
+      "interlace_bit5_clear": true,
+      "high_vertical_bit2_clear": true,
+      "capture_sizes": [
+        [
+          512,
+          240
+        ],
+        [
+          640,
+          240
+        ]
+      ],
+      "emulator_initialization_writes": [
+        "08000027"
+      ],
+      "final_png_size": [
+        640,
+        240
+      ]
+    }
+  }
+}

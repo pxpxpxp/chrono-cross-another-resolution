@@ -1,0 +1,626 @@
+{
+  "scope": "Retained Test192 logs only. HLE BIOS boot 08000027 excluded by exact value/PC/RA tuple. Static native interlace capability remains; unvisited paths and hardware not proven. Logs can overlap replayed routes, so write count is not unique gameplay coverage.",
+  "files": [
+    {
+      "file": "module192_allocate_actual.log",
+      "sha256": "88cd3bcb80c05da02efa86c0590af44243008c5e8f7d976863ff39baf7ff64ec",
+      "game_writes": 2,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_allocate_cancelled.log",
+      "sha256": "bfdba6faf03445a4f304fcb0f651ed9e3910fd9bc18c1f6fe5aaf9aa4413ae61",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_allocate_field.log",
+      "sha256": "5a0ac82f9d6dbdec99d12e496c8f210e6e8d5bb114501518ef7e19c0cc25c790",
+      "game_writes": 199,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_approach.log",
+      "sha256": "1cfda3d4085643f7d5249c10f99df71f6810ec58603c4591c33dfca4bd984a45",
+      "game_writes": 452,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_award.log",
+      "sha256": "f7cc65c72de273b2693b91302dd51ab9fb37a8e96c9bc6cea5d2de278b181ea1",
+      "game_writes": 451,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_back2.log",
+      "sha256": "16894698a0cc23404a89e7a29f0d136a0f59e0350b344c62ffb10b0b7fd2bdc1",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_back_main.log",
+      "sha256": "11f8a361c0c3352aaa219b92e7205ff263914eafab718f8492e4da02fdf2f5a8",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_counter.log",
+      "sha256": "127eb7f1a4b52e9f71ebed934852d32c0ad0fa1838da7bacb14efa79ff3565ad",
+      "game_writes": 1502,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_dismiss.log",
+      "sha256": "db1226226dc0d440a638b9fa3b6d3ebd8a0a4f4053428a6ea54ff6cb8dd4e835",
+      "game_writes": 452,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_door.log",
+      "sha256": "b313efeda705daed7bb090a0fbcdcbfbbbadbe73e9f267e77181e3986a2b032f",
+      "game_writes": 1502,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_escape.log",
+      "sha256": "ca4ef11eae7c5cd134fd2e1f6d573324dd6b025aacaa0066355292e3983132a6",
+      "game_writes": 201,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_exit_field.log",
+      "sha256": "d7ee5a1da51acf3deee1f6fe95456312174837b0414dfdf8e2351dba70b4b852",
+      "game_writes": 299,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_items.log",
+      "sha256": "b70c8722c84583412ba2560c603fd6e3bfc760e22f015edd176d4dc07a05385d",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_items_again.log",
+      "sha256": "8824a176958942bcb60c40ed8bd290deb439a25c141ae8e5aa9cf99ad9e35d49",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_items_reentry.log",
+      "sha256": "9eb3455231b13fabc847454b2e56199bcf12e1bf0cf53463d051a8b5c4a7d4ea",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_main.log",
+      "sha256": "a1ff2828673b04a94aca4604712b2b5f48a80adfceb46298c5a1f71fb24c5c41",
+      "game_writes": 53,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_reentered_main.log",
+      "sha256": "f3e7394beef820fe71c90f87fcb99cdc92648924cb521cf64ede15c3426967e8",
+      "game_writes": 53,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_restaurant.log",
+      "sha256": "39d0cd51ded7b1b3ea93b741241592f65bf7748929bdaf570b6259cc0703ddd6",
+      "game_writes": 1155,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_room.log",
+      "sha256": "8151a77a9f6c11d23912dada90f337a212435bc822be78cf33967003ab6d1d48",
+      "game_writes": 729,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_route_start.log",
+      "sha256": "a3c945a948d2b81202c66650e5a315d0ed8b3fecd1c34cf78145bfdd15e5488f",
+      "game_writes": 201,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_status.log",
+      "sha256": "0b6b54d079707cebb8147308d15d466f1ebc2c8422d225774f1c758705253221",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_bone_status_back.log",
+      "sha256": "37822cfaec910f8850cf65384e79c174c2f49cd663b70c137e7c133ea4e32863",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_clean_default_dream.log",
+      "sha256": "15b878bd8757ac0619ce1fb68883a8e54e917932e77dc1f072122f540163bf40",
+      "game_writes": 2229,
+      "modes": [
+        "08000001",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_clean_default_name.log",
+      "sha256": "2f90627b71e5bd11a82cf744da99ee53006b9fb2f5c8842718c286000076cc0a",
+      "game_writes": 558,
+      "modes": [
+        "08000001",
+        "08000002",
+        "08000003",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_clean_newgame_prompt.log",
+      "sha256": "e76199ea65f435a7befeeb846077a59ab75314ddfbc733fddc2dd9a25976b412",
+      "game_writes": 779,
+      "modes": [
+        "08000000",
+        "08000001",
+        "08000003",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_cold.log",
+      "sha256": "ca42c6685501c08173bfa91c850bd027cb78440f079719344b5f8c42c67ffe23",
+      "game_writes": 960,
+      "modes": [
+        "08000000",
+        "08000001",
+        "08000003",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_controller_battle.log",
+      "sha256": "e2590a8e7bc1b8204d21ca4c95ad237b657df132dc23218a4bcdf16d93b312e4",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_controller_custom.log",
+      "sha256": "e89e1404da82a983f6362cf2d5cb34fc08741ce1696efbbbe8d984c03d542b8c",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_controller_field.log",
+      "sha256": "b126dc1828ec9996fdb5247bbf4eae646186070ab0a7724b945fda1223e3c1f9",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_controller_focus.log",
+      "sha256": "c518e8c87ebca45f5e4c9f414cd9ee396d9d6f8c9068de7e6f94c5b73f9efa7f",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_controller_quit.log",
+      "sha256": "64cf63b562349946084a5e7b280c948fe5caacac061a144b0f786350f49fdd55",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_counter_talk.log",
+      "sha256": "8f510ca21bf5de9860940d589bcf290f206638578f5b5fa0e7dabc082a968e75",
+      "game_writes": 252,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_counter_talk2.log",
+      "sha256": "3464baaa518476568c865d6d1a6481135bd3e61b04fe65e03536989b5fe0843f",
+      "game_writes": 251,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_default_dream.log",
+      "sha256": "15b878bd8757ac0619ce1fb68883a8e54e917932e77dc1f072122f540163bf40",
+      "game_writes": 2229,
+      "modes": [
+        "08000001",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_default_name.log",
+      "sha256": "2f90627b71e5bd11a82cf744da99ee53006b9fb2f5c8842718c286000076cc0a",
+      "game_writes": 558,
+      "modes": [
+        "08000001",
+        "08000002",
+        "08000003",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_dream_done.log",
+      "sha256": "616ee67fd3f31424a4f37ffd37eb856b20484ee026b94b704d6025deb3312ec1",
+      "game_writes": 1749,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_element_shop.log",
+      "sha256": "9ebe341f1ea84142552d0fb39317e501248fde2aa56965b8be2bd758149e59a0",
+      "game_writes": 402,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_fireball_purchase.log",
+      "sha256": "8a703d0822a697a512a17949dbd4a7ba0f54f541256161d2c506fb0b4621f50d",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_main_focus_customize.log",
+      "sha256": "4d7654803aa9110dae8f8198053f735bac64f9bc39d89014a340a8142883e1d4",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_main_focus_elements.log",
+      "sha256": "1e6062c1a5cdf7e0ca91a7aeda75b48ba12f8e484092ab07b3db85f319329871",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_main_focus_equip.log",
+      "sha256": "ed47fb65873905c9e87dd599aed4489b71006cfd714bb65eba130555791cafe3",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_main_focus_items.log",
+      "sha256": "e1275fc2b36b467647cb30d50d466a52e29431bcf4192df7cde83127c26ee7f0",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_main_focus_saveload.log",
+      "sha256": "ec75efcc50d56f088cd57f681fd40e2c96dbc67e3a15e9be51e0fab74ec7f07b",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_more_customize.log",
+      "sha256": "6ce1b22deae0f50f903c7bfff9f462c61dc80f76a6e185d51d82ef4614d4bd9f",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_more_elements.log",
+      "sha256": "f3f48af1ea07346b6ccc1c453fb84c3db35faf9dbf1867d1b7fd7f78e7b4a735",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_more_equip.log",
+      "sha256": "089e69dc042f6581f9bd4358ce9be3fd6e3c93012d507ad20bbdb15ac91fc633",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_more_saveload_menu.log",
+      "sha256": "a3c5a4cb1d50800d87b0fcf823864ab6f1bb692f5e97035883cba0317896b1d4",
+      "game_writes": 2,
+      "modes": [
+        "08000002",
+        "08000003"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_newgame_prompt.log",
+      "sha256": "e76199ea65f435a7befeeb846077a59ab75314ddfbc733fddc2dd9a25976b412",
+      "game_writes": 779,
+      "modes": [
+        "08000000",
+        "08000001",
+        "08000003",
+        "08000011"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_postshop_main.log",
+      "sha256": "81e62e914bbf7ae31fd31ad0988f0e9778cfd4074bbd725bcb40fb8da93b361b",
+      "game_writes": 53,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_postshop_status.log",
+      "sha256": "f194f4c5addfa0a175be582dc780a6b622781958dbc936df43535c36ec85bbe5",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_postshop_status_back.log",
+      "sha256": "3a8e1b89d1cf12080c61ea9c64a2ab071fa1061665e7a293c212213dec337e16",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_buy.log",
+      "sha256": "5f27d77af0d150f733e3456f14ea1ddc1e1d6bdeab29fcb4109168d910a4b5af",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_choice.log",
+      "sha256": "e43f4369a17e67cdc6c888ae4c0035717ea9ce404b57ded8e02bccc7151954ee",
+      "game_writes": 251,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_exited.log",
+      "sha256": "b10d2d14631e5cec5cde4d15fb70eb19876cc5e53b57852d7c3f2e2f360c2f12",
+      "game_writes": 375,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_front.log",
+      "sha256": "6c3e2afd7e6862062f1f0d8bab0dad701c08ca7dff10edbf2e7572173509dd81",
+      "game_writes": 351,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_list.log",
+      "sha256": "c43d290a7253aa0009a48d5ffec6ddbf869302dc4c5fa3a0049e68a781923ff8",
+      "game_writes": 56,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_probe.log",
+      "sha256": "7b35f4b6fc3009b13d708926c613baca006fe21c12f8d3861af5c77a797f1757",
+      "game_writes": 252,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_purchased.log",
+      "sha256": "a2fe5aa1a09c977dff5c3e454ba3238e2b3a4b4fea06c73359c1d94cb1849b84",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_shop_quantity.log",
+      "sha256": "ad0a998fb7b8ec52ecb41d967b400252aa2b9ff88aaee0cf6ff2632c25c8a647",
+      "game_writes": 1,
+      "modes": [
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_southeast_probe.log",
+      "sha256": "7181eed15d942a1d93bd9a0a54797190e611f98d917cc7a1a9dc0fb4317c7be3",
+      "game_writes": 206,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_three_party_actual.log",
+      "sha256": "d5355115ce0624302067c8f55bf64afb00dce42d46c98a9079ae3b4e4f7173d1",
+      "game_writes": 451,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_three_party_ready.log",
+      "sha256": "2d1cc50956a5f89321c581a954f7e7c9eeb16b5f90326054a083605dc6e8830a",
+      "game_writes": 54,
+      "modes": [
+        "08000001",
+        "08000002"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_vendor_approach.log",
+      "sha256": "510875877a1d6073a9b30caede426fac5c178488c28956b75b436ab354c6ca0e",
+      "game_writes": 301,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_vendor_dialogue.log",
+      "sha256": "552c99cb605f3abd8f42dff9098b85a8c3884f5112b3ef7b629e242c8dfce958",
+      "game_writes": 302,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    },
+    {
+      "file": "module192_vendor_probe.log",
+      "sha256": "77df5cdfb4707fc7023a185cccf66818846426ddd48a75503b71264b3245e359",
+      "game_writes": 252,
+      "modes": [
+        "08000001"
+      ],
+      "hle_boot_events": 1
+    }
+  ],
+  "executed_game_modes": {
+    "08000000": 3,
+    "08000001": 19270,
+    "08000002": 40,
+    "08000003": 6,
+    "08000011": 1611
+  },
+  "executed_game_writes": 20930,
+  "game_interlace_or_high_vertical_events": [],
+  "hle_boot_event_count": 65
+}

@@ -10,3 +10,6 @@ Actual192 postshopStatus RAM at80012990 contains SLTI v0,v1,257; at80012994 BNEZ
 
 ## Conclusion
 Test192 has demonstrated progressive output on tested cold load/menu/field paths, but has NOT removed every interlace-capable instruction or proven all whole-game paths. Battle, all FMV cases, unvisited menus, errors and Disc2 remain incomplete coverage. No blind global mask should be claimed safe without checking all GPU-control writers and consumers that poll field/parity state. No MiSTer Main/core/emulator behavior changes are authorized as a substitute for game-side work.
+
+## Expanded reproducible ledger
+`audit_all_modes.py` now hashes and reads all65 retained Test192 logs. It finds20,930 game-side mode writes, zero interlace/high-vertical events and65 exact HLE initialization events. `current_trace_ledger.json` records each log hash and counts. These include repeated/replayed paths and must not be interpreted as unique gameplay coverage. The original51-log snapshot above remains historical evidence, not the latest aggregate. The clean-environment naming/intro replay explicitly disables optional research transformations and guest hooks. Static capability and whole-game/hardware gaps remain unchanged.

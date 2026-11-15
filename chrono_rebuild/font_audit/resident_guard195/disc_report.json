@@ -1,0 +1,12 @@
+{
+  "status": "Controlled private cold-test only, no release",
+  "source_sha256": "6057cf05f34a1990a2b22d828a2500aa76972b009cb39a6c6c83a04feb102841",
+  "output_sha256": "0e41b04394dc211f20908d79a9536d12d48c3d6a175096ac91529b651394cd6e",
+  "startup_sha256": "e318d5d9c099acc5f6b7c0100469301d4bb1b584e8a3f3067f2ad59f5c3eb251",
+  "changed_sectors": [
+    39,
+    46
+  ],
+  "writer_jump": "80013c34 ->80010084",
+  "edc_ecc_verified": true
+}

@@ -1,0 +1,189 @@
+{
+  "putdispenv": "800127e0",
+  "vsync": "800278e4",
+  "resident_direct_putdispenv_callers": [
+    "0x8003f3f8",
+    "0x80040328",
+    "0x800403e4"
+  ],
+  "literal_gp1_pointers": [
+    "0x80063d70",
+    "0x80063d84",
+    "0x80063ee8",
+    "0x80069c00"
+  ],
+  "writer_copies": [
+    "0x80013c34"
+  ],
+  "ram_observations": [
+    {
+      "file": "module195_cold.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_counter_talk.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_counter_talk2.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_default_dream.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_default_name.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_dream_done.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_element_shop.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_fireball_purchase.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_postshop_main.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_postshop_status.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_buy.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_choice.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_exited.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_front.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_list.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_probe.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_purchased.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_shop_quantity.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_southeast_probe.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_three_party_actual.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_three_party_ready.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_vendor_approach.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_vendor_dialogue.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    },
+    {
+      "file": "module195_vendor_probe.ram",
+      "unpatched_exact_writer_copies": [],
+      "dispatch_slot": "0x80013c34",
+      "gp1_pointer": "0x1f801814",
+      "vsync_gpu_pointer": "0x1f801814"
+    }
+  ],
+  "limits": "Exact-pattern copies only, not semantically equivalent or compressed/unloaded code. Disc 2 input unavailable."
+}

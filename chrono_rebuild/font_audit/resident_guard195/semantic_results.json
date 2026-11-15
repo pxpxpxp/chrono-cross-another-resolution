@@ -1,0 +1,57 @@
+{
+  "startup_cases": [
+    {
+      "seed": 1,
+      "stack": 2097152,
+      "reserved": 32768,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    },
+    {
+      "seed": 2,
+      "stack": 0,
+      "reserved": 0,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    },
+    {
+      "seed": 3,
+      "stack": 4294967295,
+      "reserved": 4294967295,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    },
+    {
+      "seed": 4,
+      "stack": 2147483647,
+      "reserved": 2147483648,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    },
+    {
+      "seed": 5,
+      "stack": 2147483648,
+      "reserved": 2147483647,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    },
+    {
+      "seed": 6,
+      "stack": 2097152,
+      "reserved": 65536,
+      "original_steps": 171038,
+      "compact_steps": 102628,
+      "identical_memory_and_call_registers_except_return_addresses": true
+    }
+  ],
+  "guard_instruction_cases": 1792,
+  "extent_bytes": 172,
+  "guard_address": "80010084",
+  "source_exe_sha256": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47",
+  "scope": "Own MIPS subset instruction execution incl branch/load delay and stubbed BIOS InitHeap. No game runtime/ownership approval."
+}

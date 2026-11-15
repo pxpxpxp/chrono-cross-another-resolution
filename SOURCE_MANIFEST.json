@@ -816,13 +816,23 @@
     },
     {
       "path": "chrono_rebuild/font_audit/pvm192/INTERLACE_AUDIT.md",
-      "bytes": 1829,
-      "sha256": "574a1c7e92b6c8997bef4a129411edda423a8b84b0a35e293a541f5938dd8d09"
+      "bytes": 2470,
+      "sha256": "6c449ec09a39c5ffd7abd6eb6a39b144568e60ed6605d96888bf24b408a14633"
     },
     {
       "path": "chrono_rebuild/font_audit/pvm192/all_retained_mode_audit.json",
       "bytes": 7025,
       "sha256": "2cd50fdb35c9a6b1b35ab0d10a83ae03309163e28ff3f7a7dd372a4acb8ea55d"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm192/audit_all_modes.py",
+      "bytes": 1755,
+      "sha256": "96644252a0f5f52d31ab721aba0c143b1b0399e4e18c324431cf2ca8f2663af9"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/pvm192/current_trace_ledger.json",
+      "bytes": 16660,
+      "sha256": "b46201a75b3def9e85cfb436920aed5c06bb6ed2deccfb9db5a86a7d8503c54c"
     },
     {
       "path": "chrono_rebuild/font_audit/pvm192/verify_video.py",
@@ -833,6 +843,96 @@
       "path": "chrono_rebuild/font_audit/pvm192/video_evidence.json",
       "bytes": 6000,
       "sha256": "ccb3447a6746c6d0ea0f212c7436b2ac5ba4669821d11ff912f32c80820538fd"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/PROGRESS.md",
+      "bytes": 966,
+      "sha256": "14eba4abcc9e5ffb0b9ea6c89be4eb27c077c0eb3aaf0c50211b0d83e6da88ff"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/REVIEW.md",
+      "bytes": 3321,
+      "sha256": "609fff36f4ceef174a8aac3d3dd10ddb2395edf4717983d8ed2e24cea62429a8"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/battle_confirm.txt",
+      "bytes": 582,
+      "sha256": "4f900a5c54b92e33ebeb99e9b6fc319c4094c0f8e0974da2c4bcd7cbde8c87a4"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/build_disc.py",
+      "bytes": 2670,
+      "sha256": "47e48fbaa15b6c20c1cef0e7afd6ddcf3b58f3cdc58355825b783a396f8a5362"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/cold_evidence.json",
+      "bytes": 284,
+      "sha256": "7323e7295a0a4c4c8c5660aada6ec30f445a1a560782a126fde6975828fb004c"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/disc_report.json",
+      "bytes": 436,
+      "sha256": "9a3b7ea8b189aa55435b2ef2d5ff9d6772e32f5eaa3ad2eb51cb1731cab14175"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/dream_battle_approach.txt",
+      "bytes": 9,
+      "sha256": "8ce0f33d069d5519b461cf98952175b652c8660c1f12cc649503823e66c04f53"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/dream_exit_controls.txt",
+      "bytes": 18,
+      "sha256": "1a4a39008e6d2062279cf674984a783951b9a4b0f17cc2028def66606ade9b2a"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/dream_forward.txt",
+      "bytes": 9,
+      "sha256": "304543b7a73fb58ff912f2dd1cdaaa99d2b75f600d75ff1b5f50adb496c84638"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/lifetime_results.json",
+      "bytes": 6714,
+      "sha256": "07e11689f1c4ae2e1ded87aba83519efc1875f5c85c350650b18c9d6787e8451"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/lifetime_scan.py",
+      "bytes": 1661,
+      "sha256": "ce874b49768413916853dd8d3e27fb16fe21e20ef87b678432523ae27d54e9f2"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/manifest.json",
+      "bytes": 597,
+      "sha256": "d46912736db36e19ca8e0a04c4ddf2ac892a20ffbcac629e39df0907f73cdb16"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/runtime_evidence.json",
+      "bytes": 9616,
+      "sha256": "cd0f7b8849b6e88f844b3adaf59f82d8ca2826686abe60061039aee7c04a0de6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/semantic_results.json",
+      "bytes": 1655,
+      "sha256": "87b8c73339220521e20be9e879b67132126d9ff3ac3eb1bb6f18dda4609fcb86"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/startup_guard.S",
+      "bytes": 967,
+      "sha256": "e16d0c8fe34dee42cdc999a3b5a67f4963018588bc95f4e3b8d5a37443a72e40"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/study.ld",
+      "bytes": 318,
+      "sha256": "cbc91e405314af665bc330c8fe61ce9bb0096cce701f8afed663f149bed3a40e"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/test_startup.py",
+      "bytes": 5241,
+      "sha256": "cc81d63eed3c0952776f3318263a7ca4290029009bab85e3b325a0647ba81ef6"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/resident_guard195/verify_runtime.py",
+      "bytes": 1778,
+      "sha256": "424060206dbd8a2b30e45a9a0628d216bf844a96c64ac5765a980e754fbdaa8e"
     },
     {
       "path": "chrono_rebuild/font_audit/status_footer187/REVIEW.md",
@@ -883,6 +983,21 @@
       "path": "chrono_rebuild/font_audit/status_small192/test_integration.c",
       "bytes": 4739,
       "sha256": "a5cc530f781a94bffb3d466628dabf7ccc3cb92fe4fb499eac8fe666ea6f4218"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_paths196/REVIEW.md",
+      "bytes": 3765,
+      "sha256": "2c55a205b33ae9ae6419442d12929765b1469c06e99f6fdabd0a20736ca9bccb"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_paths196/results.json",
+      "bytes": 5552,
+      "sha256": "7a96fb27b765a3292f6b7b7ac5f3d205dcb07f85b1a8168a1a817b6f3b2d099f"
+    },
+    {
+      "path": "chrono_rebuild/font_audit/video_paths196/scan.py",
+      "bytes": 1324,
+      "sha256": "7ed94b5874d423bfdd5f3bb86a3c104a7485850c6ba561f50e8949e6707fb121"
     },
     {
       "path": "chrono_rebuild/tools/accessory_select_fixture_controls.txt",
@@ -3088,6 +3203,11 @@
       "path": "chrono_rebuild/tools/worldmap_southeast_probe.txt",
       "bytes": 25,
       "sha256": "d44c3e85fc53eacea5056280a808fde27396c58d301f19e2ad3e924c50f1506e"
+    },
+    {
+      "path": "docs/EXPERIMENTAL_195_196.md",
+      "bytes": 1123,
+      "sha256": "17ee3a9453b364c27b7f7b7184b4ee2b7862a666c3b29a8e40f8e73a4c8b06b7"
     },
     {
       "path": "docs/RESUME.md",

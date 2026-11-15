@@ -1,0 +1,16 @@
+{
+  "original_exe_sha256": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47",
+  "startup_address": "80010008",
+  "startup_length": 172,
+  "original_startup_sha256": "6cab71a7708d3f9cfc77d0a97e6953247c1b3d0849b3f9c7ec933d742bff2f2c",
+  "candidate_startup_sha256": "e318d5d9c099acc5f6b7c0100469301d4bb1b584e8a3f3067f2ad59f5c3eb251",
+  "guard_address": "80010084",
+  "original_writer_entry": "80013c34",
+  "original_writer_first_words": [
+    "3c028006",
+    "8c423ee8"
+  ],
+  "proposed_entry_jump_word": "08004021",
+  "proposed_entry_delay_word": "00000000",
+  "source_only": true
+}

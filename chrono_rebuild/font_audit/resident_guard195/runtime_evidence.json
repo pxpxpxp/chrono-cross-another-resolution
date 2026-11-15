@@ -1,0 +1,368 @@
+{
+  "scope": "Retained emulator scenes listed individually: cold native-card load, merchant/menu, fresh NewGame/dream and first natural battle through return. No Disc2/allmovies/hardware proof. Geometry unchanged from192.",
+  "scenes": [
+    {
+      "scene": "module195_attract",
+      "writes": 5468,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 5468,
+      "other_context_pcs": []
+    },
+    {
+      "scene": "module195_battle_actions",
+      "writes": 2576,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 2575,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_battle_visible",
+      "writes": 527,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 526,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_cold",
+      "writes": 960,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 960,
+      "other_context_pcs": []
+    },
+    {
+      "scene": "module195_counter_talk",
+      "writes": 252,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 251,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_counter_talk2",
+      "writes": 251,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 250,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_default_dream",
+      "writes": 2229,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 2228,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_default_name",
+      "writes": 558,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 557,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_dream_battle_probe",
+      "writes": 452,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 451,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_dream_done",
+      "writes": 1749,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 1748,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_dream_exit",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_dream_field_exit",
+      "writes": 435,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 434,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_dream_forward",
+      "writes": 458,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 457,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_dream_stairs_probe",
+      "writes": 586,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 585,
+      "other_context_pcs": [
+        "80000080"
+      ]
+    },
+    {
+      "scene": "module195_element_shop",
+      "writes": 402,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 401,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_fireball_purchase",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_postshop_main",
+      "writes": 53,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 52,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_postshop_status",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_buy",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_choice",
+      "writes": 251,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 250,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_exited",
+      "writes": 375,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 374,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_front",
+      "writes": 351,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 350,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_list",
+      "writes": 56,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 55,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_probe",
+      "writes": 252,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 251,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_purchased",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_shop_quantity",
+      "writes": 1,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 0,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_southeast_probe",
+      "writes": 206,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 205,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_three_party_actual",
+      "writes": 451,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 450,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_three_party_ready",
+      "writes": 54,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 53,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_vendor_approach",
+      "writes": 301,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 300,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_vendor_dialogue",
+      "writes": 302,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 301,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    },
+    {
+      "scene": "module195_vendor_probe",
+      "writes": 252,
+      "startup_and_hook_intact": true,
+      "all_nonboot_modes_progressive": true,
+      "guard_pc_writes": 251,
+      "other_context_pcs": [
+        "80000080"
+      ],
+      "same_dimensions": true,
+      "pixel_identical_to192": true
+    }
+  ],
+  "writes": 19813
+}

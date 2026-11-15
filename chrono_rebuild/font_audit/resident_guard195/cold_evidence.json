@@ -1,0 +1,14 @@
+{
+  "cold_exit": 0,
+  "startup_identity": true,
+  "writer_hook_identity": true,
+  "game_mode_writes": 960,
+  "all_use_guard": true,
+  "modes": [
+    "08000000",
+    "08000001",
+    "08000003",
+    "08000011"
+  ],
+  "scope": "Cold native saved-card load only, not full game/hardware"
+}

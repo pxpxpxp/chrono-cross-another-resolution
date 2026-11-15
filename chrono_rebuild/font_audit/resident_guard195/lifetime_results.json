@@ -1,0 +1,268 @@
+{
+  "source_exe_sha": "9a5453bf09d7f5c71a6451d255471374fb2d7cc5f3dfb1ea51223a5c88cdda47",
+  "psx_entry": "0x80010008",
+  "loaded_range": [
+    "80010000",
+    "800a3800"
+  ],
+  "crt_clear_range": [
+    "8006ce28",
+    "8008e488"
+  ],
+  "bios_heap_argument_start": "8008e48c",
+  "native_heap_init_start": "80120000",
+  "native_heap_init_size": "000df000",
+  "native_heap_call": "8001a430 ->8003d92c",
+  "aligned_direct_interior_refs": [],
+  "retained192_observations": [
+    {
+      "name": "module192_allocate_actual.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_allocate_cancelled.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_allocate_field.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_approach.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_award.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_back2.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_back_main.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_counter.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_dismiss.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_door.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_escape.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_exit_field.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_items.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_items_again.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_items_reentry.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_main.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_reentered_main.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_restaurant.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_room.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_route_start.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_status.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_bone_status_back.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_clean_default_dream.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_clean_default_name.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_controller_battle.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_controller_custom.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_controller_field.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_controller_focus.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_controller_quit.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_counter_talk.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_counter_talk2.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_default_dream.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_default_name.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_dream_done.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_element_shop.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_fireball_purchase.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_main_focus_customize.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_main_focus_elements.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_main_focus_equip.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_main_focus_items.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_main_focus_saveload.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_more_customize.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_more_elements.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_more_equip.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_more_saveload_menu.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_postshop_main.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_postshop_status.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_postshop_status_back.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_buy.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_choice.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_exited.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_front.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_list.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_probe.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_purchased.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_shop_quantity.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_southeast_probe.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_three_party_actual.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_three_party_ready.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_vendor_approach.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_vendor_dialogue.ram",
+      "startup_prefix_original": true
+    },
+    {
+      "name": "module192_vendor_probe.ram",
+      "startup_prefix_original": true
+    }
+  ],
+  "limitations": "Retained scenes and bounded executable aligned-pointer/JAL scan are not proof of all future computed writes/entrypoints/Disc2. Native startup block is existing resident executable code, not zero padding."
+}

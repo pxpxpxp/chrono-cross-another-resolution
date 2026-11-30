@@ -1,6 +1,8 @@
 # Chrono Cross: Another Resolution
 
-Private development backup for a game-side 240p research patch. **This repository is not a release.** Experimental Test206 was delivered separately with explicit limitations; final visual parity and whole-game/hardware validation remain open. No game, disc, BIOS, save, RAM, texture, or extracted font data is included. MiSTer Main is not modified.
+Chrono Cross: Another Resolution redraws the PlayStation game’s interlaced menus in 240p for steadier CRT text and fewer display-mode changes on scalers. This repository also preserves development checkpoints and validation notes. **This repository is not a release.** Experimental Test206 was delivered separately with explicit limitations; final visual parity and whole-game/hardware validation remain open. No game, disc, BIOS, save, RAM, texture, or extracted font data is included. MiSTer Main is not modified.
+
+[Watch the .888 Beta showcase and see what changes in 240p](https://pxpxpxp.github.io/chrono-cross-another-resolution/).
 
 ## Where to resume
 

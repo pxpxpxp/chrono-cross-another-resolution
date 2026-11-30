@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Stock switches from 240p gameplay to 480i menus.
+Another Resolution redraws those menus in native 240p.
+
+00:00:06.000 --> 00:00:14.000
+THE ORIGINAL TITLE SCREEN
+Same U.S. Disc 1. No game speed-up or cuts within a scene.
+Stock and .888 use the same in-game artwork.
+
+00:00:14.000 --> 00:00:23.000
+NAME ENTRY
+The original name screen uses interlaced output.
+The .888 name screen stays progressive at both RAM sizes.
+
+00:00:23.000 --> 00:00:37.000
+ARRIVAL AT FORT DRAGONIA
+Compare the same opening route at normal speed.
+The 240p patch keeps the game's original field artwork.
+
+00:00:37.000 --> 00:00:50.000
+FIELD TO PARTY MENU
+First visible menu frame: STOCK 96  /  2 MB 127  /  8 MB 16.
+On this route, 2 MB waits longer; 8 MB opens much sooner.
+
+00:00:50.000 --> 00:01:07.000
+INTO EQUIPMENT
+Same route and inputs through the menu.
+Stock Equipment is 480i; both .888 captures are 240p.
+
+00:01:07.000 --> 00:01:22.000
+BACK TO THE FIELD
+Watch the Equipment-to-Party exit, then the return to the field.
+.888 stays progressive across this tested menu route.
+
+00:01:22.000 --> 00:01:34.000
+FORT DRAGONIA / FIRST CROSSING
+Fully black captures: STOCK 51  /  2 MB 49  /  8 MB 12.
+Counts visible blackout, not the time until player control.
+
+00:01:34.000 --> 00:01:44.000
+FORT DRAGONIA / RETURN CROSSING
+Fully black captures: STOCK 101  /  2 MB 98  /  8 MB 16.
+The 8 MB return benefits from keeping the room in memory.
+
+00:01:44.000 --> 00:01:49.000
+One .888 Beta download. Apply each patch to its own original U.S. disc.
+

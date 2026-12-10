@@ -30,13 +30,14 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def decoded_overlay(packed):
+def decoded_overlay(packed, expected_size=145320, check_in_place=False):
     """Expand the native block while tracking the input origin of each byte."""
     end, size, compressed, reserved = struct.unpack_from("<4I", packed)
-    require(reserved == 0 and size == 145320 and
+    require(reserved == 0 and size == expected_size and
             end == 16 + ((compressed + 3) & ~3) + 1024 <= len(packed),
             "Unexpected native menu block header")
     stream = packed[:16 + compressed]
+    input_start = size - ((compressed + 3) & ~3) - 16
     cursor = 16
     decoded = bytearray()
     origins = []
@@ -57,6 +58,8 @@ def decoded_overlay(packed):
         cursor += 1
         literals = length(token >> 4)
         require(cursor + literals <= len(stream), "Truncated menu literals")
+        if check_in_place:
+            require(len(decoded) <= input_start + cursor, "Menu literals overlap unread input")
         decoded.extend(stream[cursor:cursor + literals])
         origins.extend(range(cursor, cursor + literals))
         cursor += literals
@@ -67,6 +70,9 @@ def decoded_overlay(packed):
         count = length(token & 15) + 4
         require(0 < distance <= len(decoded) and len(decoded) + count <= size - 1024,
                 "Invalid menu back-reference")
+        if check_in_place:
+            require(len(decoded) + count <= input_start + cursor,
+                    "Menu match overlaps unread input")
         for _ in range(count):
             decoded.append(decoded[-distance])
             origins.append(origins[-distance])

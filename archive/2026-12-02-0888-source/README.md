@@ -25,3 +25,17 @@ Apply each output BPS directly to its corresponding clean US single-track MODE2/
 Each disc changes 148 raw bytes across the direct, expanded RAM and two staged copies. Four bytes are menu payload or compressed literals. The remainder is sector EDC/ECC. Both staged overlays were decoded before and after the edit and differ at exactly one byte each. A BPS command-stream comparison verified the changed-byte set and the unaffected source mappings. The December 2 Menu Text Test parent archive also matched both of its published checksums and was used to confirm the history of the M.RES. placement.
 
 Clean disc images and the emulator were unavailable for this pass. Candidate boot, the expected visual clearance, other screens, disc swaps and physical MiSTer behavior still require runtime evidence. Compare the original and test captures on each disc in 2 MB and 8 MB modes before extending the change. The next spacing issue on Main is clearance between max HP and INNATE.
+
+## HP row investigation
+
+The archived Serge crop has roughly 5 pixels before the slash, 3 after it and 6 from max HP to INNATE. I tested a layout moving the HP values left two pixels and the three party slash descriptors left three pixels. For that crop, the predicted gaps are about 4, 4 and 8 pixels. These are geometry estimates from the existing capture. Other digit combinations and card layouts still need captures.
+
+The staged graphics on both discs use one compressed byte for five coordinates: three party slash descriptors, a fourth slash and a sprite with a different texture and Y. Editing that compressed byte in place would move all five. Recompressing just the three intended slash coordinates round-tripped and preserved the 18,064-byte padded size on both staged paths per disc. The two HP number anchors also round-tripped within their existing 72,360-byte padded blocks. The in-place decoder checks passed for all eight compressed blocks.
+
+No HP candidate BPS was emitted. The archived BPS pair references clean disc bytes for the direct graphics and current HP coordinates. End-to-end verification needs the corresponding clean US BINs to validate and reseal those sectors. The number renderer is shared, so verify caller modes and the fourth slash before finalizing Main-only behavior.
+
+```sh
+python3 archive/2026-12-02-0888-source/audit_hp_spacing.py \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps
+```

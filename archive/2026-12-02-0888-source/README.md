@@ -39,3 +39,24 @@ python3 archive/2026-12-02-0888-source/audit_hp_spacing.py \
   /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
   /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps
 ```
+
+## Status right-edge placement
+
+The host prototype measures ink from the actual .888 Lighter Pixel Font glyph rectangles. It uses the renderer's accumulated pen and eighths scaling so fractional advances are rounded at the same point as the game. Both discs carry identical font code and data across five direct, expanded RAM and staged copies. The two staged graphics lists also match the expanded RAM copy.
+
+| Status pane | Scale | Minimum label-to-value gap | Worst width | Result |
+| --- | --- | --- | --- | --- |
+| 165 px | 8/8 | 3 px | 168 px | Exceeds the pane in the widest case |
+| 165 px | 8/8 | 2 px | 165 px | Fits |
+| 188 px | 8/8 | 3 px | 168 px | Fits |
+| 188 px | 9/8 | 3 px | 184 px | Fits |
+
+The prototype keeps a five-pixel minimum between columns. At native horizontal scale all 24,000 cases passed across both font roles and both pane widths with the chosen gaps. Each field was exercised from 0 through 999 while the other fields used the widest allowed numbers. Because a column's required width only increases as either value widens, the all-widest test bounds arbitrary combinations.
+
+The .888 graphics lists put M.RES. at relative X=112. The 192 packet matcher expects absolute X=156, equivalent to relative X=114 with the original 42-pixel offset. Check the .888 live packet transform and bind the new anchor before reusing that matcher. Integration also needs to confirm the pane bounds and glyph role at the actual renderer call. This is a verified host placement using .888 binary inputs. No Status disc patch or fresh capture was generated.
+
+```sh
+python3 archive/2026-12-02-0888-source/status_spacing.py \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps
+```

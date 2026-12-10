@@ -4,7 +4,7 @@ The [December 2 .888 party-card test](../archive/2026-12-02-0888-source/README.m
 
 The Status candidate on this branch aligns three pairs of labels and values. Each pair shares a left ink edge for the labels and a right ink edge for the values. For example, `MAG.` and `M.RES.` start at the same X, and their values end at the same X even when one value has three digits and the other has one. Measuring ink accounts for the narrower `1` and punctuation. The placement uses the existing per-column widths and leaves the original bounds, row coordinates and glyph renderer in place. The overall column positions can still vary between characters when their displayed values change the measured width.
 
-The change is in the repository’s retained 192 helper. Use the December 2 .888 Lighter Pixel Font two-disc test as the latest visual baseline. Port this placement to its source path and check the actual glyph packets before adopting it.
+The 192 helper has the right-edge change. A [host placement prototype with the recovered .888 glyphs](../archive/2026-12-02-0888-source/README.md#status-right-edge-placement) also passes at native scale on the 165- and 188-pixel panes. The .888 runtime still needs packet validation and integration.
 
 The enlarged Serge card in the archived .888 comparison has three native pixels between the AGL value and M.RES. and five between M.RES. and its value. The M.RES. label already moved two pixels left in the parent Menu Text Test. Balancing its right gap alone would make the left gap tighter. Measure the complete ACC/AGL and MAG/M.RES. columns together with two- and three-digit values. The same capture shows very little air between max HP and INNATE on the lower party cards.
 

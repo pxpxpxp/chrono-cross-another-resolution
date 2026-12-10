@@ -2,6 +2,26 @@
 
 The [December 2 .888 party-card test](../archive/2026-12-02-0888-source/README.md) moves the ACC/AGL value anchor two pixels left on both discs. Its BPS output has been verified at the patch level. The notes below also cover the separate Status candidate.
 
+## Before and after images
+
+The [comparison script](../archive/2026-12-02-0888-source/compare_menu_images.py) reads the December 2 Lighter Pixel Font and Menu Text Test ZIPs and the Typography217 and Typography218 ZIPs. It verifies all four archive hashes, recovers the exact native pixel cells from the enlarged .888 insets and measures the visible text. Run it with Python 3.11+ and Pillow.
+
+```sh
+python3 archive/2026-12-02-0888-source/compare_menu_images.py /path/to/archives /path/to/output
+```
+
+| Comparison | Before | After | Evidence |
+| --- | --- | --- | --- |
+| Main, around M.RES. on Serge’s card | 3 px before the label, 5 after | 5 px on both sides | Placement preview from the both-disc ACC/AGL patch. The gap from AGL. to 11 decreases from 9 to 7 px. |
+| Main, current HP / max HP and INNATE | 5 px before the slash, 3 after, 6 before INNATE | 4, 4 and 8 px | Geometry preview from the separate HP proposal. |
+| Equipment, around M.RES. | .888 Beta has 6 px before the label and 2 after | Menu Text Test has 4 px on both sides | Matched Disc 1, 2 MB SwanStation capture insets. The complete label ink moves two pixels left. |
+| Main, font weight | Menu Text Test | Lighter Pixel Font | In the 189 × 39 Serge inset, 73 ink pixels disappear. Every other pixel matches. |
+| Equipment, populated lists | Typography217 rules share the last part of each name | Typography218 rules sit two rows lower | Archived PCSX-ReARMed images. Silver Swallow and Power Glove each have one fully clear scanline. The descender in Mythril Mail reaches the row immediately above its rule. |
+
+The December 2 parent audit records 512 × 224 for its changed SwanStation frames. The older Equipment PNGs are 640 × 480 presentations with each output row exactly doubled. Gap measurements use the archived pixel grids. New 640 × 240 captures of the .888 candidates on both US discs and both memory sizes are still pending. The script exports the figures locally.
+
+## Status and other screens
+
 The Status candidate on this branch aligns three pairs of labels and values. Each pair shares a left ink edge for the labels and a right ink edge for the values. For example, `MAG.` and `M.RES.` start at the same X, and their values end at the same X even when one value has three digits and the other has one. Measuring ink accounts for the narrower `1` and punctuation. The placement uses the existing per-column widths and leaves the original bounds, row coordinates and glyph renderer in place. The overall column positions can still vary between characters when their displayed values change the measured width.
 
 The 192 helper has the right-edge change. A [host placement prototype with the recovered .888 glyphs](../archive/2026-12-02-0888-source/README.md#status-right-edge-placement) also passes at native scale on the 165- and 188-pixel panes. The .888 runtime still needs packet validation and integration.

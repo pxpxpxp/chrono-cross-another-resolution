@@ -13,6 +13,7 @@ from party_spacing import (
 
 SLASH = bytes.fromhex("49 00 1d 00 d3 01 f6 34 05 0c 0d 00")
 PARTY_SLASH = (0x3514, 0x3b60, 0x4138)
+PARTY_SLASH_DX = -3
 FOURTH_SLASH = 0x5f18
 OTHER_SPRITE = 0x3f20
 HP_WORDS = (
@@ -75,7 +76,7 @@ def audit_patch(path, disc):
             "Unexpected adjacent sprite descriptor")
     prototype = bytearray(graphics)
     for offset in PARTY_SLASH:
-        prototype[offset] -= 3
+        prototype[offset] += PARTY_SLASH_DX
     for index in (6186, 6190):
         first, budget, packed = stage(index, 0)
         original, origin = decoded_overlay(packed, size)

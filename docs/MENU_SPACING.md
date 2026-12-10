@@ -20,6 +20,23 @@ python3 archive/2026-12-02-0888-source/compare_menu_images.py /path/to/archives 
 
 The December 2 parent audit records 512 × 224 for its changed SwanStation frames. The older Equipment PNGs are 640 × 480 presentations with each output row exactly doubled. Gap measurements use the archived pixel grids. New 640 × 240 captures of the .888 candidates on both US discs and both memory sizes are still pending. The script exports the figures locally.
 
+## Customize, Controller and memory-card text
+
+The [menu text audit](../archive/2026-12-02-0888-source/menu_text_metrics.py) reads both exact Lighter Pixel Font BPS files. Both US discs have the same direct menu text module. The font helper, including the quoted frame-name table and the memory-card placement code, matches across the direct, expanded and staged copies checked on both discs.
+
+| Menu text | Visible width at native horizontal scale | Finding |
+| --- | --- | --- |
+| Customize frame names | 61–135 px in font role 0, 61–139 px in role 1 | Of 15 selectable names, only “Our Favorite Martian” exceeds the matched 136 px allowance in role 1. The measured widths include the game's quotation marks. That name takes 121 px at 7/8 scale in role 1. |
+| Memory-card block selection | 155 px | The mode-6 override matches the exact prompt and input coordinates X=135–150 and Y=159–177. It sets X=149, adds one to Y, selects font role 1 at 8/8 and allows 196 px. The last ink is at X=303. This leaves 41 px of horizontal allowance. |
+| Controller | 57 px | The analog-controller line stores the long first fragment and closing parenthesis separately. They measure 176–180 px and 2–3 px respectively. A live capture is needed to measure the gap between them. |
+| Elements, Items, Profile | 139–141, 57–58 and 38 px | Widths for “Allocate / Use Elements”, “Key Items” and “Profile” supply reference measurements for checking their insets. |
+
+These are renderer-space measurements. The active font role and final clip boundaries in Customize still need a capture, as does centering of the memory-card prompt within its visible pane. The three-pixel overrun in one font role identifies a specific test case. This branch makes no disc changes.
+
+```sh
+python3 archive/2026-12-02-0888-source/menu_text_metrics.py /path/to/Disc1.bps /path/to/Disc2.bps
+```
+
 ## Status and other screens
 
 The Status candidate on this branch aligns three pairs of labels and values. Each pair shares a left ink edge for the labels and a right ink edge for the values. For example, `MAG.` and `M.RES.` start at the same X, and their values end at the same X even when one value has three digits and the other has one. Measuring ink accounts for the narrower `1` and punctuation. The placement uses the existing per-column widths and leaves the original bounds, row coordinates and glyph renderer in place. The overall column positions can still vary between characters when their displayed values change the measured width.

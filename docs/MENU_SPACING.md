@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+The [December 2 .888 party-card test](../archive/2026-12-02-0888-source/README.md) moves the ACC/AGL value anchor two pixels left on both discs. Its BPS output has been verified at the patch level. The notes below also cover the separate Status candidate.
+
 The Status candidate on this branch aligns three pairs of labels and values. Each pair shares a left ink edge for the labels and a right ink edge for the values. For example, `MAG.` and `M.RES.` start at the same X, and their values end at the same X even when one value has three digits and the other has one. Measuring ink accounts for the narrower `1` and punctuation. The placement uses the existing per-column widths and leaves the original bounds, row coordinates and glyph renderer in place. The overall column positions can still vary between characters when their displayed values change the measured width.
 
 The change is in the repository’s retained 192 helper. Use the December 2 .888 Lighter Pixel Font two-disc test as the latest visual baseline. Port this placement to its source path and check the actual glyph packets before adopting it.

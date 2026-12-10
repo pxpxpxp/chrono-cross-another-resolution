@@ -85,9 +85,11 @@ def ink_reader(font, role, scale):
 
     @cache
     def glyph(char):
+        require(32 <= ord(char) <= 126, "Character outside compact font")
         offset = DESCRIPTORS + 4 * (role * 95 + ord(char) - 32)
         first, count, advance = struct.unpack_from("<HBB", font, offset)
-        require(advance and count and first + count <= 626, "Invalid compact glyph")
+        require(advance and (count or char == " ") and first + count <= 626,
+                "Invalid compact glyph")
         boxes = []
         for index in range(first, first + count):
             left, right, _, height = struct.unpack_from("<BBBB", font, RUNS + 4 * index)
@@ -107,6 +109,7 @@ def ink_reader(font, role, scale):
                 left = begin if left is None else min(left, begin)
                 right = end if right is None else max(right, end)
             pen += advance
+        require(left is not None, "Text has no visible compact glyphs")
         return left, right
 
     return measure

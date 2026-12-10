@@ -76,3 +76,18 @@ python3 archive/2026-12-02-0888-source/test_status_packets.py \
 ```
 
 The host test covers both ordering-table buffers and both RAM sizes with generated packets and verified glyph data from both discs. No live game RAM was available. The first real replay may identify additional packet variants to accommodate before integrating the layout.
+
+## Equipment list rules
+
+The .888 showcase at 66 seconds shows the same Equipment screen in 2 MB and 8 MB with empty list rows. The older Typography218 capture demonstrates how lowering the list rules clears populated names. The .888 Lighter Pixel Font archive records its Equipment replay at frames 8550 and 15450, but supplies no populated Equipment frame for this build.
+
+I mapped eleven rules each for Weapon, Armor and Accessories in the exact .888 graphics block on both discs. The prototype moves their source Y by four lines, corresponding to two output lines at the 240p transform. The decoded diff is exactly 33 coordinate bytes. It preserves each rule's width, the row pitch and the texture identity. The staged blocks grow from 18,064 to 18,104 bytes, fit their original nine sectors and pass the in-place decode check. The catalogue padding must change from 46 to 41 eight-byte units if this edit is integrated. Some current compressed literals feed up to sixteen bytes, including positions outside the rules, so a literal-only rewrite would move unrelated content.
+
+All 33 direct rule bytes are clean-source references in the archived patches. Building the complete candidate needs the verified clean US BINs and fresh captures of the populated lists on both memory configurations. The measurement tool also confirms the M.DEF. label at X=86 in the relevant source templates and measures name ink in both .888 compact font roles. Silver Swallow measures 85–87 pixels and Mythril Mail 66–67 pixels at native horizontal scale. These widths can be compared against actual clipping and count positions from a live capture.
+
+```sh
+python3 archive/2026-12-02-0888-source/equipment_spacing.py \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps \
+  --name "Silver Swallow" --name "Mythril Mail"
+```

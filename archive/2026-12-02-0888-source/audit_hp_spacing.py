@@ -113,6 +113,7 @@ def check_repack(original, target, budget, size):
     old_size, = struct.unpack_from("<I", original)
     require(not any(original[(old_size + 7) & ~7:]), "Unexpected old staged padding")
     print(f"  padded block {((old_size + 7) & ~7)} -> {rounded} bytes, {free} bytes free")
+    return rounded
 
 
 def main():

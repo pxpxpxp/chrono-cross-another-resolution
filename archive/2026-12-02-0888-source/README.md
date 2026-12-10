@@ -60,3 +60,19 @@ python3 archive/2026-12-02-0888-source/status_spacing.py \
   /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
   /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps
 ```
+
+### Inspect a live Status frame
+
+Disassembly of the archived .888 module confirms the Status-specific entry at `0x8018c5dc` sets mode 1 and loads the buffer from `0x801f405c`. It accepts buffers at `0x80072f18` and `0x8007ee88` and offsets the ordering-table root by `0x86c` before calling the renderer. `status_packets.py` mirrors that selection against an immutable RAM dump. It checks packet shape, clip state, glyph identity and digit continuity before reporting draw positions. It rejects the old M.RES. anchor, incomplete rows and mixed value colors.
+
+The archived SwanStation routes captured Status images at frames 9520 and 9700 on 2 MB and 16420 and 16600 on 8 MB. Add those frame numbers to the corresponding route's `ram` array for a new replay. Keep the RAM files private. Run the script with the US disc number, its exact December 2 BPS and a Status RAM dump. The output is a placement plan and the source packet addresses for inspection. It does not modify RAM or a disc.
+
+```sh
+python3 archive/2026-12-02-0888-source/status_packets.py 1 \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps /path/to/ram9700.bin
+python3 archive/2026-12-02-0888-source/test_status_packets.py \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
+  /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps
+```
+
+The host test covers both ordering-table buffers and both RAM sizes with generated packets and verified glyph data from both discs. No live game RAM was available. The first real replay may identify additional packet variants to accommodate before integrating the layout.

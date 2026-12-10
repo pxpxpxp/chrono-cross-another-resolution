@@ -66,11 +66,24 @@ static int sg_finish_bounded(struct sg_plan*g,sg_metric_fn metric,void*ctx,int l
   for(unsigned j=t->count;j-->0;){struct sg_metric m;
    if(!metric(ctx,t->digit[j].ch,&m)||m.advance<=0||m.advance>24||m.lo<0||m.hi<=m.lo||m.hi>m.advance)return 0;
    t->digit[j].dx=pen;if(!pen)low=m.lo;high=pen+m.hi;pen+=m.advance;
-  }t->value_x=lw+labelgap-low;
+  }
+  /* Temporarily keep the negative right ink edge. The two rows share
+   * a column boundary even when their labels or values differ in width. */
+  t->value_x=-high;
   unsigned c=f<3?f:f-3;int width=lw+labelgap+high-low;if(width>col[c])col[c]=width;
  }
  if(col[0]+col[1]+col[2]+2*groupgap>maxwidth)return 0;
- for(unsigned f=0;f<6;f++){unsigned c=f<3?f:f-3;int x=48;for(unsigned j=0;j<c;j++)x+=col[j]+groupgap;g->f[f].label_x+=x;g->f[f].value_x+=x;for(unsigned j=0;j<g->f[f].count;j++)g->f[f].digit[j].dx+=g->f[f].value_x;}
+ int left=48;
+ for(unsigned c=0;c<3;c++){
+  int right=left+col[c];
+  for(unsigned f=c;f<SG_FIELDS;f+=3){
+   struct sg_field*t=&g->f[f];
+   t->label_x+=left;
+   t->value_x+=right;
+   for(unsigned j=0;j<t->count;j++)t->digit[j].dx+=t->value_x;
+  }
+  left=right+groupgap;
+ }
  g->ready=1;return 1;
 }
 static int sg_finish_spacing(struct sg_plan*g,sg_metric_fn metric,void*ctx,int labelgap,int groupgap){return sg_finish_bounded(g,metric,ctx,labelgap,groupgap,165);}

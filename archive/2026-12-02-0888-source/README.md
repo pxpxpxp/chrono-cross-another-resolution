@@ -91,3 +91,16 @@ python3 archive/2026-12-02-0888-source/equipment_spacing.py \
   /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps \
   --name "Silver Swallow" --name "Mythril Mail"
 ```
+
+The local builder accepts a matching clean US BIN and the corresponding archived .888 Lighter Pixel Font BPS. It checks both input hashes, reads the patched target from the clean source, and reseals all changed Mode 2 Form 1 sectors. It updates both staged catalogue entries and replays the baseline and candidate BPS streams to verify the intended byte differences before writing the experimental BPS. The clean BIN is read-only, and the builder produces no BIN.
+
+```sh
+python3 archive/2026-12-02-0888-source/build_equipment_spacing.py 1 \
+  /path/to/Clean_US_Disc1.bin /path/to/Chrono_Cross_0.888_Pixel_Font_Disc1.bps \
+  ./Chrono_Cross_0888_Equipment_Experimental_Disc1.bps
+python3 archive/2026-12-02-0888-source/build_equipment_spacing.py 2 \
+  /path/to/Clean_US_Disc2.bin /path/to/Chrono_Cross_0.888_Pixel_Font_Disc2.bps \
+  ./Chrono_Cross_0888_Equipment_Experimental_Disc2.bps
+```
+
+For the host tests, the real .888 Equipment assets were placed in generated disc sectors. Both fixtures reproduced all four graphics copies, both catalogue changes and 14 valid changed sectors. Floating IPS independently applied both synthetic candidates and produced the expected bytes. The BPS tests covered nested and overlapping target copies. The original clean BINs were unavailable, so there are no new playable patches or runtime results.

@@ -33,7 +33,8 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
     output = []
     stops = getattr(call, "stops", ())
     regions = getattr(call, "regions", ())
-    for _ in range(200000):
+    packed = getattr(call, "word_memory", False)
+    for _ in range(getattr(call, "max_steps", 200000)):
         if call is not None:
             call.observe(pc,regs,memory)
         if pc == 0 or pc in stops or (pc == 0x8019173c and call is None):
@@ -85,6 +86,8 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = a&b
             elif fn == 37:
                 regs[rd] = a|b
+            elif fn == 39:  # nor
+                regs[rd] = ~(a|b) & MASK
             elif fn == 38:
                 regs[rd] = a^b
             elif fn == 42:
@@ -138,6 +141,10 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 val=stream[ptr-TEXT]
             elif HELPER_BASE<=ptr<HELPER_BASE+len(font):
                 val=struct.unpack_from({32:'b',33:'<h',35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
+            elif packed and (ptr & ~3) in memory:
+                size = {32:1,33:2,35:4,36:1,37:2}[op]
+                assert ptr % size == 0
+                val = (memory[ptr & ~3] >> (8*(ptr & 3))) & ((1 << (8*size))-1)
             elif ptr in memory:
                 val=memory[ptr]
             else:
@@ -152,6 +159,12 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
             if op == 33:  # sign-extend lh, including values from mock memory
                 val = ((val + 32768) & 65535) - 32768
             load=(rt,val & MASK)
+        elif op in (40,41) and packed:
+            ptr = (a+k)&MASK
+            shift = 8*(ptr & 3)
+            assert op == 40 or not (ptr & 1)
+            mask = (255 if op == 40 else 65535) << shift
+            memory[ptr & ~3] = (memory[ptr & ~3] & ~mask) | ((b << shift) & mask)
         elif op == 43:
             memory[(a+k)&MASK]=b
         else:

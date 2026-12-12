@@ -1,0 +1,17 @@
+Disc 1 Type 124 to 125 150486dd7221d9514d6889134a319d91e0ee66a18368285d5971b2cc06d4c927
+Full synthetic replay, CRC delta, 33 sectors, 33906 bytes
+Disc 2 Type 124 to 125 9f3e4fc5497806adc8b72a8ec9fafc3eb5d4d8ddb74b59e50292adc3225933de
+Full synthetic replay, CRC delta, 33 sectors, 33906 bytes
+Both discs agree on overlay, header, main, glyph helper and graphics.
+7040 selector comparisons, 6 intended changes, 7034 identical
+Matched-record width probes at 6/8 and 7/8, A-Z, a-z and repeated M, 512 neighbor checks, minimum clear columns 1
+Neighboring M.DEF. digit output unchanged.
+Parent archive match via linked packets, 306 recovery and 444 description pixels.
+8 unchanged recovery cases. Mode 2 draws the companion line as 23 glyphs, mode 3 as one run.
+Modes 2..8, two supplied memory bounds. 39 characters accepted, 40 flagged, 20+20 sorted.
+40 i gives null transform in modes 3 and 4. Encoded CR, LF, tab and F1+byte act as a 4-unit gap.
+Four overlong M cases preserve original fallback positions. Horizontal overflow still possible.
+Mode 4 [167, 179, 191] -> [167, 179, 191] clear scanlines [3, 3]
+Mode 3 [170, 178, 186] -> [170, 182, 194] clear scanlines [3, 3]
+Three-line stress fixture, shared ink pixels 2 -> 0. Synthetic banks and ordering tables.
+No clean BIN, emulator, hardware, menu return or actual 8 MB runtime test.

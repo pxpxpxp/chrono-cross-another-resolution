@@ -1,0 +1,10 @@
+Main timer 200 exact baseline pixels, 210 projected
+Main currency 73 exact baseline pixels, 76 projected
+Main stars 124 exact baseline pixels, 126 projected
+Main HP 0/0 79 exact baseline pixels, 75 projected
+Main HP 0/45 79 exact baseline pixels, 75 projected
+Main HP 1/0 78 exact baseline pixels, 76 projected
+Main HP 1/45 78 exact baseline pixels, 76 projected
+Main HP 2/0 86 exact baseline pixels, 87 projected
+Main HP 2/45 86 exact baseline pixels, 87 projected
+Equipment M.DEF. 37 exact baseline pixels, 36 projected

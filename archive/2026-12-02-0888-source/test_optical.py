@@ -41,9 +41,9 @@ def mask(font, ch, role, scale, batched=False):
     return w, {(i,j) for x,y,a,b in rects for i in range(x,x+a) for j in range(y,y+b)}
 
 
-def verify(main, old, font, code, gfx):
+def verify(main, old, font, code, gfx, *, expected=None):
     from test_alphabet import check_alphabet
-    assert font == candidate(main,old,112)
+    assert font == (candidate(main,old,112) if expected is None else expected)
     check_alphabet(main, old, font, code, gfx, version=112)
     forms = {(r,c):original(font,r,c) for r in (0,1) for c in map(chr,range(32,127))}
     small, normal = single(font,6), single(font,8)

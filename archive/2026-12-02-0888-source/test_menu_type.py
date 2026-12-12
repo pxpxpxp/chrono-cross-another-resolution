@@ -96,7 +96,11 @@ def check(path, output, disc, version=37):
     a, b = Sectors(base), Sectors(final)
     original, font = [s.payload(279, 0, FONT_SIZE) for s in (a, b)]
     oldmain, main = [s.payload(263, 0, MAIN_SIZE) for s in (a, b)]
-    assert main == oldmain[:FNV_LOAD]+load_t3(fnv(font))+oldmain[FNV_LOAD+8:]
+    expected_main = oldmain[:FNV_LOAD]+load_t3(fnv(font))+oldmain[FNV_LOAD+8:]
+    if version == 121:
+        from row_fit import row_main
+        expected_main = row_main(expected_main)
+    assert main == expected_main
     assert b.payload(5113, 112, 8) == struct.pack("<II", sum(main), fnv(font))
     allowed = {36, 948, 5129, 1007, 5188, 1074, 5113, 5113+(0x43c10+0x3514)//PAYLOAD}
     for copies, data in ((MAIN_COPIES, main), (FONT_COPIES, font)):
@@ -129,6 +133,9 @@ def check(path, output, disc, version=37):
     assert changed <= allowed
     if version == 37:
         check_geometry(main, original, font)
+    elif version == 121:
+        from test_rows import verify_rows
+        verify_rows(path, disc, oldmain, original, main, font, code, graphics)
     elif version == 112:
         from test_optical import verify
         verify(oldmain, original, font, code, graphics)
@@ -147,10 +154,11 @@ if __name__ == "__main__":
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
+    style.add_argument("--rows", action="store_true", help="Type 121 Controller and Equipment")
     style.add_argument("--optical", action="store_true")
     style.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
-    version = 112 if args.optical else 56 if args.alphabet else 37
+    version = 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
     first = check(args.disc1, args.output, 1, version)

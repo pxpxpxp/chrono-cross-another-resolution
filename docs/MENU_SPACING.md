@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 121](../archive/2026-12-02-0888-source/ROWS.md) aligns START and SELECT with “button” and gives the M.DEF. cells an eight-column stride while preserving the recovery row. The expanded host tests run the menu fitting code before reading the draw packets. Ten archived fields match exactly under the fitted inputs. Both disc patches pass host replay. Live tests are pending.
+
 [Type 112, passes 81–120](../archive/2026-12-02-0888-source/OPTICAL.md) strengthens the letter strokes, separates compressed timers and tests a one-pixel gap for isolated stat digits. Nine pairs in 38 archived Main and Equipment values had no blank column. All nine separate in projection. Both US patches passed host replay. Native runtime verification remains open.
 
 The [compact alphabet study, passes 41–80](../archive/2026-12-02-0888-source/ALPHABET.md) follows Type 37. Pass 56 revises M and the compact letters, separates compressed glyphs in the host tests and includes Main HP. Live verification remains open.

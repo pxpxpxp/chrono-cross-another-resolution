@@ -1,0 +1,29 @@
+Disc 1 178a75e2b55c601f01da4ebcda98364e3ea5b768e8ccb853e4754ebbc6b8a8d9
+Full synthetic replay, CRC delta, 132 sectors, 218731 bytes
+104 letters separated at 12 scales and 8 pen phases. Punctuation preserved.
+24,000 host Status cases, 16 synthetic RAM plans, 15 frame choices passed
+1608 paired measurement and draw traces, 12 bounds checks passed
+11,904 letter/digit shapes checked for connected strokes, counters and cross-phase identity
+2,976 isolated alphanumerics and 480 multi-character controls passed
+360 additional string traces passed
+56 Controller cases. End X=424, gap=5, baseline offset=0
+18 Controller near misses unchanged
+1440 M.DEF. cell traces, same number of recovery row controls unchanged
+0..999 reconstructed from traced cells. Without a blank column: [891, 0]
+Memory-card prompt, both timer routes and isolated digit scales unchanged
+4352 differential stat traces passed
+Disc 2 44eb956e0c872f98ce1c45e162de335a108e3f70ee8b5f271dae88cb4240de97
+Full synthetic replay, CRC delta, 132 sectors, 218731 bytes
+104 letters separated at 12 scales and 8 pen phases. Punctuation preserved.
+24,000 host Status cases, 16 synthetic RAM plans, 15 frame choices passed
+1608 paired measurement and draw traces, 12 bounds checks passed
+11,904 letter/digit shapes checked for connected strokes, counters and cross-phase identity
+2,976 isolated alphanumerics and 480 multi-character controls passed
+360 additional string traces passed
+56 Controller cases. End X=424, gap=5, baseline offset=0
+18 Controller near misses unchanged
+1440 M.DEF. cell traces, same number of recovery row controls unchanged
+0..999 reconstructed from traced cells. Without a blank column: [891, 0]
+Memory-card prompt, both timer routes and isolated digit scales unchanged
+4352 differential stat traces passed
+Both discs agree. No runtime test.

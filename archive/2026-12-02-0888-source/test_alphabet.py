@@ -14,12 +14,14 @@ TEXT = 0x80010000
 MASK = 0xffffffff
 
 
-def run(font, text, role, scale, draw, batched=False):
+def run(font, text, role, scale, draw, batched=False, *, call=None):
     """Enter at the width helper or after draw admission. Observe real packet writes."""
     regs = [0]*32
     memory = {0x8019d1c0:int(batched), 0x9004:0x70000, 0x9000:0x808080, 0x8008:0}
     stream = text.encode('latin1') + bytes(1)
-    if draw:
+    if call is not None:
+        pc = call.start(regs, memory)
+    elif draw:
         regs[12], regs[17], regs[18], regs[19] = stream[0], 0x8000, scale, 65535
         regs[21], regs[29], regs[30], regs[31] = 0x20000, 0x9000, role, TEXT
         pc = 0x801914fc
@@ -30,14 +32,19 @@ def run(font, text, role, scale, draw, batched=False):
     branch = load = None
     output = []
     for _ in range(200000):
-        if pc == 0 or pc == 0x8019173c:
+        if call is not None:
+            call.observe(pc,regs,memory)
+        if pc == 0 or (pc == 0x8019173c and call is None):
             return regs[2], output
         if pc == 0x801916e4:
             pos = regs[15] + (0 if regs[21]-regs[15] == 12 else 4)
             xy, wh = memory[pos+4], memory[pos+8]
             output.append((xy & 65535, ((xy >> 16)+4)&65535, wh & 65535, wh >> 16))
-        assert HELPER_BASE <= pc < HELPER_BASE+len(font)
-        w, = struct.unpack_from('<I',font,pc-HELPER_BASE)
+        if HELPER_BASE <= pc < HELPER_BASE+len(font):
+            w, = struct.unpack_from('<I',font,pc-HELPER_BASE)
+        else:
+            assert call is not None, hex(pc)
+            w = call.instruction(pc)
         op, rs, rt, rd = w>>26, w>>21&31, w>>16&31, w>>11&31
         a,b = regs[rs],regs[rt]
         k = (w+32768)%65536-32768
@@ -71,15 +78,29 @@ def run(font, text, role, scale, draw, batched=False):
                 regs[rd] = a|b
             elif fn == 38:
                 regs[rd] = a^b
+            elif fn == 42:
+                regs[rd] = int((a ^ 0x80000000) < (b ^ 0x80000000))
             elif fn == 43:
                 regs[rd] = int(a<b)
             else:
                 raise AssertionError((hex(pc),fn))
-        elif op == 2:
+        elif op == 1 and rt == 17 and a < 0x80000000:
+            regs[31] = pc+8
+            branch = pc+4+4*k
+        elif op in (2,3):
+            if op == 3:
+                regs[31] = pc+8
             branch = (pc & 0xf0000000)|((w & 0x3ffffff)<<2)
         elif op in (4,5):
             if (a==b) == (op==4):
                 branch = pc+4+4*k
+        elif op == 6:
+            if not a or a>=0x80000000:
+                branch = pc+4+4*k
+        elif op == 10:
+            regs[rt]=int((a ^ 0x80000000) < ((k & MASK) ^ 0x80000000))
+        elif op == 14:
+            regs[rt]=a^(w&65535)
         elif op == 9:
             regs[rt]=(a+k)&MASK
         elif op == 11:
@@ -90,12 +111,18 @@ def run(font, text, role, scale, draw, batched=False):
             regs[rt]=a|(w&65535)
         elif op == 15:
             regs[rt]=(w&65535)<<16
+        elif op in (34,38):
+            # The controller path uses an aligned lwl/lwr pair on our
+            # synthetic, word-aligned stream. Each loads the whole word.
+            ptr=(a+k)&MASK
+            assert ptr==TEXT+(3 if op==34 else 0) and len(stream)>=4
+            load=(rt,int.from_bytes(stream[:4],'little'))
         elif op in (35,36,37):
             ptr = (a+k)&MASK
             if TEXT<=ptr<TEXT+len(stream):
                 val=stream[ptr-TEXT]
             elif HELPER_BASE<=ptr<HELPER_BASE+len(font):
-                val=struct.unpack_from('<H' if op==37 else 'B',font,ptr-HELPER_BASE)[0]
+                val=struct.unpack_from({35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
             elif ptr in memory:
                 val=memory[ptr]
             else:

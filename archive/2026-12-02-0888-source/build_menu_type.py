@@ -1,0 +1,120 @@
+"""Compose a private .888 tracking experiment with the layout-0 Main HP edits."""
+import argparse
+import ctypes
+from ctypes.util import find_library
+from hashlib import sha256
+from pathlib import Path
+import struct
+
+from build_equipment_spacing import Sectors, Target, compose
+from build_party_hp import adjust, resources, update, verify_mapping
+from menu_type import search
+from party_spacing import BASE_PATCHES, PAYLOAD, SOURCE_CRC, require
+from status_spacing import FONT_COPIES, FONT_SIZE, MAIN_SIZE
+
+MAIN_COPIES = ((263, 0), (1116, 0), (5267, 1032))
+CHECK_LOAD = 0x22664
+FNV_LOAD = 0x37b0
+
+
+def fnv(data):
+    value = 2166136261
+    for byte in data:
+        value = ((value ^ byte) * 16777619) & 0xffffffff
+    return value
+
+
+def load_t3(value):
+    return struct.pack("<II", 0x3c0b0000 | (value >> 16), 0x356b0000 | (value & 65535))
+
+
+def block(data, compress):
+    lib = ctypes.CDLL(find_library("lz4"))
+    fn = lib.LZ4_compress_HC if compress else lib.LZ4_decompress_safe
+    fn.argtypes = [ctypes.c_char_p, ctypes.c_void_p, ctypes.c_int, ctypes.c_int]
+    args = []
+    if compress:
+        fn.argtypes += [ctypes.c_int]
+        args.append(12)
+    size = MAIN_SIZE + FONT_SIZE + (512 if compress else 0)
+    buffer = ctypes.create_string_buffer(size)
+    count = fn(data, buffer, len(data), size, *args)
+    require(count > 0 and (compress or count == size), "Invalid staged module block")
+    return buffer.raw[:count]
+
+
+def stage(sectors, index, original, replacement=None):
+    record, following = struct.unpack("<II", sectors.payload(24, 4*index, 8))
+    start = record & 0x7fffff
+    budget = ((following & 0x7fffff) - start)*PAYLOAD
+    raw = sectors.payload(start, 0, budget)
+    pos = (int.from_bytes(raw[:4], "little") + 7) & ~7
+    length, = struct.unpack_from("<I", raw, pos)
+    end = pos + 4 + length
+    require(budget - ((end+7) & ~7) == (record >> 24)*8 and not any(raw[end:]),
+            "Bad staged text padding")
+    require(block(raw[pos+4:end], False) == original, "Staged menu modules disagree")
+    if replacement is None:
+        return raw[:pos]
+    packed = block(replacement, True)
+    require(block(packed, False) == replacement, "Text module round trip failed")
+    revised = raw[:pos] + struct.pack("<I", len(packed)) + packed
+    free = (budget-len(revised))//8
+    require(0 <= free <= 255, "Text modules exceed stage")
+    sectors.payload(start, 0, budget, revised.ljust(budget, b"\0"))
+    sectors.payload(24, 4*index+3, 1, bytes([free]))
+
+
+def replace(data, pos, old, new):
+    require(len(old) == len(new) and data[pos:pos+len(old)] == old, "Wrong checksum load")
+    return data[:pos]+new+data[pos+len(new):]
+
+
+def prepare(base, code, graphics):
+    sectors = Sectors(base)
+    main = sectors.payload(263, 0, MAIN_SIZE)
+    font = sectors.payload(279, 0, FONT_SIZE)
+    chosen, report = search(main, font)
+    require(report["selected"] == 37 and fnv(font) == 0x96dbee3d and sum(main) == 0xce8af,
+            "Unexpected trial or module")
+    revised_main = replace(main, FNV_LOAD, load_t3(fnv(font)), load_t3(fnv(chosen)))
+    revised, sprites = adjust(code, graphics)
+    before, after = load_t3(sum(main)), load_t3(sum(revised_main))
+    revised = replace(revised, CHECK_LOAD, before, after)
+    for copies, old, new in ((MAIN_COPIES, main, revised_main), (FONT_COPIES, font, chosen)):
+        for lba, pos in copies:
+            require(sectors.payload(lba, pos, len(old), new) == old, "Unexpected module copy")
+    for lba in (1007, 5188):
+        require(sectors.payload(lba, 1636, 8, after) == before, "Unexpected menu sum")
+    require(sectors.payload(5113, 112, 8, struct.pack("<II", sum(revised_main), fnv(chosen)))
+            == struct.pack("<II", sum(main), fnv(font)), "Wrong cache checksums")
+    for index in (6185, 6189):
+        stage(sectors, index, main+font, revised_main+chosen)
+    return update(base, code, graphics, revised, sprites, sectors=sectors)
+
+
+def build(path, disc):
+    patch = path.read_bytes()
+    require(sha256(patch).hexdigest() == BASE_PATCHES[disc], "Wrong December 2 BPS")
+    base, code, graphics = resources(patch)
+    edits = prepare(base, code, graphics)
+    candidate = Target(base.source, compose(base, edits))
+    verify_mapping(base, candidate, edits)
+    require(int.from_bytes(candidate.patch[-12:-8], "little") == SOURCE_CRC[disc],
+            "Unexpected US disc CRC")
+    print(disc, sha256(candidate.patch).hexdigest(), len(edits), "bytes", flush=True)
+    return candidate.patch
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("disc1", type=Path)
+    parser.add_argument("disc2", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    if not __debug__ or args.output.exists():
+        parser.error("Use regular Python and a new output directory")
+    pair = [build(args.disc1, 1), build(args.disc2, 2)]
+    args.output.mkdir()
+    for disc, data in enumerate(pair, 1):
+        (args.output / f"Chrono_Cross_0888_Type37_Disc{disc}.bps").write_bytes(data)

@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+The [40-pass compact text study](../archive/2026-12-02-0888-source/MENU_TYPE.md) compares 40 tracking settings against the December 2 patches. Trial 37 preserves all glyph runs and keeps all 15 Customize frame names at 8/8 or larger. Forced 6/8 and 7/8 spacing gets tighter, so this remains a private experiment pending runtime checks.
+
 The [Main HP experiment](../archive/2026-12-02-0888-source/README.md#main-hp-experiment) narrows the earlier ACC/AGL edit to layout 0 and moves the HP values and slash together. The two December 2 .888 patches supply the original menu code and graphics. Host verification covers both US discs. Candidate emulator and hardware captures are pending.
 
 ## Before and after images

@@ -1,0 +1,9 @@
+Disc 1 77a85c83ea59f4f334ea3f55a0d9b37491f8cd03b2e6a1b14e6bca0674e9230a
+Full synthetic replay, CRC delta, 94 sectors, 153941 bytes
+26 advances, 8,320 letter/scale/phase checks, 15 frame names, 24,000 host Status cases, 16 valid and 64 invalid synthetic packets passed
+4352 differential stat traces passed
+Disc 2 168d1c2e6fce1951851abd25aff9346de6d335d896ced5c0261c51cc1322f3ec
+Full synthetic replay, CRC delta, 94 sectors, 153941 bytes
+26 advances, 8,320 letter/scale/phase checks, 15 frame names, 24,000 host Status cases, 16 valid and 64 invalid synthetic packets passed
+4352 differential stat traces passed
+Both discs agree. No runtime test.

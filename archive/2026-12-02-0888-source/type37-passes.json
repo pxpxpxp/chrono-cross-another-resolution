@@ -1,0 +1,4475 @@
+{
+  "selected": 37,
+  "trials": [
+    {
+      "trial": 1,
+      "font_sha256": "ae40166cdccc2363d70abfa051c71469de83add0a8209b7fd6d3c43101c2d6b2",
+      "changes": [],
+      "bearing_deviations": 26,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 22,
+          "stress_7_zero_or_negative": 8
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 5,
+          "stress_7_zero_or_negative": 4
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 3
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 94,
+          "stress_7_zero_or_negative": 41
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 11
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "font_sha256": "4979790ee6dc5ea370ef6e443f933880caa1b36e95bf1ebb89781712ed5d6334",
+      "changes": [
+        "0m",
+        "1m"
+      ],
+      "bearing_deviations": 24,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 23,
+          "stress_7_zero_or_negative": 8
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 3
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 97,
+          "stress_7_zero_or_negative": 41
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "font_sha256": "2cda81220e1dc3ff551e38ca62b78b6789fcde010ce350d4eba278e46b7fcebd",
+      "changes": [
+        "0I",
+        "0l",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 30,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 12
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 3,
+          "stress_7_zero_or_negative": 2
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 4,
+          "stress_7_zero_or_negative": 0
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 103,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 17
+        }
+      }
+    },
+    {
+      "trial": 4,
+      "font_sha256": "74cc75ff17a50fc8705aac79d91c6938ab241b901e17471b6af990a2ea6dffe6",
+      "changes": [
+        "0m",
+        "0l",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 26,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 102,
+          "stress_7_zero_or_negative": 41
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 22,
+          "stress_7_zero_or_negative": 15
+        }
+      }
+    },
+    {
+      "trial": 5,
+      "font_sha256": "11ce83bd51f35a4e3df2f1f9753740bc3641173596bacc4f8c601bcb1ac2c5ce",
+      "changes": [
+        "0m",
+        "0I",
+        "0l",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 28,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 6,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 4,
+          "stress_7_zero_or_negative": 0
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 104,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 22,
+          "stress_7_zero_or_negative": 15
+        }
+      }
+    },
+    {
+      "trial": 6,
+      "font_sha256": "8b39db6d982e7ad974da076f2bb391be1b18b73b0e6fb90a19f575bb827f69ba",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "1V",
+        "1W",
+        "1v",
+        "1w"
+      ],
+      "bearing_deviations": 18,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 26,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 8,
+          "stress_7_zero_or_negative": 7
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 3
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 105,
+          "stress_7_zero_or_negative": 46
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 11
+        }
+      }
+    },
+    {
+      "trial": 7,
+      "font_sha256": "90a6b6703698b6992f62807f9613c9186fde3ae791dcc07d94d7ec468b80d6b9",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m"
+      ],
+      "bearing_deviations": 16,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 9
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 3
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 108,
+          "stress_7_zero_or_negative": 46
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 9
+        }
+      }
+    },
+    {
+      "trial": 8,
+      "font_sha256": "c715d70a7a9b3f2d651b3081f43caf5b9567441ce900ab0c77da115a8933fd1a",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0I",
+        "0l",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 22,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 12
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 0
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 107,
+          "stress_7_zero_or_negative": 40
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 25,
+          "stress_7_zero_or_negative": 17
+        }
+      }
+    },
+    {
+      "trial": 9,
+      "font_sha256": "d2b2557f04dea00360e51f60ba36af343414893f979d5cc0da27425bdb754d65",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0l",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 18,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 107,
+          "stress_7_zero_or_negative": 37
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 23,
+          "stress_7_zero_or_negative": 15
+        }
+      }
+    },
+    {
+      "trial": 10,
+      "font_sha256": "f60a93213eeb8ebd084f4d9eb2d5b6f1f832c19a9b05c42fff478465a7b4d202",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0I",
+        "0l",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 20,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 0
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 12
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 108,
+          "stress_7_zero_or_negative": 40
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 23,
+          "stress_7_zero_or_negative": 15
+        }
+      }
+    },
+    {
+      "trial": 11,
+      "font_sha256": "7296bce0997553be9daa0cdb1a2ef526af527a3aa85f4d2ac9925d6ae8344620",
+      "changes": [
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y"
+      ],
+      "bearing_deviations": 20,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 24,
+          "stress_7_zero_or_negative": 9
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 7,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 4
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 92,
+          "stress_7_zero_or_negative": 38
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 19,
+          "stress_7_zero_or_negative": 10
+        }
+      }
+    },
+    {
+      "trial": 12,
+      "font_sha256": "be1c5cd0e17cfed7b68de15808ddfd75b7cdb8d721bd96b6a940fd2c4602f82c",
+      "changes": [
+        "0m",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m"
+      ],
+      "bearing_deviations": 18,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 25,
+          "stress_7_zero_or_negative": 9
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 8
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 4
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 95,
+          "stress_7_zero_or_negative": 38
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 8
+        }
+      }
+    },
+    {
+      "trial": 13,
+      "font_sha256": "5b6596e9732d0d2c0470cd506af3fc10f135d3837af1ac13637c5cbe3d628747",
+      "changes": [
+        "0I",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 24,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 12
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 30,
+          "stress_7_zero_or_negative": 11
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 5,
+          "stress_7_zero_or_negative": 4
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 8,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 107,
+          "stress_7_zero_or_negative": 45
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 18
+        }
+      }
+    },
+    {
+      "trial": 14,
+      "font_sha256": "1a1416d9795cae2927f0409e259d534a140b183a88ff9ee5a8bc299e4f7b3171",
+      "changes": [
+        "0m",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 20,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 11
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 8
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 105,
+          "stress_7_zero_or_negative": 44
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        }
+      }
+    },
+    {
+      "trial": 15,
+      "font_sha256": "2d51b2cea9510a090a9536cd409f3905d948b71594356220e710bbe77fa2a4ec",
+      "changes": [
+        "0m",
+        "0I",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 22,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 2,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 11
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 8,
+          "stress_7_zero_or_negative": 8
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 8,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 108,
+          "stress_7_zero_or_negative": 45
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        }
+      }
+    },
+    {
+      "trial": 16,
+      "font_sha256": "169b7c565a2ea10081b1f3580c6eea16b808266d87e9b0c0603474da989b237e",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w"
+      ],
+      "bearing_deviations": 12,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 8
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 4
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 103,
+          "stress_7_zero_or_negative": 43
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 10
+        }
+      }
+    },
+    {
+      "trial": 17,
+      "font_sha256": "6710d7e77f926c18a5f774294d316b220b22146ac39eb5971609106542571cad",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m"
+      ],
+      "bearing_deviations": 10,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 4
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 106,
+          "stress_7_zero_or_negative": 43
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 8
+        }
+      }
+    },
+    {
+      "trial": 18,
+      "font_sha256": "c996bc1bdd8ee19b4f92f7356cd2f775839393cb7f8b9ff516a98f3f32d40701",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0I",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 16,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 12
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 8,
+          "stress_7_zero_or_negative": 7
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 111,
+          "stress_7_zero_or_negative": 43
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 30,
+          "stress_7_zero_or_negative": 18
+        }
+      }
+    },
+    {
+      "trial": 19,
+      "font_sha256": "0c1b65daca847a7b8f571db0f3fea8dca6a2cabc9345ce00d4a83fe93f6642db",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 12,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 110,
+          "stress_7_zero_or_negative": 40
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        }
+      }
+    },
+    {
+      "trial": 20,
+      "font_sha256": "54aa4d62785428b92bc45241172b85deea8813b8063a9ba634018bffe96d9e3b",
+      "changes": [
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0I",
+        "0l",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 14,
+      "scales": {
+        "7": 1,
+        "9": 3,
+        "10": 11
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 27,
+          "stress_7_zero_or_negative": 16
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 112,
+          "stress_7_zero_or_negative": 43
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 28,
+          "stress_7_zero_or_negative": 16
+        }
+      }
+    },
+    {
+      "trial": 21,
+      "font_sha256": "38bb9b094a5109c7aaae64b224b86897651871e64402cbcab90e2722ffa299ea",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p"
+      ],
+      "bearing_deviations": 16,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 20
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 10
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 18
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 110,
+          "stress_7_zero_or_negative": 44
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 22,
+      "font_sha256": "4c97e4967f31b605656dedc9c35604aac3212df7478f5678340282e13a96961e",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1m"
+      ],
+      "bearing_deviations": 14,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 12
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 9,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 18
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 113,
+          "stress_7_zero_or_negative": 46
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 23,
+      "font_sha256": "5c0bcaa1e3c08f4490f07db0fc814abee2b78ca6ead3050aca8fdebe97bdbf91",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 20,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 22
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 16
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 8
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 26,
+          "stress_7_zero_or_negative": 22
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 112,
+          "stress_7_zero_or_negative": 41
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 24,
+      "font_sha256": "bba8e611429f276380ccd4270f0fae39a0b470ee2e6214f0bb4ee2163d411758",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 16,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 45,
+          "stress_7_zero_or_negative": 16
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 12
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 117,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 25,
+      "font_sha256": "8ae137ee1302641244a01d225438eb0ea822ae092659b1f9f364e6530012e6b2",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 18,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 45,
+          "stress_7_zero_or_negative": 16
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 12
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 115,
+          "stress_7_zero_or_negative": 41
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 26,
+      "font_sha256": "7837fe441b8983709e003d8d15ba40fb8247f0b2ac5b54d1b99ccaeb30aa4c4e",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1V",
+        "1W",
+        "1v",
+        "1w"
+      ],
+      "bearing_deviations": 8,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 20
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 12
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 9
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 10
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 18
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 114,
+          "stress_7_zero_or_negative": 47
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 27,
+      "font_sha256": "f13c215b29e0923718ae6bceca1770b7216a7a3be7ab9bb0f29c4718d9ad213e",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m"
+      ],
+      "bearing_deviations": 6,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 12
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 18
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 117,
+          "stress_7_zero_or_negative": 49
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 28,
+      "font_sha256": "b3940ccc2c5d9ae1f0126768238d4368a221a4e08d7d2b5f0a36319a2a50a7f4",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 12,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 22
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 40,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 26,
+          "stress_7_zero_or_negative": 22
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 117,
+          "stress_7_zero_or_negative": 44
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 29,
+      "font_sha256": "bf9b252fa065e4a91986e8662d0b62aa1e41299697a97bbe1e1d7defba11c670",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 8,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 44,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 3
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 125,
+          "stress_7_zero_or_negative": 43
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 30,
+      "font_sha256": "621021eba498eaa110b73b5c5bbbb9793fe11237ceb974e47e3050654d37db83",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 10,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 44,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 56,
+          "stress_7_zero_or_negative": 25
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 120,
+          "stress_7_zero_or_negative": 44
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 31,
+      "font_sha256": "61a072018dbfdeda5a65053321a00ab4eee203073c9b1e63d5301af197558704",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y"
+      ],
+      "bearing_deviations": 10,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 20
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 12
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 9
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 10
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 22
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 111,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 32,
+      "font_sha256": "6b77c5214056355215963e431acccbabf63f27e50b4d5ed6798443b85647fcc3",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m"
+      ],
+      "bearing_deviations": 8,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 12
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 22
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 114,
+          "stress_7_zero_or_negative": 44
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 34,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 33,
+      "font_sha256": "f612e21a5e9f6f4cd1625c262bee31463ee00ed691bb7a9d928147da625a2b7a",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 14,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 22
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 15
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 11,
+          "stress_7_zero_or_negative": 7
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 26,
+          "stress_7_zero_or_negative": 22
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 117,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 38,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    },
+    {
+      "trial": 34,
+      "font_sha256": "535d1db62774a7b2f911472f4b233fb929725aa9576fdba09d3f5594eb2a521a",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 10,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 45,
+          "stress_7_zero_or_negative": 15
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 125,
+          "stress_7_zero_or_negative": 46
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 38,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    },
+    {
+      "trial": 35,
+      "font_sha256": "44fd912905c9c7e53d116362e22ad2e4ffeb853fba5277ed4517bb7bd703c2dc",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0m",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 12,
+      "scales": {
+        "7": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 6
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 45,
+          "stress_7_zero_or_negative": 15
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 14,
+          "stress_7_zero_or_negative": 11
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 1
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 120,
+          "stress_7_zero_or_negative": 42
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 38,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    },
+    {
+      "trial": 36,
+      "font_sha256": "0bc4ca93111b7ec0b9852244cb464afd372e5afeff2e6b4a6273730684474c10",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w"
+      ],
+      "bearing_deviations": 2,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 20
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 36,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 7
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 10
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 22
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 115,
+          "stress_7_zero_or_negative": 45
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 37,
+      "font_sha256": "6169e044dd861230db0f781656099d6599d004635a9b841f0af1a2ee80926bfe",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m"
+      ],
+      "bearing_deviations": 0,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 40,
+          "stress_7_zero_or_negative": 10
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 9
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 18,
+          "stress_7_zero_or_negative": 12
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 13,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 41,
+          "stress_7_zero_or_negative": 22
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 118,
+          "stress_7_zero_or_negative": 47
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 35,
+          "stress_7_zero_or_negative": 19
+        }
+      }
+    },
+    {
+      "trial": 38,
+      "font_sha256": "de5836a72e1f579db97301756a18a74899e9e3dece8aaf7f9d1e4cb9acf1a405",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 6,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 22
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 7
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 43,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 12,
+          "stress_7_zero_or_negative": 6
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 26,
+          "stress_7_zero_or_negative": 22
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 122,
+          "stress_7_zero_or_negative": 45
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    },
+    {
+      "trial": 39,
+      "font_sha256": "58d7f28b11d0c9d6e2a0dbe6a140d479c3bab7da9aa41ad47f230d7706ef4069",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1l"
+      ],
+      "bearing_deviations": 2,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 29,
+          "stress_7_zero_or_negative": 16
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 20,
+          "stress_7_zero_or_negative": 5
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 47,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 16,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 133,
+          "stress_7_zero_or_negative": 47
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    },
+    {
+      "trial": 40,
+      "font_sha256": "3fb62694fc4b93bff1aed20eb6e961e1265b4493bb3b015c788514df029e3d7c",
+      "changes": [
+        "0O",
+        "0U",
+        "0b",
+        "0o",
+        "0p",
+        "0V",
+        "0W",
+        "0v",
+        "0w",
+        "0m",
+        "0I",
+        "0l",
+        "1O",
+        "1U",
+        "1b",
+        "1o",
+        "1p",
+        "1B",
+        "1D",
+        "1P",
+        "1R",
+        "1X",
+        "1Y",
+        "1V",
+        "1W",
+        "1v",
+        "1w",
+        "1m",
+        "1I",
+        "1l"
+      ],
+      "bearing_deviations": 4,
+      "scales": {
+        "8": 1,
+        "9": 2,
+        "10": 12
+      },
+      "frame_contacts": 0,
+      "screens": {
+        "Main": {
+          "samples": 14,
+          "measurements": 140,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 31,
+          "stress_7_zero_or_negative": 18
+        },
+        "Status": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 17,
+          "stress_7_zero_or_negative": 7
+        },
+        "Equipment": {
+          "samples": 9,
+          "measurements": 90,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 47,
+          "stress_7_zero_or_negative": 13
+        },
+        "Items": {
+          "samples": 5,
+          "measurements": 50,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 15,
+          "stress_7_zero_or_negative": 10
+        },
+        "Elements": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 33,
+          "stress_7_zero_or_negative": 27
+        },
+        "Profile": {
+          "samples": 3,
+          "measurements": 30,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 10,
+          "stress_7_zero_or_negative": 2
+        },
+        "Controller": {
+          "samples": 6,
+          "measurements": 60,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 52,
+          "stress_7_zero_or_negative": 23
+        },
+        "Customize": {
+          "samples": 19,
+          "measurements": 190,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 125,
+          "stress_7_zero_or_negative": 45
+        },
+        "Memory card": {
+          "samples": 10,
+          "measurements": 100,
+          "min_gap_8_to_10": 1,
+          "stress_6_zero_or_negative": 39,
+          "stress_7_zero_or_negative": 21
+        }
+      }
+    }
+  ],
+  "widths_8": [
+    {
+      "screen": "Main",
+      "text": "Member's Condition",
+      "role": 0,
+      "before": 114,
+      "after": 110
+    },
+    {
+      "screen": "Main",
+      "text": "Member's Condition",
+      "role": 1,
+      "before": 114,
+      "after": 110
+    },
+    {
+      "screen": "Main",
+      "text": "INNATE",
+      "role": 0,
+      "before": 41,
+      "after": 41
+    },
+    {
+      "screen": "Main",
+      "text": "INNATE",
+      "role": 1,
+      "before": 41,
+      "after": 41
+    },
+    {
+      "screen": "Main",
+      "text": "ACC.",
+      "role": 0,
+      "before": 24,
+      "after": 24
+    },
+    {
+      "screen": "Main",
+      "text": "ACC.",
+      "role": 1,
+      "before": 24,
+      "after": 24
+    },
+    {
+      "screen": "Main",
+      "text": "AGL.",
+      "role": 0,
+      "before": 25,
+      "after": 25
+    },
+    {
+      "screen": "Main",
+      "text": "AGL.",
+      "role": 1,
+      "before": 25,
+      "after": 25
+    },
+    {
+      "screen": "Main",
+      "text": "MAG.",
+      "role": 0,
+      "before": 28,
+      "after": 28
+    },
+    {
+      "screen": "Main",
+      "text": "MAG.",
+      "role": 1,
+      "before": 28,
+      "after": 28
+    },
+    {
+      "screen": "Main",
+      "text": "STR.",
+      "role": 0,
+      "before": 26,
+      "after": 26
+    },
+    {
+      "screen": "Main",
+      "text": "STR.",
+      "role": 1,
+      "before": 26,
+      "after": 25
+    },
+    {
+      "screen": "Main",
+      "text": "M.RES.",
+      "role": 0,
+      "before": 38,
+      "after": 38
+    },
+    {
+      "screen": "Main",
+      "text": "M.RES.",
+      "role": 1,
+      "before": 38,
+      "after": 37
+    },
+    {
+      "screen": "Main",
+      "text": "Time",
+      "role": 0,
+      "before": 28,
+      "after": 27
+    },
+    {
+      "screen": "Main",
+      "text": "Time",
+      "role": 1,
+      "before": 28,
+      "after": 27
+    },
+    {
+      "screen": "Status",
+      "text": "STAMINA RECOVERY",
+      "role": 0,
+      "before": 118,
+      "after": 116
+    },
+    {
+      "screen": "Status",
+      "text": "STAMINA RECOVERY",
+      "role": 1,
+      "before": 117,
+      "after": 113
+    },
+    {
+      "screen": "Status",
+      "text": "Level",
+      "role": 0,
+      "before": 30,
+      "after": 29
+    },
+    {
+      "screen": "Status",
+      "text": "Level",
+      "role": 1,
+      "before": 31,
+      "after": 30
+    },
+    {
+      "screen": "Status",
+      "text": "ATK.",
+      "role": 0,
+      "before": 25,
+      "after": 25
+    },
+    {
+      "screen": "Status",
+      "text": "ATK.",
+      "role": 1,
+      "before": 26,
+      "after": 26
+    },
+    {
+      "screen": "Status",
+      "text": "EVD.",
+      "role": 0,
+      "before": 26,
+      "after": 25
+    },
+    {
+      "screen": "Status",
+      "text": "EVD.",
+      "role": 1,
+      "before": 26,
+      "after": 24
+    },
+    {
+      "screen": "Status",
+      "text": "MGC.",
+      "role": 0,
+      "before": 27,
+      "after": 27
+    },
+    {
+      "screen": "Status",
+      "text": "MGC.",
+      "role": 1,
+      "before": 27,
+      "after": 27
+    },
+    {
+      "screen": "Status",
+      "text": "HIT",
+      "role": 0,
+      "before": 18,
+      "after": 18
+    },
+    {
+      "screen": "Status",
+      "text": "HIT",
+      "role": 1,
+      "before": 18,
+      "after": 18
+    },
+    {
+      "screen": "Equipment",
+      "text": "Change Equipment",
+      "role": 0,
+      "before": 106,
+      "after": 104
+    },
+    {
+      "screen": "Equipment",
+      "text": "Change Equipment",
+      "role": 1,
+      "before": 107,
+      "after": 105
+    },
+    {
+      "screen": "Equipment",
+      "text": "Accessories",
+      "role": 0,
+      "before": 70,
+      "after": 69
+    },
+    {
+      "screen": "Equipment",
+      "text": "Accessories",
+      "role": 1,
+      "before": 72,
+      "after": 71
+    },
+    {
+      "screen": "Equipment",
+      "text": "Weapon",
+      "role": 0,
+      "before": 44,
+      "after": 41
+    },
+    {
+      "screen": "Equipment",
+      "text": "Weapon",
+      "role": 1,
+      "before": 45,
+      "after": 42
+    },
+    {
+      "screen": "Equipment",
+      "text": "Armor",
+      "role": 0,
+      "before": 37,
+      "after": 35
+    },
+    {
+      "screen": "Equipment",
+      "text": "Armor",
+      "role": 1,
+      "before": 37,
+      "after": 35
+    },
+    {
+      "screen": "Equipment",
+      "text": "M.DEF.",
+      "role": 0,
+      "before": 37,
+      "after": 37
+    },
+    {
+      "screen": "Equipment",
+      "text": "M.DEF.",
+      "role": 1,
+      "before": 37,
+      "after": 36
+    },
+    {
+      "screen": "Items",
+      "text": "Key Items",
+      "role": 0,
+      "before": 57,
+      "after": 56
+    },
+    {
+      "screen": "Items",
+      "text": "Key Items",
+      "role": 1,
+      "before": 58,
+      "after": 57
+    },
+    {
+      "screen": "Items",
+      "text": "Key",
+      "role": 0,
+      "before": 20,
+      "after": 20
+    },
+    {
+      "screen": "Items",
+      "text": "Key",
+      "role": 1,
+      "before": 21,
+      "after": 21
+    },
+    {
+      "screen": "Items",
+      "text": "Reorder",
+      "role": 0,
+      "before": 47,
+      "after": 46
+    },
+    {
+      "screen": "Items",
+      "text": "Reorder",
+      "role": 1,
+      "before": 47,
+      "after": 45
+    },
+    {
+      "screen": "Elements",
+      "text": "Allocate / Use Elements",
+      "role": 0,
+      "before": 139,
+      "after": 136
+    },
+    {
+      "screen": "Elements",
+      "text": "Allocate / Use Elements",
+      "role": 1,
+      "before": 141,
+      "after": 138
+    },
+    {
+      "screen": "Elements",
+      "text": "Element",
+      "role": 0,
+      "before": 46,
+      "after": 45
+    },
+    {
+      "screen": "Elements",
+      "text": "Element",
+      "role": 1,
+      "before": 46,
+      "after": 45
+    },
+    {
+      "screen": "Profile",
+      "text": "Profile",
+      "role": 0,
+      "before": 38,
+      "after": 37
+    },
+    {
+      "screen": "Profile",
+      "text": "Profile",
+      "role": 1,
+      "before": 38,
+      "after": 36
+    },
+    {
+      "screen": "Controller",
+      "text": "SELECT button",
+      "role": 0,
+      "before": 85,
+      "after": 83
+    },
+    {
+      "screen": "Controller",
+      "text": "SELECT button",
+      "role": 1,
+      "before": 85,
+      "after": 83
+    },
+    {
+      "screen": "Controller",
+      "text": "START button",
+      "role": 0,
+      "before": 81,
+      "after": 79
+    },
+    {
+      "screen": "Controller",
+      "text": "START button",
+      "role": 1,
+      "before": 81,
+      "after": 78
+    },
+    {
+      "screen": "Controller",
+      "text": "Controller",
+      "role": 0,
+      "before": 57,
+      "after": 55
+    },
+    {
+      "screen": "Controller",
+      "text": "Controller",
+      "role": 1,
+      "before": 57,
+      "after": 55
+    },
+    {
+      "screen": "Controller",
+      "text": "Analog Controller (DUALSHOCK",
+      "role": 0,
+      "before": 176,
+      "after": 171
+    },
+    {
+      "screen": "Controller",
+      "text": "Analog Controller (DUALSHOCK",
+      "role": 1,
+      "before": 180,
+      "after": 174
+    },
+    {
+      "screen": "Controller",
+      "text": ")",
+      "role": 0,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "screen": "Controller",
+      "text": ")",
+      "role": 1,
+      "before": 3,
+      "after": 3
+    },
+    {
+      "screen": "Customize",
+      "text": "Configuration",
+      "role": 0,
+      "before": 77,
+      "after": 75
+    },
+    {
+      "screen": "Customize",
+      "text": "Configuration",
+      "role": 1,
+      "before": 78,
+      "after": 76
+    },
+    {
+      "screen": "Customize",
+      "text": "Operations",
+      "role": 0,
+      "before": 63,
+      "after": 60
+    },
+    {
+      "screen": "Customize",
+      "text": "Operations",
+      "role": 1,
+      "before": 64,
+      "after": 61
+    },
+    {
+      "screen": "Customize",
+      "text": "Customize",
+      "role": 0,
+      "before": 60,
+      "after": 58
+    },
+    {
+      "screen": "Customize",
+      "text": "Customize",
+      "role": 1,
+      "before": 60,
+      "after": 58
+    },
+    {
+      "screen": "Memory card",
+      "text": "MEMORY CARD",
+      "role": 0,
+      "before": 85,
+      "after": 84
+    },
+    {
+      "screen": "Memory card",
+      "text": "MEMORY CARD",
+      "role": 1,
+      "before": 84,
+      "after": 80
+    },
+    {
+      "screen": "Memory card",
+      "text": "Block#",
+      "role": 0,
+      "before": 36,
+      "after": 35
+    },
+    {
+      "screen": "Memory card",
+      "text": "Block#",
+      "role": 1,
+      "before": 37,
+      "after": 35
+    },
+    {
+      "screen": "Memory card",
+      "text": "Memory",
+      "role": 0,
+      "before": 47,
+      "after": 45
+    },
+    {
+      "screen": "Memory card",
+      "text": "Memory",
+      "role": 1,
+      "before": 47,
+      "after": 45
+    },
+    {
+      "screen": "Memory card",
+      "text": "Card",
+      "role": 0,
+      "before": 26,
+      "after": 26
+    },
+    {
+      "screen": "Memory card",
+      "text": "Card",
+      "role": 1,
+      "before": 27,
+      "after": 27
+    },
+    {
+      "screen": "Memory card",
+      "text": "Slot",
+      "role": 0,
+      "before": 22,
+      "after": 21
+    },
+    {
+      "screen": "Memory card",
+      "text": "Slot",
+      "role": 1,
+      "before": 22,
+      "after": 21
+    },
+    {
+      "screen": "Memory card",
+      "text": "Save",
+      "role": 0,
+      "before": 29,
+      "after": 28
+    },
+    {
+      "screen": "Memory card",
+      "text": "Save",
+      "role": 1,
+      "before": 31,
+      "after": 30
+    },
+    {
+      "screen": "Memory card",
+      "text": "Load",
+      "role": 0,
+      "before": 27,
+      "after": 26
+    },
+    {
+      "screen": "Memory card",
+      "text": "Load",
+      "role": 1,
+      "before": 28,
+      "after": 27
+    },
+    {
+      "screen": "Memory card",
+      "text": "PLEASE SELECT A BLOCK...",
+      "role": 0,
+      "before": 154,
+      "after": 153
+    },
+    {
+      "screen": "Memory card",
+      "text": "PLEASE SELECT A BLOCK...",
+      "role": 1,
+      "before": 155,
+      "after": 152
+    }
+  ],
+  "frames": [
+    {
+      "text": "\"Arnian Wood\"",
+      "before": [
+        10,
+        106
+      ],
+      "after": [
+        10,
+        102
+      ]
+    },
+    {
+      "text": "\"Simple Line\"",
+      "before": [
+        10,
+        97
+      ],
+      "after": [
+        10,
+        95
+      ]
+    },
+    {
+      "text": "\"Shellfish\"",
+      "before": [
+        10,
+        76
+      ],
+      "after": [
+        10,
+        76
+      ]
+    },
+    {
+      "text": "\"Skullduggery\"",
+      "before": [
+        10,
+        108
+      ],
+      "after": [
+        10,
+        108
+      ]
+    },
+    {
+      "text": "\"Tropical Paradise\"",
+      "before": [
+        9,
+        132
+      ],
+      "after": [
+        9,
+        129
+      ]
+    },
+    {
+      "text": "\"Snakes & Orbs\"",
+      "before": [
+        10,
+        122
+      ],
+      "after": [
+        10,
+        120
+      ]
+    },
+    {
+      "text": "\"Porre's Furnace\"",
+      "before": [
+        10,
+        135
+      ],
+      "after": [
+        10,
+        132
+      ]
+    },
+    {
+      "text": "\"Valencian Cloth\"",
+      "before": [
+        10,
+        128
+      ],
+      "after": [
+        10,
+        126
+      ]
+    },
+    {
+      "text": "\"Quill and Papyrus\"",
+      "before": [
+        9,
+        129
+      ],
+      "after": [
+        9,
+        127
+      ]
+    },
+    {
+      "text": "\"Iron Plate\"",
+      "before": [
+        10,
+        86
+      ],
+      "after": [
+        10,
+        83
+      ]
+    },
+    {
+      "text": "\"Monster's Mouth\"",
+      "before": [
+        9,
+        123
+      ],
+      "after": [
+        10,
+        135
+      ]
+    },
+    {
+      "text": "\"Infrared Vision\"",
+      "before": [
+        10,
+        125
+      ],
+      "after": [
+        10,
+        122
+      ]
+    },
+    {
+      "text": "\"Tea For Three\"",
+      "before": [
+        10,
+        121
+      ],
+      "after": [
+        10,
+        120
+      ]
+    },
+    {
+      "text": "\"Our Favorite Martian\"",
+      "before": [
+        7,
+        121
+      ],
+      "after": [
+        8,
+        136
+      ]
+    },
+    {
+      "text": "\"Guldovian Stitch\"",
+      "before": [
+        10,
+        136
+      ],
+      "after": [
+        10,
+        133
+      ]
+    }
+  ]
+}

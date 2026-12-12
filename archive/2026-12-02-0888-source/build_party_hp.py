@@ -122,8 +122,9 @@ def resources(patch):
     return target, code, graphics
 
 
-def update(target, code, graphics, revised, sprites):
-    sectors = Sectors(target)
+def update(target, code, graphics, revised, sprites, *, sectors=None):
+    if sectors is None:
+        sectors = Sectors(target)
 
     def record(index):
         return int.from_bytes(sectors.payload(24, index * 4, 4), "little")

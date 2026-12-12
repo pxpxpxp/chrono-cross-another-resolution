@@ -1,0 +1,19 @@
+Disc 1 5c317e319b873e986efcd3844459cfbd84e4555387f9d7acf14dba31d695ea20
+Disc 2 ea2fc08840510252a71712a8f9dbab3d849f2bd8bc3af3b9d89da532405a775c
+Both discs agree on cached text, dispatch and decoded modules.
+3 Counter({'linked': 221, 'blank': 34, 'zero': 1})
+Nonblank strings 405 glyphs 7004 max raw length 29
+Linked strings 405 minimum gap 3 max X 454 all 8/8
+Previously rejected [206, 207, 208, 215, 216, 217, 218, 219, 220, 221]
+Type 124 shared pixel counts [(2, 1), (4, 2), (7, 1), (8, 3), (9, 1), (10, 1), (11, 1), (12, 1), (13, 3), (14, 1), (15, 1), (16, 1), (19, 1), (20, 1), (23, 1), (24, 1), (25, 1), (26, 1), (27, 1), (28, 1), (29, 1), (30, 1), (31, 1), (32, 1), (62, 1), (71, 1), (88, 2), (99, 1), (111, 1), (113, 1), (114, 1), (115, 1), (186, 2), (192, 2), (242, 1), (243, 1), (246, 1), (249, 1), (253, 1), (254, 1)]
+6/8 + 7/8 forced adjacency checks 13198 minimum gap 1
+Former zero-gap pairs 16 Type 124 slots with shared ink 40
+Special slots []
+4 Counter({'linked': 56, 'special': 8, 'zero': 1})
+Nonblank strings 181 glyphs 4005 max raw length 40
+Linked strings 157 minimum gap 3 max X 457 all 8/8
+Previously rejected []
+Type 124 shared pixel counts []
+6/8 + 7/8 forced adjacency checks 7354 minimum gap 1
+Former zero-gap pairs 0 Type 124 slots with shared ink 0
+Special slots [51, 54, 55, 56, 57, 58, 59, 60]

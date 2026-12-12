@@ -1,0 +1,8 @@
+Disc 1 5c317e319b873e986efcd3844459cfbd84e4555387f9d7acf14dba31d695ea20
+1400 sprite and quad comparisons, 6 new percent admissions, 1394 unchanged including malformed inputs
+Synthetic ' Magic defense up.' final Y 186 -> 194, step 4 -> 12
+Synthetic 'MMMMMMMMMMMMMMMMMMMMM' final Y 186 -> 194, step 4 -> 12
+40 consecutive i still exceed record capacity in modes 3 and 4
+20 unchanged HP and M.DEF. digit calls
+10 Controller analog prefix masks unchanged at natural fit
+16 paired recovery, accessory and percentage draws preserved both panels

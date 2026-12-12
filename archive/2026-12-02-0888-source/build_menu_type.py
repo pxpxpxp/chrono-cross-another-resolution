@@ -70,7 +70,8 @@ def replace(data, pos, old, new):
     return data[:pos]+new+data[pos+len(new):]
 
 
-def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False, descriptions=False, origins=False, items=False):
+def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False, descriptions=False, origins=False, items=False, recovery=False):
+    items = items or recovery
     origins = origins or items
     controller = controller or descriptions or origins
     require(not (origins and descriptions), "Choose one description layout")
@@ -103,6 +104,9 @@ def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, hea
     if descriptions:
         from description_fit import space_lines
         chosen = space_lines(chosen)
+    if recovery:
+        from recovery_fit import fit_font, fit_main
+        chosen = fit_font(chosen)
     revised_main = replace(main, FNV_LOAD, load_t3(fnv(font)), load_t3(fnv(chosen)))
     if rows or headings:
         revised_main = row_main(revised_main)
@@ -118,6 +122,8 @@ def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, hea
         from description_origins import origins as place_rows, percent
         revised_main = percent(revised_main)
         revised = place_rows(revised, sectors, items)
+    if recovery:
+        revised_main = fit_main(revised_main)
     before, after = load_t3(sum(main)), load_t3(sum(revised_main))
     revised = replace(revised, CHECK_LOAD, before, after)
     for copies, old, new in ((MAIN_COPIES, main, revised_main), (FONT_COPIES, font, chosen)):
@@ -132,11 +138,11 @@ def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, hea
     return update(base, code, graphics, revised, sprites, sectors=sectors)
 
 
-def build(path, disc, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False, descriptions=False, origins=False, items=False):
+def build(path, disc, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False, descriptions=False, origins=False, items=False, recovery=False):
     patch = path.read_bytes()
     require(sha256(patch).hexdigest() == BASE_PATCHES[disc], "Wrong December 2 BPS")
     base, code, graphics = resources(patch)
-    edits = prepare(base, code, graphics, alphabet, optical, rows, headings, equipped, controller, descriptions, origins, items)
+    edits = prepare(base, code, graphics, alphabet, optical, rows, headings, equipped, controller, descriptions, origins, items, recovery)
     candidate = Target(base.source, compose(base, edits))
     verify_mapping(base, candidate, edits)
     require(int.from_bytes(candidate.patch[-12:-8], "little") == SOURCE_CRC[disc],
@@ -152,6 +158,7 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
     style.add_argument("--items", action="store_true", help="Type 127 Items heading")
+    style.add_argument("--recovery", action="store_true", help="Type 128 Equipment recovery values")
     style.add_argument("--origins", action="store_true", help="Type 126 Equipment overlay row positions")
     style.add_argument("--descriptions", action="store_true", help="Type 125 Equipment description rows")
     style.add_argument("--controller", action="store_true", help="Type 124 Controller widths")
@@ -163,8 +170,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if not __debug__ or args.output.exists():
         parser.error("Use regular Python and a new output directory")
-    pair = [build(args.disc1, 1, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller, args.descriptions, args.origins, args.items), build(args.disc2, 2, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller, args.descriptions, args.origins, args.items)]
-    version = 127 if args.items else 126 if args.origins else 125 if args.descriptions else 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
+    pair = [build(args.disc1, 1, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller, args.descriptions, args.origins, args.items, args.recovery), build(args.disc2, 2, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller, args.descriptions, args.origins, args.items, args.recovery)]
+    version = 128 if args.recovery else 127 if args.items else 126 if args.origins else 125 if args.descriptions else 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     args.output.mkdir()
     for disc, data in enumerate(pair, 1):
         (args.output / f"Chrono_Cross_0888_Type{version}_Disc{disc}.bps").write_bytes(data)

@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 128](../archive/2026-12-02-0888-source/RECOVERY.md) separates two-digit Equipment recovery values in the host projection and retains the M.DEF. window. Both private patches reproduce. Live verification remains open.
+
 [Type 127](../archive/2026-12-02-0888-source/ITEMS.md) centers the Items slot 51 heading with equal 66-pixel margins. Native glyph packets now cover 160 linked description lines. The two-disc host tests also isolate a 320-glyph capacity limit under synthetic load. Live confirmation remains open.
 
 [Type 126](../archive/2026-12-02-0888-source/ORIGINS.md) recovers two private description banks. Host traces link 405 Equipment and 157 Items lines, including ten previously rejected percentage groups. The row adjustment now happens before glyph matching. Eight Items slots remain outside the visual checks.

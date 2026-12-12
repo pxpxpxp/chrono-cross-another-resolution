@@ -1,0 +1,16 @@
+Disc 1 43c54b49b83c4f958d1a79ef6204265a82d3a304d3d95b502355170af2c6081e
+Full synthetic replay, CRC delta, 149 sectors, 228227 bytes
+Checking centered Items heading in all overlay copies
+Type 126 direct and expanded Equipment origins verified
+Type 124 Controller selector verified
+Equipped-name guard and Type 123 graphics verified
+4352 differential stat traces passed
+Disc 2 e5dc21a2412026e634f7c4b111a59da8053524392813fdb040a8e05d9758e703
+Full synthetic replay, CRC delta, 149 sectors, 228227 bytes
+Checking centered Items heading in all overlay copies
+Type 126 direct and expanded Equipment origins verified
+Type 124 Controller selector verified
+Equipped-name guard and Type 123 graphics verified
+4352 differential stat traces passed
+Both discs agree. No runtime test.
+Both BPS files reproduced byte for byte

@@ -1,0 +1,11 @@
+Both discs have identical extracted modules and graphics. Testing shared data once.
+1300 overlay caller traces passed at X=42 Y=42, with stubbed printf and GPU.
+quad Recovery 127 100 synthetic values, no blank column 90 shared pixels in 90 values
+quad Recovery 128 100 synthetic values, no blank column 0 shared pixels in 0 values
+quad alternate stat 127 1000 synthetic values, no blank column 891 shared pixels in 0 values
+quad alternate stat 128 1000 synthetic values, no blank column 0 shared pixels in 0 values
+sprite Recovery 127 100 synthetic values, no blank column 90 shared pixels in 90 values
+sprite Recovery 128 100 synthetic values, no blank column 0 shared pixels in 0 values
+sprite alternate stat 127 1000 synthetic values, no blank column 891 shared pixels in 0 values
+sprite alternate stat 128 1000 synthetic values, no blank column 0 shared pixels in 0 values
+Mode 2, M.DEF., adjacent rows and outside edges unchanged in sampled controls.

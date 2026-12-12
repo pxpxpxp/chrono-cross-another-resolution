@@ -70,13 +70,16 @@ def replace(data, pos, old, new):
     return data[:pos]+new+data[pos+len(new):]
 
 
-def prepare(base, code, graphics):
+def prepare(base, code, graphics, alphabet=False):
     sectors = Sectors(base)
     main = sectors.payload(263, 0, MAIN_SIZE)
     font = sectors.payload(279, 0, FONT_SIZE)
     chosen, report = search(main, font)
     require(report["selected"] == 37 and fnv(font) == 0x96dbee3d and sum(main) == 0xce8af,
             "Unexpected trial or module")
+    if alphabet:
+        from compact_type import candidate
+        chosen = candidate(main, font, 56)
     revised_main = replace(main, FNV_LOAD, load_t3(fnv(font)), load_t3(fnv(chosen)))
     revised, sprites = adjust(code, graphics)
     before, after = load_t3(sum(main)), load_t3(sum(revised_main))
@@ -93,11 +96,11 @@ def prepare(base, code, graphics):
     return update(base, code, graphics, revised, sprites, sectors=sectors)
 
 
-def build(path, disc):
+def build(path, disc, alphabet=False):
     patch = path.read_bytes()
     require(sha256(patch).hexdigest() == BASE_PATCHES[disc], "Wrong December 2 BPS")
     base, code, graphics = resources(patch)
-    edits = prepare(base, code, graphics)
+    edits = prepare(base, code, graphics, alphabet)
     candidate = Target(base.source, compose(base, edits))
     verify_mapping(base, candidate, edits)
     require(int.from_bytes(candidate.patch[-12:-8], "little") == SOURCE_CRC[disc],
@@ -111,10 +114,12 @@ if __name__ == "__main__":
     parser.add_argument("disc1", type=Path)
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--alphabet", action="store_true", help="Build the pass 56 alphabet test")
     args = parser.parse_args()
     if not __debug__ or args.output.exists():
         parser.error("Use regular Python and a new output directory")
-    pair = [build(args.disc1, 1), build(args.disc2, 2)]
+    pair = [build(args.disc1, 1, args.alphabet), build(args.disc2, 2, args.alphabet)]
+    version = 56 if args.alphabet else 37
     args.output.mkdir()
     for disc, data in enumerate(pair, 1):
-        (args.output / f"Chrono_Cross_0888_Type37_Disc{disc}.bps").write_bytes(data)
+        (args.output / f"Chrono_Cross_0888_Type{version}_Disc{disc}.bps").write_bytes(data)

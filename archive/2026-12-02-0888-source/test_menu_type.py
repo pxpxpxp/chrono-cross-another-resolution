@@ -84,12 +84,12 @@ def replay(a, b):
     return changed
 
 
-def check(path, output, disc):
+def check(path, output, disc, version=37):
     patch = path.read_bytes()
     assert hashlib.sha256(patch).hexdigest() == BASE_PATCHES[disc]
     partial, code, graphics = resources(patch)
     source = GeneratedSource(partial.source)
-    candidate = (output / f"Chrono_Cross_0888_Type37_Disc{disc}.bps").read_bytes()
+    candidate = (output / f"Chrono_Cross_0888_Type{version}_Disc{disc}.bps").read_bytes()
     print(f"Disc {disc}", hashlib.sha256(candidate).hexdigest(), flush=True)
     base, final = Target(source, patch), Target(source, candidate)
     changed = replay(base, final)
@@ -127,7 +127,13 @@ def check(path, output, disc):
         assert len(data)-used == (entry >> 24)*8 and not any(data[used:])
         assert decoded_overlay(data, len(expected), True)[0] == expected
     assert changed <= allowed
-    check_geometry(main, original, font)
+    if version == 37:
+        check_geometry(main, original, font)
+    elif version == 56:
+        from test_alphabet import check_alphabet
+        check_alphabet(oldmain, original, font, code, graphics)
+    else:
+        raise ValueError("Unsupported type test")
     test_code(code, revised)
     return main, font, revised, sprites
 
@@ -137,9 +143,11 @@ if __name__ == "__main__":
     parser.add_argument("disc1", type=Path)
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
+    version = 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
-    first = check(args.disc1, args.output, 1)
-    assert check(args.disc2, args.output, 2) == first
+    first = check(args.disc1, args.output, 1, version)
+    assert check(args.disc2, args.output, 2, version) == first
     print("Both discs agree. No runtime test.")

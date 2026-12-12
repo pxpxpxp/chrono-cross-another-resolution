@@ -1,0 +1,175 @@
+"""CPU-only stepper for the two .888 compact loops, including R3000 delays."""
+import struct
+import string
+
+from audit_alphabet import alphabet, ink, samples, sides
+from compact_type import guarded, candidate, original, single
+from menu_text_metrics import HELPER_BASE
+from menu_type import advance, fit, index, strings
+from status_spacing import audit_layout, DESCRIPTORS, RUNS
+from status_packets import MAIN_RAM, BUFFERS, plan_capture
+from test_status_packets import fixture
+
+TEXT = 0x80010000
+MASK = 0xffffffff
+
+
+def run(font, text, role, scale, draw, batched=False):
+    """Enter at the width helper or after draw admission. Observe real packet writes."""
+    regs = [0]*32
+    memory = {0x8019d1c0:int(batched), 0x9004:0x70000, 0x9000:0x808080, 0x8008:0}
+    stream = text.encode('latin1') + bytes(1)
+    if draw:
+        regs[12], regs[17], regs[18], regs[19] = stream[0], 0x8000, scale, 65535
+        regs[21], regs[29], regs[30], regs[31] = 0x20000, 0x9000, role, TEXT
+        pc = 0x801914fc
+    else:
+        regs[4], regs[5], regs[6] = TEXT, role, scale
+        pc = 0x80191398
+    lo = 0
+    branch = load = None
+    output = []
+    for _ in range(200000):
+        if pc == 0 or pc == 0x8019173c:
+            return regs[2], output
+        if pc == 0x801916e4:
+            pos = regs[15] + (0 if regs[21]-regs[15] == 12 else 4)
+            xy, wh = memory[pos+4], memory[pos+8]
+            output.append((xy & 65535, ((xy >> 16)+4)&65535, wh & 65535, wh >> 16))
+        assert HELPER_BASE <= pc < HELPER_BASE+len(font)
+        w, = struct.unpack_from('<I',font,pc-HELPER_BASE)
+        op, rs, rt, rd = w>>26, w>>21&31, w>>16&31, w>>11&31
+        a,b = regs[rs],regs[rt]
+        k = (w+32768)%65536-32768
+        after = branch if branch is not None else pc+4
+        branch = None
+        if load is not None:
+            regs[load[0]]=load[1]
+            load = None
+        if op == 0:
+            fn = w & 63
+            shift = w>>6&31
+            if fn == 8:
+                branch = a
+            elif fn == 24:
+                lo = (a*b)&MASK
+            elif fn == 18:
+                regs[rd] = lo
+            elif fn == 0:
+                regs[rd] = (b<<shift)&MASK
+            elif fn == 2:
+                regs[rd] = b>>shift
+            elif fn == 6:
+                regs[rd] = b>>(a&31)
+            elif fn == 33:
+                regs[rd] = (a+b)&MASK
+            elif fn == 35:
+                regs[rd] = (a-b)&MASK
+            elif fn == 36:
+                regs[rd] = a&b
+            elif fn == 37:
+                regs[rd] = a|b
+            elif fn == 38:
+                regs[rd] = a^b
+            elif fn == 43:
+                regs[rd] = int(a<b)
+            else:
+                raise AssertionError((hex(pc),fn))
+        elif op == 2:
+            branch = (pc & 0xf0000000)|((w & 0x3ffffff)<<2)
+        elif op in (4,5):
+            if (a==b) == (op==4):
+                branch = pc+4+4*k
+        elif op == 9:
+            regs[rt]=(a+k)&MASK
+        elif op == 11:
+            regs[rt]=int(a<(k&MASK))
+        elif op == 12:
+            regs[rt]=a&(w&65535)
+        elif op == 13:
+            regs[rt]=a|(w&65535)
+        elif op == 15:
+            regs[rt]=(w&65535)<<16
+        elif op in (35,36,37):
+            ptr = (a+k)&MASK
+            if TEXT<=ptr<TEXT+len(stream):
+                val=stream[ptr-TEXT]
+            elif HELPER_BASE<=ptr<HELPER_BASE+len(font):
+                val=struct.unpack_from('<H' if op==37 else 'B',font,ptr-HELPER_BASE)[0]
+            elif ptr in memory:
+                val=memory[ptr]
+            else:
+                val=(memory[ptr & ~3]>>(8*(ptr&3)))&255
+            load=(rt,val)
+        elif op == 43:
+            memory[(a+k)&MASK]=b
+        else:
+            raise AssertionError((hex(pc),hex(w)))
+        regs[0]=0
+        pc=after
+    raise AssertionError("loop")
+
+
+def compare(font, forms, steps, role, text, scale, batched):
+    width=advance(steps,role,text)*scale//8
+    assert run(font,text,role,scale,False)[0]==width
+    cursor, rects = run(font,text,role,scale,True,batched)
+    assert cursor==width, (text,role,scale,width,cursor)
+    pos=pen=0
+    for ch in text:
+        step=steps[index(role,ch)+3]
+        runs=forms[role,ch]
+        expected=ink(runs,scale,pen,step if guarded(ch) else 0)
+        actual=set()
+        for x,y,w,h in rects[pos:pos+len(runs)]:
+            assert 1<=w<=30 and 1<=h<=12
+            actual.update((i,j) for i in range(x,x+w) for j in range(y,y+h))
+        assert actual==expected, (text,role,scale,ch,actual^expected)
+        pen+=step
+        pos+=len(runs)
+    assert len(rects)==pos
+
+
+def check_alphabet(main, old, font, code, gfx):
+    assert candidate(main,old,56)==font
+    small, large = single(font,6),single(font,8)
+    forms={(r,c):original(font,r,c) for r in (0,1) for c in map(chr, range(32,127))}
+    assert alphabet(forms,small)==(0,0)
+    for (r,c),runs in forms.items():
+        if not c.isalpha():
+            assert sorted(runs)==sorted(original(old,r,c))
+        for scale in range(6,18):
+            step=(small if scale<8 else large)[index(r,c)+3]
+            for phase in range(8):
+                if c==' ':
+                    continue
+                left, right, _, _ = sides(runs,scale,phase,step if guarded(c) else 0)
+                assert left>=phase*scale//8
+                if guarded(c):
+                    assert right+1 < (phase+step)*scale//8
+    print("104 letters separated at 12 scales and 8 pen phases. Nonletters preserved.")
+    for r in range(2):
+        for w,gap in ((165,2),(188,3)):
+            assert audit_layout(large,r,8,w,gap)[1]==6000
+            for ram in (MAIN_RAM,4*MAIN_RAM):
+                for buf in BUFFERS:
+                    assert len(plan_capture(fixture(ram,buf),large,r,w)['fields'])==6
+    for name in strings(main,old)[1]:
+        assert fit(large,name)>=8
+    print("24,000 host Status cases, 16 synthetic RAM plans, 15 frame choices passed")
+    count=0
+    for r in (0,1):
+        for scale in range(6,18):
+            steps=small if scale<8 else large
+            for mode in (False,True):
+                compare(font,forms,steps,r,''.join(map(chr,range(32,127))),scale,mode)
+                count+=1
+        for text in ('', 'X'*160, 'X'*161, 'abc\x1f', 'a\x7f', '\xff'):
+            assert run(font,text,r,8,False)[0] == (0 if not text else
+                   advance(large,r,text) if text=='X'*160 else MASK)
+    for i, (_,_,text) in enumerate(samples(main,old,code,gfx)):
+        for r in range(2):
+            for scale in range(6,11):
+                compare(font,forms,small if scale<8 else large,r,text,scale,bool((i+r+scale)%2))
+                count+=1
+    print(count,"paired measurement and draw traces, 12 bounds checks passed")

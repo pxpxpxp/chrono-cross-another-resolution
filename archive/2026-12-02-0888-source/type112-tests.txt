@@ -1,0 +1,19 @@
+Disc 1 5908eebf542a66ea4ad4a10d11107c09a4419601b2c706195d92ff1b89ee5330
+Full synthetic replay, CRC delta, 112 sectors, 183498 bytes
+104 letters separated at 12 scales and 8 pen phases. Punctuation preserved.
+24,000 host Status cases, 16 synthetic RAM plans, 15 frame choices passed
+1608 paired measurement and draw traces, 12 bounds checks passed
+11,904 letter/digit shapes checked for connected strokes, counters and cross-phase identity
+2,976 isolated alphanumerics and 480 multi-character controls passed
+360 additional string traces passed
+4352 differential stat traces passed
+Disc 2 9167903dd1e239e50cd3795ca2c5b1fd01092aa5b6ec4343aec4b57e0eb999cd
+Full synthetic replay, CRC delta, 112 sectors, 183498 bytes
+104 letters separated at 12 scales and 8 pen phases. Punctuation preserved.
+24,000 host Status cases, 16 synthetic RAM plans, 15 frame choices passed
+1608 paired measurement and draw traces, 12 bounds checks passed
+11,904 letter/digit shapes checked for connected strokes, counters and cross-phase identity
+2,976 isolated alphanumerics and 480 multi-character controls passed
+360 additional string traces passed
+4352 differential stat traces passed
+Both discs agree. No runtime test.

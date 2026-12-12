@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 112, passes 81–120](../archive/2026-12-02-0888-source/OPTICAL.md) strengthens the letter strokes, separates compressed timers and tests a one-pixel gap for isolated stat digits. Nine pairs in 38 archived Main and Equipment values had no blank column. All nine separate in projection. Both US patches passed host replay. Native runtime verification remains open.
+
 The [compact alphabet study, passes 41–80](../archive/2026-12-02-0888-source/ALPHABET.md) follows Type 37. Pass 56 revises M and the compact letters, separates compressed glyphs in the host tests and includes Main HP. Live verification remains open.
 
 The [40-pass compact text study](../archive/2026-12-02-0888-source/MENU_TYPE.md) compares 40 tracking settings against the December 2 patches. Trial 37 preserves all glyph runs and keeps all 15 Customize frame names at 8/8 or larger. Forced 6/8 and 7/8 spacing gets tighter, so this remains a private experiment pending runtime checks.

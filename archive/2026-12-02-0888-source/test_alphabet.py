@@ -130,13 +130,15 @@ def compare(font, forms, steps, role, text, scale, batched):
     assert len(rects)==pos
 
 
-def check_alphabet(main, old, font, code, gfx):
-    assert candidate(main,old,56)==font
+def check_alphabet(main, old, font, code, gfx, version=56):
+    assert version in (56, 112)
+    if version == 56:
+        assert candidate(main,old,56)==font
     small, large = single(font,6),single(font,8)
     forms={(r,c):original(font,r,c) for r in (0,1) for c in map(chr, range(32,127))}
     assert alphabet(forms,small)==(0,0)
     for (r,c),runs in forms.items():
-        if not c.isalpha():
+        if not c.isalpha() and not (version == 112 and c in "0248"):
             assert sorted(runs)==sorted(original(old,r,c))
         for scale in range(6,18):
             step=(small if scale<8 else large)[index(r,c)+3]
@@ -147,7 +149,7 @@ def check_alphabet(main, old, font, code, gfx):
                 assert left>=phase*scale//8
                 if guarded(c):
                     assert right+1 < (phase+step)*scale//8
-    print("104 letters separated at 12 scales and 8 pen phases. Nonletters preserved.")
+    print("104 letters separated at 12 scales and 8 pen phases. Punctuation preserved.")
     for r in range(2):
         for w,gap in ((165,2),(188,3)):
             assert audit_layout(large,r,8,w,gap)[1]==6000

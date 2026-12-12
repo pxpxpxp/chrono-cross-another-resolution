@@ -90,17 +90,22 @@ def with_serifs(font):
     return bytes(out)
 
 
-def encode(font, regular, forms):
+def encode(font, regular, forms, prefix=()):
     font, regular = with_serifs(font), with_serifs(regular)
     result = bytearray(font)
     flat, offsets = pack(forms)
-    require(len(flat) <= 592 and len(SETUP) <= 34, "Runs and code overlap")
+    require(len(flat)+len(prefix) <= 592 and len(SETUP) <= 34, "Runs and code overlap")
     struct.pack_into(f"<{len(SETUP)}I", result, TAIL, *SETUP)
+    if prefix:
+        start = TAIL - len(prefix)*4
+        struct.pack_into(f"<{len(prefix)}I", result, start, *prefix)
     for address, (old, new) in WORDS.items():
         offset = address - HELPER_BASE
         require(struct.unpack_from('<I', font, offset)[0] == old, "Unexpected font code")
         struct.pack_into('<I', result, offset, new)
-    struct.pack_into("<30I", result, 0x8019155c-HELPER_BASE, *DRAW)
+    draw = list(DRAW)
+    draw[8] = jump(HELPER_BASE+TAIL-len(prefix)*4)
+    struct.pack_into("<30I", result, 0x8019155c-HELPER_BASE, *draw)
     for key, runs in forms.items():
         loc = index(*key)
         normal, small = regular[loc+3], font[loc+3]

@@ -129,6 +129,9 @@ def check(path, output, disc, version=37):
     assert changed <= allowed
     if version == 37:
         check_geometry(main, original, font)
+    elif version == 112:
+        from test_optical import verify
+        verify(oldmain, original, font, code, graphics)
     elif version == 56:
         from test_alphabet import check_alphabet
         check_alphabet(oldmain, original, font, code, graphics)
@@ -143,9 +146,11 @@ if __name__ == "__main__":
     parser.add_argument("disc1", type=Path)
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--alphabet", action="store_true")
+    style = parser.add_mutually_exclusive_group()
+    style.add_argument("--optical", action="store_true")
+    style.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
-    version = 56 if args.alphabet else 37
+    version = 112 if args.optical else 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
     first = check(args.disc1, args.output, 1, version)

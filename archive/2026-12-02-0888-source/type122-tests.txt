@@ -1,0 +1,9 @@
+Disc 1 c0bb40a3cb24b0788c291a31ac92ea92fe275973294d9f4119d9ae3673f28a55
+Full synthetic replay, CRC delta, 136 sectors, 218891 bytes
+Type 121 main and helper retained. Both direct graphics copies and staged overlays passed.
+4352 differential stat traces passed
+Disc 2 2f9a48756a6a68cdb21a59f9a8e4b0d6ebef1cc60d5a863e68efdfbee5eaaeca
+Full synthetic replay, CRC delta, 136 sectors, 218891 bytes
+Type 121 main and helper retained. Both direct graphics copies and staged overlays passed.
+4352 differential stat traces passed
+Both discs agree. No runtime test.

@@ -1,0 +1,9 @@
+Key Items first widths at 6/8, 7/8 or larger, 8/8 43 50 51 runs 34
+Allocate / Use Elements first widths at 6/8, 7/8 or larger, 8/8 104 121 130 runs 74
+Member's Condition first widths at 6/8, 7/8 or larger, 8/8 85 99 104 runs 62
+STAMINA RECOVERY first widths at 6/8, 7/8 or larger, 8/8 89 104 111 runs 73
+Custom Window Frame first widths at 6/8, 7/8 or larger, 8/8 99 116 121 runs 69
+"Our Favorite Martian" first widths at 6/8, 7/8 or larger, 8/8 101 118 126 runs 70
+Analog Controller (DUALSHOCK first widths at 6/8, 7/8 or larger, 8/8 131 153 165 runs 97
+Made out of mythril silver. first widths at 6/8, 7/8 or larger, 8/8 116 136 146 runs 82
+All 8 LF probes declined without partial draws. Upstream wrapping is untested.

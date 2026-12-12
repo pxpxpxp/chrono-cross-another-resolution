@@ -31,10 +31,12 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
     lo = 0
     branch = load = None
     output = []
+    stops = getattr(call, "stops", ())
+    regions = getattr(call, "regions", ())
     for _ in range(200000):
         if call is not None:
             call.observe(pc,regs,memory)
-        if pc == 0 or (pc == 0x8019173c and call is None):
+        if pc == 0 or pc in stops or (pc == 0x8019173c and call is None):
             return regs[2], output
         if pc == 0x801916e4:
             pos = regs[15] + (0 if regs[21]-regs[15] == 12 else 4)
@@ -66,6 +68,8 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = (b<<shift)&MASK
             elif fn == 2:
                 regs[rd] = b>>shift
+            elif fn == 4:
+                regs[rd] = (b << (a & 31)) & MASK
             elif fn == 6:
                 regs[rd] = b>>(a&31)
             elif fn == 33:
@@ -117,17 +121,24 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
             ptr=(a+k)&MASK
             assert ptr==TEXT+(3 if op==34 else 0) and len(stream)>=4
             load=(rt,int.from_bytes(stream[:4],'little'))
-        elif op in (35,36,37):
+        elif op in (33,35,36,37):
             ptr = (a+k)&MASK
             if TEXT<=ptr<TEXT+len(stream):
                 val=stream[ptr-TEXT]
             elif HELPER_BASE<=ptr<HELPER_BASE+len(font):
-                val=struct.unpack_from({35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
+                val=struct.unpack_from({33:'<h',35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
             elif ptr in memory:
                 val=memory[ptr]
             else:
-                val=(memory[ptr & ~3]>>(8*(ptr&3)))&255
-            load=(rt,val)
+                for base, data in regions:
+                    if base <= ptr < base+len(data):
+                        val=struct.unpack_from({33:'<h',35:'<I',36:'B',37:'<H'}[op],data,ptr-base)[0]
+                        break
+                else:
+                    val=(memory[ptr & ~3]>>(8*(ptr&3)))&255
+            if op == 33:  # sign-extend lh, including values from mock memory
+                val = ((val + 32768) & 65535) - 32768
+            load=(rt,val & MASK)
         elif op == 43:
             memory[(a+k)&MASK]=b
         else:

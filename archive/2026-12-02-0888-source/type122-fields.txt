@@ -1,0 +1,50 @@
+Type 121 to 122, disc 1 c0bb40a3cb24b0788c291a31ac92ea92fe275973294d9f4119d9ae3673f28a55
+Full synthetic replay, CRC delta, 10 sectors, 10522 bytes
+Type 121 to 122, disc 2 2f9a48756a6a68cdb21a59f9a8e4b0d6ebef1cc60d5a863e68efdfbee5eaaeca
+Full synthetic replay, CRC delta, 10 sectors, 10522 bytes
+Weapon 115 parent pixels matched
+Armor 88 parent pixels matched
+Accessories 164 parent pixels matched
+Weapons 131 parent pixels matched
+STAMINA RECOVERY 306 parent pixels matched
+Silver Swallow 259 parent pixels matched
+Mythril Mail 237 parent pixels matched
+Made out of mythril silver. 444 parent pixels matched
+Weapon (73, 113) -> (76, 116)
+Armor (76, 110) -> (76, 110)
+Accessories (74, 142) -> (76, 144)
+Weapons (284, 324) -> (287, 327)
+s (329, 334) -> (329, 334)
+STAMINA RECOVERY (68, 184) -> (68, 184)
+Both recovery records agree in modes 2 and 3, 118 px budget
+"Our Favorite Martian" ink (202, 337) within 202 337
+60 matched Customize draws at final 8/8, within width and at least four blank rows
+0x3a9c Change Equipment X 387 budget 103 ink (386, 489)
+0x3aac Key Items X 437 budget 53 ink (433, 489)
+0x3abc Configuration X 411 budget 71 ink (407, 481)
+0x3ad8 MEMORY CARD X 343 budget 83 ink (342, 425)
+0x3ae4 Operations X 426 budget 64 ink (426, 485)
+0x3a8c Allocate / Use Elements X 357 budget 114 ink (332, 467)
+0x3a70 Member's Condition X 381 budget 109 ink (380, 489)
+0x4f6c Customize X 42 budget 60 ink (42, 99)
+0x4bb8 Key X 67 budget 21 ink (67, 86)
+0x4d14 Items X 91 budget 31 ink (90, 121)
+0x45b0 Element X 42 budget 46 ink (42, 86)
+0x45bc Level X 92 budget 29 ink (91, 120)
+0x4e6c Profile X 42 budget 36 ink (41, 77)
+0x5060 Controller X 42 budget 58 ink (42, 96)
+0x50e8 Controller X 84 budget 58 ink (84, 138)
+0x50f4 Analog Controller (DUALSHOCK 40 px draw declined
+0x507c ) X 238 budget 3 ink (238, 239)
+0x50d0 empty replacement
+0x5088 empty replacement
+Controller mock advance 4 prefix and suffix [(112, None), (28, (238, 240))]
+Controller mock advance 5 prefix and suffix [(140, (42, 175)), (28, (238, 240))]
+Controller mock advance 6 prefix and suffix [(168, (36, 209)), (28, (238, 240))]
+Controller mock advance 7 prefix and suffix [(196, (42, 215)), (28, (238, 240))]
+Controller mock advance 8 prefix and suffix [(224, (42, 215)), (28, (238, 240))]
+Role 1 at 8/8 Silver Swallow projected ink (81, 164) Y 108 114
+Role 1 at 8/8 Mythril Mail projected ink (81, 148) Y 132 140
+Projected pixels on Y=140 rule 4 after a two-row lift 0
+Role 1 at 8/8 Made out of mythril silver. projected ink (287, 440) Y 172 180
+Host fixtures only. No emulator or hardware run.

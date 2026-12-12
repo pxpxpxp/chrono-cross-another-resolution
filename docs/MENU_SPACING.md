@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 122](../archive/2026-12-02-0888-source/SECTIONS.md) aligns three Equipment headings and reduces the gap before the final s in Weapons from four columns to one. Eight additional archived masks match. New traces cover the sprite lookup, both recovery records, Customize and the Controller suffix. Clean-disc and live tests remain open.
+
 [Type 121](../archive/2026-12-02-0888-source/ROWS.md) aligns START and SELECT with “button” and gives the M.DEF. cells an eight-column stride while preserving the recovery row. The expanded host tests run the menu fitting code before reading the draw packets. Ten archived fields match exactly under the fitted inputs. Both disc patches pass host replay. Live tests are pending.
 
 [Type 112, passes 81–120](../archive/2026-12-02-0888-source/OPTICAL.md) strengthens the letter strokes, separates compressed timers and tests a one-pixel gap for isolated stat digits. Nine pairs in 38 archived Main and Equipment values had no blank column. All nine separate in projection. Both US patches passed host replay. Native runtime verification remains open.

@@ -88,6 +88,9 @@ def check(path, output, disc, version=37):
     patch = path.read_bytes()
     assert hashlib.sha256(patch).hexdigest() == BASE_PATCHES[disc]
     partial, code, graphics = resources(patch)
+    if version == 122:
+        from section_fit import recover
+        recover(partial, graphics)
     source = GeneratedSource(partial.source)
     candidate = (output / f"Chrono_Cross_0888_Type{version}_Disc{disc}.bps").read_bytes()
     print(f"Disc {disc}", hashlib.sha256(candidate).hexdigest(), flush=True)
@@ -97,7 +100,7 @@ def check(path, output, disc, version=37):
     original, font = [s.payload(279, 0, FONT_SIZE) for s in (a, b)]
     oldmain, main = [s.payload(263, 0, MAIN_SIZE) for s in (a, b)]
     expected_main = oldmain[:FNV_LOAD]+load_t3(fnv(font))+oldmain[FNV_LOAD+8:]
-    if version == 121:
+    if version in (121,122):
         from row_fit import row_main
         expected_main = row_main(expected_main)
     assert main == expected_main
@@ -108,6 +111,15 @@ def check(path, output, disc, version=37):
             assert b.payload(lba, offset, len(data)) == data
             allowed.update(range(lba, lba+(offset+len(data)+PAYLOAD-1)//PAYLOAD))
     revised, sprites = adjust(code, graphics)
+    if version == 122:
+        sprites = bytearray(sprites)
+        for pos in (0x3de4, 0x4014, 0x47e0):
+            sprites[pos] = 35
+            for lba, offset in ((1068,0),(5113,0x43c10)):
+                allowed.add(lba+(offset+pos)//PAYLOAD)
+        sprites = bytes(sprites)
+        for lba, offset in ((1068,0),(5113,0x43c10)):
+            assert b.payload(lba,offset+7*PAYLOAD,2*PAYLOAD) == sprites[7*PAYLOAD:9*PAYLOAD]
     revised = revised[:CHECK_LOAD]+load_t3(sum(main))+revised[CHECK_LOAD+8:]
     for lba in (1007, 5188):
         assert b.payload(lba, 1636, 8) == load_t3(sum(main))
@@ -133,6 +145,10 @@ def check(path, output, disc, version=37):
     assert changed <= allowed
     if version == 37:
         check_geometry(main, original, font)
+    elif version == 122:
+        from row_fit import candidate as rows_font
+        assert font == rows_font(oldmain,original)
+        print("Type 121 main and helper retained. Both direct graphics copies and staged overlays passed.")
     elif version == 121:
         from test_rows import verify_rows
         verify_rows(path, disc, oldmain, original, main, font, code, graphics)
@@ -154,11 +170,12 @@ if __name__ == "__main__":
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
+    style.add_argument("--sections", action="store_true", help="Type 122 Equipment headings")
     style.add_argument("--rows", action="store_true", help="Type 121 Controller and Equipment")
     style.add_argument("--optical", action="store_true")
     style.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
-    version = 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
+    version = 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
     first = check(args.disc1, args.output, 1, version)

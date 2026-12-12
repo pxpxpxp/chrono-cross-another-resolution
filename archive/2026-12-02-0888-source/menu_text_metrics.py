@@ -59,6 +59,26 @@ def inspect(main, helper):
     reduced = ink_reader(helper, 1, 7)(widest)
     require(reduced == (0, 121), "Unexpected reduced frame-name width")
     print("Widest choice, role 1 at 7/8:", reduced)
+    # The mode-5 entry at 0x80190794 starts at 10/8 and sets role 1 before
+    # the table matcher. A matched row returns 136 and uses a one-pixel
+    # advance allowance. At 0x80190930 the loop decrements scale until it fits.
+    check_words(helper, 0x80190794, (0x24010007, 0x02e10826, 0x2c210001, 0x14200002,
+                                     0x24160008, 0x2416000a, 0x24010005, 0x16e10012))
+    check_words(helper, 0x801907d0, (0x24170001, 0x24020005, 0x14220028, 0x24030000,
+                                     0x08064f0c, 0))
+    check_words(helper, 0x8019091c, (0x249e0001, 0x02a02025, 0x02e02825, 0x0c0644e6,
+                                     0x02c03025, 0x03c2082b, 0x10200006, 0, 0x26c1ffff,
+                                     0x2ac20008, 0x1040fff6, 0x0020b025))
+    check_words(helper, 0x80191430, (0x00660018, 0x00000812, 0x03e00008, 0x000110c2))
+    counts = [0] * 11
+    for name in names:
+        advance = sum(helper[DESCRIPTORS + 4 * (95 + ord(ch) - 32) + 3] for ch in name)
+        scale = next(s for s in range(10, 6, -1) if advance * s // 8 <= 137)
+        left, right = ink_reader(helper, 1, scale)(name)
+        require(0 <= left < right <= 136, "Scaled frame name outside its ink budget")
+        counts[scale] += 1
+        print(f"Matched row {name}: {scale}/8, ink {right-left} px")
+    require(counts[7:] == [1, 0, 3, 11], "Unexpected Customize scale distribution")
 
     print("Title and prompt fragments: compact ink widths at 8/8, by font role")
     for off in (0x3a0c, 0x3a59, 0x3a67, 0x3a75, 0x3a8e, 0x3a9a,

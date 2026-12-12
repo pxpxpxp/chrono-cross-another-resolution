@@ -1,6 +1,6 @@
 # Menu spacing audit
 
-The [December 2 .888 party-card test](../archive/2026-12-02-0888-source/README.md) moves the ACC/AGL value anchor two pixels left on both discs. Its BPS output has been verified at the patch level. The notes below also cover the separate Status candidate.
+The [Main HP experiment](../archive/2026-12-02-0888-source/README.md#main-hp-experiment) narrows the earlier ACC/AGL edit to layout 0 and moves the HP values and slash together. The two December 2 .888 patches supply the original menu code and graphics. Host verification covers both US discs. Candidate emulator and hardware captures are pending.
 
 ## Before and after images
 
@@ -13,7 +13,7 @@ python3 archive/2026-12-02-0888-source/compare_menu_images.py /path/to/archives 
 | Comparison | Before | After | Evidence |
 | --- | --- | --- | --- |
 | Main, around M.RES. on Serge’s card | 3 px before the label, 5 after | 5 px on both sides | Placement preview from the both-disc ACC/AGL patch. The gap from AGL. to 11 decreases from 9 to 7 px. |
-| Main, current HP / max HP and INNATE | 5 px before the slash, 3 after, 6 before INNATE | 4, 4 and 8 px | Geometry preview from the separate HP proposal. |
+| Main, current HP / max HP and INNATE | 5 px before the slash, 3 after, 6 before INNATE | 4, 4 and 8 px | Geometry preview of the Main HP experiment. |
 | Equipment, around M.RES. | .888 Beta has 6 px before the label and 2 after | Menu Text Test has 4 px on both sides | Matched Disc 1, 2 MB SwanStation capture insets. The complete label ink moves two pixels left. |
 | Main, font weight | Menu Text Test | Lighter Pixel Font | In the 189 × 39 Serge inset, 73 ink pixels disappear. Every other pixel matches. |
 | Equipment, populated lists | Typography217 rules share the last part of each name | Typography218 rules sit two rows lower | Archived PCSX-ReARMed images. Silver Swallow and Power Glove each have one fully clear scanline. The descender in Mythril Mail reaches the row immediately above its rule. |
@@ -31,7 +31,7 @@ The [menu text audit](../archive/2026-12-02-0888-source/menu_text_metrics.py) re
 | Controller | 57 px | The analog-controller line stores the long first fragment and closing parenthesis separately. They measure 176–180 px and 2–3 px respectively. A live capture is needed to measure the gap between them. |
 | Elements, Items, Profile | 139–141, 57–58 and 38 px | Widths for “Allocate / Use Elements”, “Key Items” and “Profile” supply reference measurements for checking their insets. |
 
-These are renderer-space measurements. The active font role and final clip boundaries in Customize still need a capture, as does centering of the memory-card prompt within its visible pane. The three-pixel overrun in one font role identifies a specific test case. This branch makes no disc changes.
+These are renderer-space measurements. On the guarded Customize path, the helper selects role 1 and starts at 10/8. The loop at `0x80190920` decreases scale until the truncated advance fits 137 px. Eleven names use 10/8 and three use 9/8. “Our Favorite Martian” goes from 140 px advance at 8/8 to 122 at 7/8, with 121 px of ink. All 15 names fit the 136 px ink budget under these conditions. “Guldovian Stitch” uses the full 136 px at 10/8. Capture both choices to check live path selection and right-edge clearance. The memory-card prompt still needs an in-pane centering check.
 
 ```sh
 python3 archive/2026-12-02-0888-source/menu_text_metrics.py /path/to/Disc1.bps /path/to/Disc2.bps

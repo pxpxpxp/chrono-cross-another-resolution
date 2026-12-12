@@ -1,5 +1,44 @@
 # .888 party card spacing test
 
+## Main HP experiment
+
+The December 12 experimental BPS pair uses the exact December 2 Lighter Pixel Font patches. On layout 0 the renderer moves the two HP values and the ACC/AGL values two pixels left. Only the corresponding slash moves three pixels left. On the archived Serge crop this predicts 4 px on each side of the slash and 8 px before INNATE. The experiment retains the original bitmap font, coordinate grid and stat formats. The Status right-edge prototype and Equipment rule experiment remain separate.
+
+### Callers and scope
+
+The overlay contains seven direct calls to `0x801d6f90`. The three-card loop at `0x801d9f48` passes layout 0. The calls at `0x801dccac`, `0x801dead8` and `0x801df390` pass 1. The calls at `0x801dec68` and `0x801df56c` pass 16. The call at `0x801e669c` adds two to a state value. The new code checks the actual layout argument. Any call with layout 0 takes the new path.
+
+| Layout | Graphics list | Slash offset | Movement |
+| --- | --- | --- | --- |
+| 0 | 7 | `0x3514` | 3 px left |
+| 1 and 16 | 52 | `0x4138` | 0 |
+| 2 | 47 | `0x3b60` | 0 |
+| 3 | 110 | `0x5f18` | 0 |
+
+The earlier HP audit tried three slash offsets. The dispatch table at `0x801f20dc` and the sprite lists at graphics base `0x3090` identify four different layouts. The new builder edits one slash and eleven instructions. It uses two load-delay slots, shortens the STR clamp and computes a temporary X coordinate in saved register s4. All other fields use the original X coordinate.
+
+### Sector recovery and testing
+
+The builder obtains the code from the staged overlay and the graphics from the expanded RAM bank. It reverses the three earlier coordinate edits in these copies to recover the relevant payloads of source sectors 938 and 1062. It reconstructs Form 1 checksums with the repeated data subheader. For each affected partially mapped target sector (948, 5129 and 1074), the baseline must match the full reconstructed sector from byte 16 onward, including four independent EDC bytes and at least 30 parity bytes present in the archived BPS. The first 16 bytes are outside Form 1 checksum coverage and the patch preserves all their mappings.
+
+Both staged overlays grow from 72,360 to 72,392 padded bytes. Both catalogue padding counts go from 171 to 167. Each staged graphics block still occupies 18,064 padded bytes. Each candidate changes 152,714 raw bytes across 81 sectors, mostly from recompression. The builder checks unaffected BPS source mappings, target-copy dependencies and changed literals.
+
+The two builds use identical decoded card code. A host instruction test on the shared block compared 4,352 cases across layouts 0–16 and every STR byte, including load and branch delays and stubbed formatting/drawing calls. Both full-length generated-source replays passed the CRC difference check, sector checks and decoded copy comparisons. Clean US BINs were unavailable. Absolute output checksums on clean media, live 640 × 240 output, both RAM configurations and physical hardware still need verification.
+
+| Disc | Experimental BPS SHA-256 |
+| --- | --- |
+| 1 | `cc6931b1d5880827247fcf61eec70bf47f2ae82bc6b831e68e69ec85b6495afb` |
+| 2 | `f390c7a7d15a5b7fdf8d87c9b9025cb7555b266d707480b805bdbf51785a0b8c` |
+
+Run in this directory with Python 3 and system liblz4. Add `--clean /path/to/US1.bin /path/to/US2.bin` to the build command for full source SHA-256 and BPS replay checks. Apply each experimental BPS directly to its corresponding clean US BIN.
+
+```sh
+python3 build_party_hp.py /path/to/Pixel_Font_Disc1.bps /path/to/Pixel_Font_Disc2.bps ./hp-test
+python3 test_party_hp.py /path/to/Pixel_Font_Disc1.bps /path/to/Pixel_Font_Disc2.bps ./hp-test
+```
+
+## Earlier ACC/AGL experiment
+
 The December 2 Lighter Pixel Font capture shows the AGL value three native pixels from M.RES. The space from M.RES. to its value is five pixels. This test shifts the shared ACC/AGL value anchor from the card origin plus 93 to the card origin plus 91 pixels. The measured AGL-to-M.RES. gap would increase from three to five pixels for the captured Serge card. The space after the AGL label would decrease by two pixels. Check that trade-off with one- and two-digit values on other cards.
 
 The candidate uses the existing Chrono Cross glyphs and `%2d` formatting. The command stream equivalence check scopes all changes to the Main menu value anchor at `0x801d7254` and the associated EDC/ECC. The right-edge Status placement in `items_helper192` still needs a separate .888 port.

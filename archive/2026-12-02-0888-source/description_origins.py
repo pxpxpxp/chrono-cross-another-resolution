@@ -5,7 +5,7 @@ from build_party_hp import BASE
 from party_spacing import PAYLOAD, require
 
 
-def origins(code, sectors):
+def origins(code, sectors, items=False):
     # Direct and expanded copies are fully recoverable from both .888 BPS files.
     # Use the Type 124 helper here so the transform never moves the rows again.
     revised = bytearray(code)
@@ -15,6 +15,8 @@ def origins(code, sectors):
                 (0x24050120,0x24060000|y,0x3c070080,0x0c0755f1,0x34e78080),
                 'Equipment description call changed')
         pack_into('<H',revised,pos,new_y)
+    if items:
+        revised = item_title(revised)
     start = 41*PAYLOAD
     end = start+PAYLOAD
     require(code[:start]==revised[:start] and code[end:]==revised[end:],
@@ -64,4 +66,32 @@ def small_gaps(font):
         pos = index(1,ch)+3
         require(result[pos]==expected,'Unexpected punctuation advance')
         result[pos] += 0x10
+    return bytes(result)
+
+
+def item_title(code):
+    """Type 127. Center only Items string index 153 within the 256-unit frame."""
+    from hashlib import sha256
+    pos = 0x801e7784-BASE
+    require(sha256(code[pos:pos+76]).hexdigest() ==
+            'a1e57a49809c7a6dbd99e36af252685a659ac91b0e341250e46ec7765e7972fc',
+            'Items description loop changed')
+    # s2 already holds the neutral text color across the preceding calls.
+    require(unpack_from('<2I',code,0x801e7664-BASE)==(0x3c120080,0x36528080),
+            'Unexpected Items color setup')
+    words = (
+        0x12200012, 0x00111040,  # skip slot zero, v0 = 2 * slot
+        0x00519821, 0x3c14801f,  # s3 = first string index, s4 = bank base high
+        0x26d0ffd0,              # s0 = panel Y - 48
+        0x8e844440, 0x02602821,  # a0 = bank, a1 = s3
+        0x0c075a2a, 0x26730001,  # lookup, advance index in delay slot
+        0x00402021, 0x2402009a,  # a0 = text, compare next index with 154
+        0x16620002, 0x26e50008,  # all rows default to panel X + 8
+        0x26e5002e,              # only string 153 gets panel X + 46
+        0x26060040,              # a2 = panel Y + 16, 40, 64
+        0x0c0755f1, 0x02403821,  # draw, a3 = s2
+        0x1616fff3, 0x26100018,  # loop to 0x801e7798 until s0 == panel Y
+    )
+    result = bytearray(code)
+    pack_into('<19I',result,pos,*words)
     return bytes(result)

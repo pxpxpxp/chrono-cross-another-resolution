@@ -3,7 +3,8 @@ from struct import pack, unpack_from
 from menu_caller import Caller, MAIN
 from test_alphabet import run
 
-OUT, OT = 0x80050000, 0x80070000
+# Keep long input lists clear of the menu state word at 0x8007238c.
+OUT, OT = 0x80050000, 0x80090000
 LINES = 16+320*12
 SIZE = LINES+32*52
 

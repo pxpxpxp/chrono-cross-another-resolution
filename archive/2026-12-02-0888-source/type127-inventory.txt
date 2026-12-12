@@ -1,0 +1,16 @@
+Disc 1 8a2a490793a4a0b27fda4b3963242fdd558a0b4b62ca8c9684cc33705e9738ad
+Disc 2 e3e7b06cb09aa62ea04e11c34605a1a16de002b0390cb161a6cb823ac9f3ff06
+68 injected inventory masks. Slots 54-60 can reach the list when their flags are set.
+Synthetic names 225 plus description 60, recorded 285 error 0
+Synthetic names 255 plus description 60, recorded 315 error 0
+Synthetic names 260 plus description 60, recorded 320 error 0
+Synthetic names 261 plus description 60, recorded 320 error 1
+Synthetic names 270 plus description 60, recorded 320 error 1
+68 injected inventory masks. Slots 54-60 can reach the list when their flags are set.
+Synthetic names 225 plus description 60, recorded 285 error 0
+Synthetic names 255 plus description 60, recorded 315 error 0
+Synthetic names 260 plus description 60, recorded 320 error 0
+Synthetic names 261 plus description 60, recorded 320 error 1
+Synthetic names 270 plus description 60, recorded 320 error 1
+Both versions admit 320 and reject 321 in this fixture. Only the heading moved.
+No claim about naturally attainable names, inventory flags or live runtime.

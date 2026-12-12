@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 127](../archive/2026-12-02-0888-source/ITEMS.md) centers the Items slot 51 heading with equal 66-pixel margins. Native glyph packets now cover 160 linked description lines. The two-disc host tests also isolate a 320-glyph capacity limit under synthetic load. Live confirmation remains open.
+
 [Type 126](../archive/2026-12-02-0888-source/ORIGINS.md) recovers two private description banks. Host traces link 405 Equipment and 157 Items lines, including ten previously rejected percentage groups. The row adjustment now happens before glyph matching. Eight Items slots remain outside the visual checks.
 
 [Type 125](../archive/2026-12-02-0888-source/DESCRIPTIONS.md) gives matched Equipment description lines a 12-row interval. The linked packet fixture clears two shared pixels and preserves Items and STAMINA RECOVERY. The extra lines are synthetic. Both private patches reproduce. Native checks remain open.

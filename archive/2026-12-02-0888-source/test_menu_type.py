@@ -88,7 +88,7 @@ def check(path, output, disc, version=37):
     patch = path.read_bytes()
     assert hashlib.sha256(patch).hexdigest() == BASE_PATCHES[disc]
     partial, code, graphics = resources(patch)
-    if version in (122,123,124,125,126):
+    if version in (122,123,124,125,126,127):
         from section_fit import recover
         recover(partial, graphics)
     source = GeneratedSource(partial.source)
@@ -100,10 +100,10 @@ def check(path, output, disc, version=37):
     original, font = [s.payload(279, 0, FONT_SIZE) for s in (a, b)]
     oldmain, main = [s.payload(263, 0, MAIN_SIZE) for s in (a, b)]
     expected_main = oldmain[:FNV_LOAD]+load_t3(fnv(font))+oldmain[FNV_LOAD+8:]
-    if version in (121,122,123,124,125,126):
+    if version in (121,122,123,124,125,126,127):
         from row_fit import row_main
         expected_main = row_main(expected_main)
-    if version == 126:
+    if version in (126,127):
         from description_origins import percent
         expected_main = percent(expected_main)
     assert main == expected_main
@@ -114,23 +114,27 @@ def check(path, output, disc, version=37):
             assert b.payload(lba, offset, len(data)) == data
             allowed.update(range(lba, lba+(offset+len(data)+PAYLOAD-1)//PAYLOAD))
     revised, sprites = adjust(code, graphics)
-    if version in (122,123,124,125,126):
+    if version in (122,123,124,125,126,127):
         sprites = bytearray(sprites)
         for pos in (0x3de4, 0x4014, 0x47e0):
             sprites[pos] = 35
             for lba, offset in ((1068,0),(5113,0x43c10)):
                 allowed.add(lba+(offset+pos)//PAYLOAD)
-        if version in (123,124,125,126):
+        if version in (123,124,125,126,127):
             sprites[0x3de6] = 0xfc
         sprites = bytes(sprites)
         for lba, offset in ((1068,0),(5113,0x43c10)):
             assert b.payload(lba,offset+7*PAYLOAD,2*PAYLOAD) == sprites[7*PAYLOAD:9*PAYLOAD]
-    if version == 126:
+    if version in (126,127):
         revised = bytearray(revised)
         for pos,old,new in ((0x14828,356,364),(0x1484c,372,388)):
             assert struct.unpack_from('<I', revised, pos)[0]==0x24060000+old
             struct.pack_into('<I', revised, pos, 0x24060000+new)
         revised = bytes(revised)
+        if version == 127:
+            from description_origins import item_title
+            revised = item_title(revised)
+            print("Checking centered Items heading in all overlay copies")
         for lba in (980,5161):
             allowed.add(lba)
             assert b.payload(lba,0,PAYLOAD)==revised[41*PAYLOAD:42*PAYLOAD]
@@ -160,11 +164,11 @@ def check(path, output, disc, version=37):
     assert changed <= allowed
     if version == 37:
         check_geometry(main, original, font)
-    elif version in (123,124,125,126):
+    elif version in (123,124,125,126,127):
         from row_fit import candidate as rows_font
         from equipped import lift
         expected = lift(rows_font(oldmain,original))
-        if version in (124,125,126):
+        if version in (124,125,126,127):
             from controller_fit import fixed
             expected = fixed(oldmain,expected)
             print("Type 124 Controller selector verified")
@@ -172,7 +176,7 @@ def check(path, output, disc, version=37):
             from description_fit import space_lines
             expected = space_lines(expected)
             print("Type 125 description selector verified")
-        if version == 126:
+        if version in (126,127):
             expected = bytearray(expected)
             expected[0x49e3] = 0x65
             expected[0x49d7] = 0xba
@@ -203,6 +207,7 @@ if __name__ == "__main__":
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
+    style.add_argument("--items", action="store_true", help="Type 127 Items heading")
     style.add_argument("--origins", action="store_true", help="Type 126 Equipment overlay row positions")
     style.add_argument("--descriptions", action="store_true", help="Type 125 Equipment description rows")
     style.add_argument("--controller", action="store_true", help="Type 124 Controller widths")
@@ -212,7 +217,7 @@ if __name__ == "__main__":
     style.add_argument("--optical", action="store_true")
     style.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
-    version = 126 if args.origins else 125 if args.descriptions else 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
+    version = 127 if args.items else 126 if args.origins else 125 if args.descriptions else 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
     first = check(args.disc1, args.output, 1, version)

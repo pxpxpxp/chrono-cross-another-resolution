@@ -1,0 +1,11 @@
+Disc 1 8a2a490793a4a0b27fda4b3963242fdd558a0b4b62ca8c9684cc33705e9738ad
+Disc 2 e3e7b06cb09aa62ea04e11c34605a1a16de002b0390cb161a6cb823ac9f3ff06
+Both discs agree on text, graphics and decoded modules. Running shared inputs once.
+78 native records matched, including both extra quote forms. ID 84 has no match.
+Slot zero skipped. Dummy slots 54-60 still rejected. Only slot 51 line 1 changed.
+57 linked triples, 160 lines. Min clear rows 3 max ink X 457
+7468 forced 6/8 and 7/8 pairs, minimum blank columns 1
+Heading X 266..389 -> 304..427. Left/right margins 28/104 -> 66/66.
+120 paired inventory cases across all 15 cursor rows and both sides of the visibility test
+16 mixed projections, all 8 button records in both positions and two orders, gap 4
+Host traces only. No emulator, hardware or texture opacity results.

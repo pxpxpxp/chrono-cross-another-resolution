@@ -68,6 +68,8 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = (b<<shift)&MASK
             elif fn == 2:
                 regs[rd] = b>>shift
+            elif fn == 3:  # sra
+                regs[rd] = ((((b ^ 0x80000000) - 0x80000000) >> shift) & MASK)
             elif fn == 4:
                 regs[rd] = (b << (a & 31)) & MASK
             elif fn == 6:
@@ -88,6 +90,9 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = int(a<b)
             else:
                 raise AssertionError((hex(pc),fn))
+        elif op == 1 and rt == 0:  # bltz
+            if a >= 0x80000000:
+                branch = pc+4+4*k
         elif op == 1 and rt == 17 and a < 0x80000000:
             regs[31] = pc+8
             branch = pc+4+4*k

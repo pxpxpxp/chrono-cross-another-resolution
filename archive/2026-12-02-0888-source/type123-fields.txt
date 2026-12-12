@@ -1,0 +1,18 @@
+Disc 1 Type 122 to 123 b33e82300c22a2dd2c462c7d645781878f2754a4a4555f44a79d4d852f9df5cd
+Full synthetic replay, CRC delta, 46 sectors, 50352 bytes
+Overlay item calls [(0, 82, 212, 8421504), (1, 82, 260, 8421504), (2, 82, 308, 8421504), (3, 82, 332, 8421504), (4, 82, 356, 8421504)]
+Disc 2 Type 122 to 123 7a74ffa2444bb42a56e982a80fc95747a81b46922b08c23b24a90fc16d852ac1
+Full synthetic replay, CRC delta, 46 sectors, 50352 bytes
+Overlay item calls [(0, 82, 212, 8421504), (1, 82, 260, 8421504), (2, 82, 308, 8421504), (3, 82, 332, 8421504), (4, 82, 356, 8421504)]
+Silver Swallow 259 parent pixels matched through dynamic selector
+Mythril Mail 237 parent pixels matched through dynamic selector
+2592 selector comparisons, 5 intended shifts, 2587 unchanged
+Silver Swallow pixels on rule 0 0 blank rows 1 3
+Mythril Mail pixels on rule 4 0 blank rows -1 1
+180 paired draws by final scale {6: 60, 7: 40, 8: 80} no ink lost
+Slot 1 alphanumeric Y envelope 106 114 clear above 1 below 1
+Slot 2 alphanumeric Y envelope 130 138 clear above 2 below 1
+Slot 3 alphanumeric Y envelope 154 162 clear above 2 below 1
+Slot 4 alphanumeric Y envelope 166 174 clear above 1 below 1
+Slot 5 alphanumeric Y envelope 178 186 clear above 1 below 1
+Both discs agree. Synthetic record inputs. No runtime test.

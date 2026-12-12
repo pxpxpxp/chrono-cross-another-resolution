@@ -1,0 +1,6 @@
+Both .888 overlays 6d59e449c53420b1843e284b8c77cb30730cdc8b6ec3464cbd9d2cc9a5932553 54 aligned JAL words to 801d5c04
+Advance 7 all letters and digits mapped, 28 chapter pairs reset correctly, 7 single-line probes, 100 M pen 700
+Advance 9 all letters and digits mapped, 28 chapter pairs reset correctly, 7 single-line probes, 100 M pen 900
+Advance 12 all letters and digits mapped, 28 chapter pairs reset correctly, 7 single-line probes, 100 M pen 1200
+CR or LF adds 18, CR LF adds 36. Tab sets X offset 128. Pre-transform units.
+Mock metrics and stubbed sprite submission. Live callers, clipping and wrapping upstream untested.

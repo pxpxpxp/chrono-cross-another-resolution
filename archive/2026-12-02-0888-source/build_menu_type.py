@@ -70,7 +70,8 @@ def replace(data, pos, old, new):
     return data[:pos]+new+data[pos+len(new):]
 
 
-def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, headings=False, equipped=False):
+def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False):
+    equipped = equipped or controller
     headings = headings or equipped
     sectors = Sectors(base)
     main = sectors.payload(263, 0, MAIN_SIZE)
@@ -90,6 +91,9 @@ def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, hea
     if equipped:
         from equipped import lift
         chosen = lift(chosen)
+    if controller:
+        from controller_fit import fixed
+        chosen = fixed(main, chosen)
     revised_main = replace(main, FNV_LOAD, load_t3(fnv(font)), load_t3(fnv(chosen)))
     if rows or headings:
         revised_main = row_main(revised_main)
@@ -115,11 +119,11 @@ def prepare(base, code, graphics, alphabet=False, optical=False, rows=False, hea
     return update(base, code, graphics, revised, sprites, sectors=sectors)
 
 
-def build(path, disc, alphabet=False, optical=False, rows=False, headings=False, equipped=False):
+def build(path, disc, alphabet=False, optical=False, rows=False, headings=False, equipped=False, controller=False):
     patch = path.read_bytes()
     require(sha256(patch).hexdigest() == BASE_PATCHES[disc], "Wrong December 2 BPS")
     base, code, graphics = resources(patch)
-    edits = prepare(base, code, graphics, alphabet, optical, rows, headings, equipped)
+    edits = prepare(base, code, graphics, alphabet, optical, rows, headings, equipped, controller)
     candidate = Target(base.source, compose(base, edits))
     verify_mapping(base, candidate, edits)
     require(int.from_bytes(candidate.patch[-12:-8], "little") == SOURCE_CRC[disc],
@@ -134,6 +138,7 @@ if __name__ == "__main__":
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
+    style.add_argument("--controller", action="store_true", help="Type 124 Controller widths")
     style.add_argument("--equipped", action="store_true", help="Type 123 equipped names")
     style.add_argument("--sections", action="store_true", help="Type 122 Equipment headings")
     style.add_argument("--rows", action="store_true", help="Type 121 Controller and Equipment")
@@ -142,8 +147,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if not __debug__ or args.output.exists():
         parser.error("Use regular Python and a new output directory")
-    pair = [build(args.disc1, 1, args.alphabet, args.optical, args.rows, args.sections, args.equipped), build(args.disc2, 2, args.alphabet, args.optical, args.rows, args.sections, args.equipped)]
-    version = 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
+    pair = [build(args.disc1, 1, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller), build(args.disc2, 2, args.alphabet, args.optical, args.rows, args.sections, args.equipped, args.controller)]
+    version = 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     args.output.mkdir()
     for disc, data in enumerate(pair, 1):
         (args.output / f"Chrono_Cross_0888_Type{version}_Disc{disc}.bps").write_bytes(data)

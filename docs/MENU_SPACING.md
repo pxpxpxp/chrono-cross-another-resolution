@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Type 124](../archive/2026-12-02-0888-source/CONTROLLER.md) stabilizes the Controller and Customize headings and the analog prefix in the mode 5 width-table path. All three start at X 42 in the host fixtures. The separate symbol and closing parenthesis still need a native capture.
+
 [Type 123](../archive/2026-12-02-0888-source/EQUIPPED.md) raises the five equipped names and the Weapon heading. The projected Mythril Mail descender clears the divider by one row. New host traces cover the dynamic selector, HP contours and a separate multiline text loop. Clean-disc and live checks remain open.
 
 [Type 122](../archive/2026-12-02-0888-source/SECTIONS.md) aligns three Equipment headings and reduces the gap before the final s in Weapons from four columns to one. Eight additional archived masks match. New traces cover the sprite lookup, both recovery records, Customize and the Controller suffix. Clean-disc and live tests remain open.

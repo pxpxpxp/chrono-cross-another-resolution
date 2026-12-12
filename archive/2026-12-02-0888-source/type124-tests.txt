@@ -1,0 +1,12 @@
+Disc 1 d6d46e207f854d18bcc5bd73546e6ac3efc3633eee58457b4b747348414e9cac
+Full synthetic replay, CRC delta, 142 sectors, 222530 bytes
+Type 124 Controller selector verified
+Equipped-name guard and Type 123 graphics verified
+4352 differential stat traces passed
+Disc 2 d2fc236c725bfd8bb1c87baa5efe997f31cc9bc44116fa48bd4cee641b1d58b6
+Full synthetic replay, CRC delta, 142 sectors, 222530 bytes
+Type 124 Controller selector verified
+Equipped-name guard and Type 123 graphics verified
+4352 differential stat traces passed
+Both discs agree. No runtime test.
+Both patches reproduced byte for byte

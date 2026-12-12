@@ -1,0 +1,28 @@
+Disc 1 Type 123 to 124 d6d46e207f854d18bcc5bd73546e6ac3efc3633eee58457b4b747348414e9cac
+Full synthetic replay, CRC delta, 28 sectors, 26183 bytes
+Disc 2 Type 123 to 124 d2fc236c725bfd8bb1c87baa5efe997f31cc9bc44116fa48bd4cee641b1d58b6
+Full synthetic replay, CRC delta, 28 sectors, 26183 bytes
+Both discs agree on dispatch, main, helper and graphics
+Selector 864 target cases, 20256 controls identical at fit entry
+0x4f6c mock advance 4 before declined after 42 99 cursor 78
+0x4f6c mock advance 5 before (42, 85) after 42 99 cursor 87
+0x4f6c mock advance 6 before (38, 95) after 42 99 cursor 96
+0x4f6c mock advance 7 before (42, 99) after 42 99 cursor 105
+0x5060 mock advance 4 before declined after 42 96 cursor 82
+0x5060 mock advance 5 before (37, 91) after 42 96 cursor 92
+0x5060 mock advance 6 before (42, 96) after 42 96 cursor 102
+0x5060 mock advance 7 before (42, 96) after 42 96 cursor 112
+0x50f4 mock advance 4 before declined after 42 215 cursor 154
+0x50f4 mock advance 5 before (42, 175) after 42 215 cursor 182
+0x50f4 mock advance 6 before (36, 209) after 42 215 cursor 210
+0x50f4 mock advance 7 before (42, 215) after 42 215 cursor 238
+528 title and prefix pairs, all at 8/8, no touching letters
+0x4f6c nonuniform budget sweep 36 72 before scale counts (0 declined) [(0, 8), (6, 8), (8, 21)] after identical masks 37
+0x5060 nonuniform budget sweep 40 80 before scale counts (0 declined) [(0, 2), (6, 7), (8, 32)] after identical masks 41
+0x50f4 nonuniform budget sweep 112 224 before scale counts (0 declined) [(0, 22), (6, 23), (7, 11), (8, 57)] after identical masks 113
+144 unchanged neighbors. X84 Y304 consumed, Y303 and Y305 go to fallback.
+0x50c4 enters fallback. Closing parenthesis ink X238..240 Y150..156.
+All 30 Customize choice controls retain the matched override and packet masks
+20 fallback pairs unchanged through linked output. Symbol box [227,239) x [150,153).
+One parenthesis pixel in symbol bounds at 238,150. Texture alpha and actual visibility unknown.
+Synthetic geometry and width bytes. Preparation stub. No emulator or hardware run.

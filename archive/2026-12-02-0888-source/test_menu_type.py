@@ -88,7 +88,7 @@ def check(path, output, disc, version=37):
     patch = path.read_bytes()
     assert hashlib.sha256(patch).hexdigest() == BASE_PATCHES[disc]
     partial, code, graphics = resources(patch)
-    if version in (122,123):
+    if version in (122,123,124):
         from section_fit import recover
         recover(partial, graphics)
     source = GeneratedSource(partial.source)
@@ -100,7 +100,7 @@ def check(path, output, disc, version=37):
     original, font = [s.payload(279, 0, FONT_SIZE) for s in (a, b)]
     oldmain, main = [s.payload(263, 0, MAIN_SIZE) for s in (a, b)]
     expected_main = oldmain[:FNV_LOAD]+load_t3(fnv(font))+oldmain[FNV_LOAD+8:]
-    if version in (121,122,123):
+    if version in (121,122,123,124):
         from row_fit import row_main
         expected_main = row_main(expected_main)
     assert main == expected_main
@@ -111,13 +111,13 @@ def check(path, output, disc, version=37):
             assert b.payload(lba, offset, len(data)) == data
             allowed.update(range(lba, lba+(offset+len(data)+PAYLOAD-1)//PAYLOAD))
     revised, sprites = adjust(code, graphics)
-    if version in (122,123):
+    if version in (122,123,124):
         sprites = bytearray(sprites)
         for pos in (0x3de4, 0x4014, 0x47e0):
             sprites[pos] = 35
             for lba, offset in ((1068,0),(5113,0x43c10)):
                 allowed.add(lba+(offset+pos)//PAYLOAD)
-        if version == 123:
+        if version in (123,124):
             sprites[0x3de6] = 0xfc
         sprites = bytes(sprites)
         for lba, offset in ((1068,0),(5113,0x43c10)):
@@ -147,10 +147,15 @@ def check(path, output, disc, version=37):
     assert changed <= allowed
     if version == 37:
         check_geometry(main, original, font)
-    elif version == 123:
+    elif version in (123,124):
         from row_fit import candidate as rows_font
         from equipped import lift
-        assert font == lift(rows_font(oldmain,original))
+        expected = lift(rows_font(oldmain,original))
+        if version == 124:
+            from controller_fit import fixed
+            expected = fixed(oldmain,expected)
+            print("Type 124 Controller selector verified")
+        assert font == expected
         print("Equipped-name guard and Type 123 graphics verified")
     elif version == 122:
         from row_fit import candidate as rows_font
@@ -177,13 +182,14 @@ if __name__ == "__main__":
     parser.add_argument("disc2", type=Path)
     parser.add_argument("output", type=Path)
     style = parser.add_mutually_exclusive_group()
+    style.add_argument("--controller", action="store_true", help="Type 124 Controller widths")
     style.add_argument("--equipped", action="store_true", help="Type 123 equipped names")
     style.add_argument("--sections", action="store_true", help="Type 122 Equipment headings")
     style.add_argument("--rows", action="store_true", help="Type 121 Controller and Equipment")
     style.add_argument("--optical", action="store_true")
     style.add_argument("--alphabet", action="store_true")
     args = parser.parse_args()
-    version = 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
+    version = 124 if args.controller else 123 if args.equipped else 122 if args.sections else 121 if args.rows else 112 if args.optical else 56 if args.alphabet else 37
     if not __debug__:
         parser.error("Tests require assertions")
     first = check(args.disc1, args.output, 1, version)

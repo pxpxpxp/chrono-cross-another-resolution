@@ -60,6 +60,9 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
             shift = w>>6&31
             if fn == 8:
                 branch = a
+            elif fn == 9:  # jalr
+                regs[rd] = pc+8
+                branch = a
             elif fn == 24:
                 lo = (a*b)&MASK
             elif fn == 18:
@@ -90,6 +93,9 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = int(a<b)
             else:
                 raise AssertionError((hex(pc),fn))
+        elif op == 1 and rt == 1:  # bgez
+            if a < 0x80000000:
+                branch = pc+4+4*k
         elif op == 1 and rt == 0:  # bltz
             if a >= 0x80000000:
                 branch = pc+4+4*k
@@ -126,21 +132,23 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
             ptr=(a+k)&MASK
             assert ptr==TEXT+(3 if op==34 else 0) and len(stream)>=4
             load=(rt,int.from_bytes(stream[:4],'little'))
-        elif op in (33,35,36,37):
+        elif op in (32,33,35,36,37):
             ptr = (a+k)&MASK
             if TEXT<=ptr<TEXT+len(stream):
                 val=stream[ptr-TEXT]
             elif HELPER_BASE<=ptr<HELPER_BASE+len(font):
-                val=struct.unpack_from({33:'<h',35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
+                val=struct.unpack_from({32:'b',33:'<h',35:'<I',36:'B',37:'<H'}[op],font,ptr-HELPER_BASE)[0]
             elif ptr in memory:
                 val=memory[ptr]
             else:
                 for base, data in regions:
                     if base <= ptr < base+len(data):
-                        val=struct.unpack_from({33:'<h',35:'<I',36:'B',37:'<H'}[op],data,ptr-base)[0]
+                        val=struct.unpack_from({32:'b',33:'<h',35:'<I',36:'B',37:'<H'}[op],data,ptr-base)[0]
                         break
                 else:
                     val=(memory[ptr & ~3]>>(8*(ptr&3)))&255
+            if op == 32:  # signed byte, including mock memory
+                val = ((val + 128) & 255) - 128
             if op == 33:  # sign-extend lh, including values from mock memory
                 val = ((val + 32768) & 65535) - 32768
             load=(rt,val & MASK)

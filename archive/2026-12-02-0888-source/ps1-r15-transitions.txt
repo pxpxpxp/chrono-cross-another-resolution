@@ -1,0 +1,12 @@
+2 MiB status white pixels 4195 bright frames 39 full black R15/probe 0 0 equal again from 54
+  128 exact pairs, first bright reel frame 1307 at 21.783 s
+2 MiB equip white pixels 4155 bright frames 8 full black R15/probe 1 1 equal again from 22
+  128 exact pairs, first bright reel frame 1851 at 30.850 s
+2 MiB use white pixels 3773 bright frames 4 full black R15/probe 2 9 equal again from 22
+2 MiB name grid, 2410 visible whites in all 15 frames. No white runs in Allocate control.
+8 MiB status white pixels 4186 bright frames 61 full black R15/probe 0 0 equal again from 76
+  128 exact pairs, first bright reel frame 1307 at 21.783 s
+8 MiB equip white pixels 4146 bright frames 8 full black R15/probe 1 1 equal again from 22
+  128 exact pairs, first bright reel frame 1851 at 30.850 s
+8 MiB use white pixels 3757 bright frames 3 full black R15/probe 2 32 equal again from 45
+8 MiB name grid, 2410 visible whites in all 15 frames. No white runs in Allocate control.

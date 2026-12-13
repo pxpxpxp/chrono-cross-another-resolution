@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R11](../archive/2026-12-02-0888-source/PS1_SYMBOLS.md) fits the assigned Elements signs and counts into the existing renderer. Both US test patches reproduced. Confirm the live drawing path and clean inputs before promotion. R10 remains the fallback.
+
 [R10 assigned Elements](../archive/2026-12-02-0888-source/PS1_GRID.md) traces the broken ×5 in the older video and tests full-height signs and quantities. Host-only assembly needs a verified code location. Keep R10 unchanged.
 
 [R10 Elements allocation](../archive/2026-12-02-0888-source/PS1_ALLOCATE.md) checks 484 list rows and nine archived fields. The Innate-color label can collide with Single Ally. Keep R10 while actual combinations and the disabled palette remain unverified.

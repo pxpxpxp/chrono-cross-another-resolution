@@ -223,8 +223,8 @@ def instrument(main):
     return bytes(image).ljust(pc-START,b'\0')+extra
 
 
-def sweep(main,code,gfx,ink,out):
-    new = instrument(main)
+def sweep(main,code,gfx,ink,out,renderer=instrument):
+    new = renderer(main)
     counts,totals,coverage = set(),[],{}
     for j in range(22):
         delta = j%15-7

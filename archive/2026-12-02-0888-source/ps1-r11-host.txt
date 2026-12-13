@@ -1,0 +1,44 @@
+Final Chrono_Cross_PS1_Layout_240p_R11_Disc1.bps 4146c7cedd1c57e59875adf8ee83a2c5d13169f08d68db53ad7db9b775777f5e 69464 module/cache byte changes
+Final Chrono_Cross_PS1_Layout_240p_R11_Disc2.bps 64063aace9accb431c8e009da98736b1f6b225006629db8abbf6258acb935446 69464 module/cache byte changes
+Repeated BPS builds matched byte-for-byte on both discs.
+US 1 checked 560 words, 132 branch/jump slots, 41 load delays
+US 2 checked 560 words, 132 branch/jump slots, 41 load delays
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+US R10 pinned Disc 1 main, graphics, texture and overlay checked
+US R10 pinned Disc 2 main, graphics, texture and overlay checked
+42 TIM palettes checked, no embedded CLUT at (512,177)
+1793 differing main bytes inside existing renderer and helper only
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+192 packed and separate mixed-line regressions passed
+1792 one-pixel rule cases retained positive height
+Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Main 128 synthetic streams passed, A–Z and a–z included
+Status 128 synthetic streams passed, A–Z and a–z included
+Equipment 128 synthetic streams passed, A–Z and a–z included
+Items 128 synthetic streams passed, A–Z and a–z included
+Elements 128 synthetic streams passed, A–Z and a–z included
+Profile 128 synthetic streams passed, A–Z and a–z included
+Controller 128 synthetic streams passed, A–Z and a–z included
+Customize 128 synthetic streams passed, A–Z and a–z included
+Memory card 128 synthetic streams passed, A–Z and a–z included
+Seven negative eligibility checks passed
+3072 seeded mixed control, line, sprite and polygon commands identical
+288 mode, color, mask, reset and texture-window streams passed
+Sprite bypass and 830 packet capacity retry passed
+Tablet ×5, −2 and +4 chart commands matched R11 in modes 2 and 7
+Rows 242 counts 0-99, adjustments -7..7, minimum bright gaps 1 1
+Changed quantity components [2, 5, 9] changed holes [0, 4, 8, 9]
+11 reveal states, ID 238, and 14 unaffected control packets passed
+47 s stock fits [('element', 0.9773), ('level', 0.9794), ('number', 0.9667), ('tablet', 0.9176), ('times', 1.0), ('five', 1.0)] 0.999e archived fits [('times', 1.0), ('five', 1.0)]
+Mode 3 221 indexed entries 7004 commands unchanged. Host steps R10/R11 [2485703, 2455270]
+Mode 4 64 indexed entries 4005 commands unchanged. Host steps R10/R11 [1403984, 1387217]
+PASS R11 host comparisons. No live R11 capture, emulator timing or hardware.
+US 1 module copies, loader sums, overlays, font, graphics and inferred-sector guards passed
+Full synthetic replay, CRC delta, 43 sectors, 69632 bytes
+Two readers agree on 757586256 synthetic bytes. No clean image or runtime checked.
+US 2 module copies, loader sums, overlays, font, graphics and inferred-sector guards passed
+Full synthetic replay, CRC delta, 43 sectors, 69632 bytes
+Two readers agree on 762732432 synthetic bytes. No clean image or runtime checked.

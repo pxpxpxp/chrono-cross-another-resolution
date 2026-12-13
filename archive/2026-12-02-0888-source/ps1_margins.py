@@ -72,14 +72,20 @@ def build(p,d):
     return rewrite_block(p,d,code,new,Headers(p),BLOCK,6)
 
 
-def rewrite_block(p,d,code,new,source,start,revision):
+def rewrite_block(p,d,code,new,source,start,revision,*,direct=None):
     index,rem=divmod(start,PAYLOAD)
     require(not rem and len(new)==len(code) and new[:start]==code[:start] and
             new[start+PAYLOAD:]==code[start+PAYLOAD:],'Unexpected overlay extent')
     prior=Target(source,p)
     s=Sectors(prior)
+    # Some cached blocks contain separate loader fields. Limit edits to the
+    # proven shared span, leaving each copy's surrounding data intact.
+    offset,n = direct if direct is not None else (0,PAYLOAD)
+    pos = start+offset
+    require(0<=offset<offset+n<=PAYLOAD and code[:pos]==new[:pos] and
+            code[pos+n:]==new[pos+n:],'Unexpected direct change')
     for lba in (939+index,5120+index):
-        require(s.payload(lba,0,PAYLOAD,new[start:start+PAYLOAD])==code[start:start+PAYLOAD],
+        require(s.payload(lba,offset,n,new[pos:pos+n])==code[pos:pos+n],
                 'Menu code copies disagree')
     packed=repack(new)
     require(decoded_overlay(packed,len(new),True)[0]==new,'Repack failed')
@@ -100,7 +106,7 @@ def rewrite_block(p,d,code,new,source,start,revision):
     verify_mapping(prior,revised,edits)
     require(int.from_bytes(revised.patch[-12:-8],'little')==SOURCE_CRC[d],'Source CRC mismatch')
     require(modules(revised.patch)[3]==new,'Staged code mismatch')
-    print(STEM.format(revision,d),sha256(revised.patch).hexdigest(),len(edits),f'bytes changed vs R{revision-1}')
+    print(*(["Intermediate"] if direct is not None else []),STEM.format(revision,d),sha256(revised.patch).hexdigest(),len(edits),f'bytes changed vs R{revision-1}')
     return revised.patch
 
 

@@ -1,0 +1,35 @@
+US 1 53 sectors 72677 bytes deaa2a4077375ee350997e271af85523cbcb3e70edf4fe9eeb0943508a917dfc
+US 2 53 sectors 72677 bytes 82d34ecbe609657ed1ceead61b5646c9de80e2a97264c054551dcfdc7a6f13aa
+H1 deaa2a4077375ee350997e271af85523cbcb3e70edf4fe9eeb0943508a917dfc 2af8d74c17af7b096689105ddb534f51964e2e57d543a5e23f3fbc1c66692fcc
+H2 82d34ecbe609657ed1ceead61b5646c9de80e2a97264c054551dcfdc7a6f13aa 623dac5dc780e7524f095c54103c6b63a6b3a66abedbf62d87482cf5fbc96ea2
+
+1353 words including padding, 272 control transfers. Delay checks passed.
+US 1 53 changed sectors, parity and copies OK. Output 2af8d74c17af7b096689105ddb534f51964e2e57d543a5e23f3fbc1c66692fcc
+1353 words including padding, 272 control transfers. Delay checks passed.
+US 2 53 changed sectors, parity and copies OK. Output 623dac5dc780e7524f095c54103c6b63a6b3a66abedbf62d87482cf5fbc96ea2
+Both US discs agree on menu code, name overlay, graphics and font.
+
+US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.
+59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.
+11 Disc 1 in-game views x 15 samples each at 2 MiB without the white-run signature.
+2 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+2 MiB status 1103 white runs to zero. Fully black frames 0 in both.
+2 MiB equip 1099 white runs to zero. Fully black frames 1 in both.
+2 MiB use 995 white runs to zero. Fully black frames 2 in both.
+2 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+2 MiB six visits, field returns and reopen. 8926925 draws, zero white runs.
+8 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+8 MiB status 1106 white runs to zero. Fully black frames 0 in both.
+8 MiB equip 1102 white runs to zero. Fully black frames 1 in both.
+8 MiB use 990 white runs to zero. Fully black frames 2 in both.
+8 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+8 MiB six visits, field returns and reopen. 9293525 draws, zero white runs.
+2 MiB additional menu replay. 6297983 draws, zero white runs.
+2 MiB R15 return replay control. 42684 white runs, including 36041 during name entry.
+
+fd5bd4cdc22e32d3d6d7dd75461761c5b8658bee22422f63df2c6d6b57aa3b12 Chrono_Cross_PS1_Layout_240p_R16_Both_Discs.zip
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  2af8d74c17af7b096689105ddb534f51964e2e57d543a5e23f3fbc1c66692fcc
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  623dac5dc780e7524f095c54103c6b63a6b3a66abedbf62d87482cf5fbc96ea2
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

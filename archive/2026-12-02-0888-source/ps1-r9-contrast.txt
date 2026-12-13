@@ -1,0 +1,24 @@
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+Profiles 14 lines 178 cells. Minimum Dice 0.9091 right inset 25 clear rows 2
+Rows 59 letter instances 699 minimum horizontal gap 1
+Observed 64 a 7 minimum fit 0.7568 captured / native / R9 pockets {(1, 1, 2): 7}
+Observed 64 s 11 minimum fit 0.8222 captured / native / R9 pockets {(0, 1, 2): 11}
+Observed 64 m 3 minimum fit 0.6241 captured / native / R9 pockets {(0, 0, 0): 3}
+Observed 112 a 3 minimum fit 0.8738 captured / native / R9 pockets {(1, 1, 2): 2, (2, 1, 2): 1}
+Observed 128 a 31 minimum fit 0.9524 captured / native / R9 pockets {(1, 1, 2): 31}
+Observed 128 s 17 minimum fit 0.9505 captured / native / R9 pockets {(1, 1, 2): 17}
+Observed 128 M 4 minimum fit 0.9 captured / native / R9 pockets {(0, 0, 0): 4}
+Observed 128 m 9 minimum fit 0.8721 captured / native / R9 pockets {(0, 0, 0): 9}
+Gain 64 changed counters (four / eight) as ags M/m stem runs [('M', 3, 3, 3), ('m', 3, 3, 3)]
+Gain 112 changed counters (four / eight) as as M/m stem runs [('M', 3, 3, 3), ('m', 3, 3, 3)]
+Gain 128 changed counters (four / eight) as ags M/m stem runs [('M', 3, 3, 3), ('m', 3, 3, 3)]
+a R9 ('a', 'R9', 16, 18, 0, 0, 0, 15.0079, 16, 3) improved counters, no worse fragmentation or mean error, fixed span and pocket match at 112 []
+s R9 ('s', 'R9', 16, 18, 0, 0, 0, 21.8356, 18, 3) improved counters, no worse fragmentation or mean error, fixed span and pocket match at 112 []
+Stock references and R9 host projections only. No live game or hardware test.
+J (0.8491, 62.375, 512, 210, 365)
+X (0.7558, 98.625, 512, 324, 359)
+j (0.9283, 157.375, 512, 321, 268)
+q (0.9578, 124.625, 512, 64, 324)
+x (0.9891, 160.125, 512, 137, 196)
+Z (0.9922, 176.875, 512, 24, 320)

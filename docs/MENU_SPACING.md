@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R9 Profile and contrast](../archive/2026-12-02-0888-source/PS1_CONTRAST.md) adds Kid and Serge, dim Controller and Customize rows, and per-letter comparisons. Preserve R9. The Member exchange screen has a separate card to investigate.
+
 [PS1 Layout R9](../archive/2026-12-02-0888-source/PS1_PARTY_INK.md) aligns M.RES. across three card layouts. The private two-disc candidate preserves digit origins and HP. Includes 170 registered comparisons and host replay. Clean media and live return checks remain open.
 
 [Native R8 ink measurements](../archive/2026-12-02-0888-source/PS1_NATIVE_INK.md) verify all 52 letter textures and resolve Controller, Elements and Customize contacts. J, X and j still need screen samples. Keep R8 unchanged pending live review.

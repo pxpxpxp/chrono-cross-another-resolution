@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R12](../archive/2026-12-02-0888-source/PS1_BADGE.md) restores the center of the Elements ×1 badge in host projections. The separate Single Ally header trial stays out of the build. Keep R11 pending live captures and clean US disc checks.
+
 [PS1 Layout R11](../archive/2026-12-02-0888-source/PS1_SYMBOLS.md) fits the assigned Elements signs and counts into the existing renderer. Both US test patches reproduced. Confirm the live drawing path and clean inputs before promotion. R10 remains the fallback.
 
 [R10 assigned Elements](../archive/2026-12-02-0888-source/PS1_GRID.md) traces the broken ×5 in the older video and tests full-height signs and quantities. Host-only assembly needs a verified code location. Keep R10 unchanged.

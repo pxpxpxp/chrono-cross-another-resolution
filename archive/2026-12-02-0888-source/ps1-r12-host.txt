@@ -1,0 +1,43 @@
+Intermediate Chrono_Cross_PS1_Layout_240p_R12_Disc1.bps 00e50d0494ce62cf0f1ed38c245d0251b234d83d7b609d5b90c73099abe75ca4 168 bytes changed vs R11
+Final Chrono_Cross_PS1_Layout_240p_R12_Disc1.bps 61e0c5fb32695760524e1286b1edebe8f9e3eb7edd9992319e2ebe1ad7e87302 69763 module/cache byte changes
+Intermediate Chrono_Cross_PS1_Layout_240p_R12_Disc2.bps 8cc25f94480f8f2695d0bbb52789899f012ad0ab0d9d9ad699f1613aed86a8d8 168 bytes changed vs R11
+Final Chrono_Cross_PS1_Layout_240p_R12_Disc2.bps e3d1f655d730bcb2f0e4f93cdfb77b0802c3dd0832fb02e787c1bbbc6c819038 69763 module/cache byte changes
+2430 badge, near-miss, state and sprite streams plus constrained retry passed
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+192 packed and separate mixed-line regressions passed
+1792 one-pixel rule cases retained positive height
+Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Main 128 synthetic streams passed, A–Z and a–z included
+Status 128 synthetic streams passed, A–Z and a–z included
+Equipment 128 synthetic streams passed, A–Z and a–z included
+Items 128 synthetic streams passed, A–Z and a–z included
+Elements 128 synthetic streams passed, A–Z and a–z included
+Profile 128 synthetic streams passed, A–Z and a–z included
+Controller 128 synthetic streams passed, A–Z and a–z included
+Customize 128 synthetic streams passed, A–Z and a–z included
+Memory card 128 synthetic streams passed, A–Z and a–z included
+Seven negative eligibility checks passed
+3072 seeded mixed control, line, sprite and polygon commands identical
+288 mode, color, mask, reset and texture-window streams passed
+Sprite bypass and 830 packet capacity retry passed
+Mode 3 221 indexed entries 7004 commands unchanged. Host steps R11/R12 [2455270, 2406858]
+Mode 4 64 indexed entries 4005 commands unchanged. Host steps R11/R12 [1387217, 1359743]
+PASS R11/R12 host regressions. No runtime, throughput or menu-return measurement.
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+Archived 480i x1 matches [('Use', 0.9887), ('Allocate', 0.9679), ('Assigned', 0.9769)] R11/R12 cross counts by row 2/2/0 to 2/1/2. No pen, packet count or name changes.
+561 synthetic rows, minimum gaps to name, right symbols, previous bright row 1 1 1
+Header Y delta 0 of 42, any/bright conflicts [5, 2] min gap any/bright -1 -1 clearance from origin 4
+Header Y delta -1 of 42, any/bright conflicts [0, 0] min gap any/bright 0 0 clearance from origin 3
+Header Y delta -2 of 42, any/bright conflicts [0, 0] min gap any/bright 1 1 clearance from origin 2
+No common suffix shift clears all ink across 16 offsets. All header moves host-only.
+US 1 words, branch slots, load delays (560, 134, 42)
+US 1 module copies, loader sums, overlays, font, graphics and inferred-sector guards passed
+Full synthetic replay, CRC delta, 43 sectors, 69931 bytes
+Two readers agree on 757586256 synthetic bytes. No clean image or runtime checked.
+US 2 words, branch slots, load delays (560, 134, 42)
+US 2 module copies, loader sums, overlays, font, graphics and inferred-sector guards passed
+Full synthetic replay, CRC delta, 43 sectors, 69931 bytes
+Two readers agree on 762732432 synthetic bytes. No clean image or runtime checked.

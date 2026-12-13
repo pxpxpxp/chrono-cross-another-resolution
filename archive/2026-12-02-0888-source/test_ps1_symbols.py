@@ -36,7 +36,7 @@ def examples(old,new,code,gfx,ink,out):
     print('Tablet ×5, −2 and +4 chart commands matched R11 in modes 2 and 7')
 
 
-def indexed(p,old,new,code,gfx):
+def indexed(p,old,new,code,gfx,versions='R10/R11'):
     bank = extract(p)
     for mode in (3,4):
         n,draws = 0,0
@@ -55,7 +55,7 @@ def indexed(p,old,new,code,gfx):
                 result.append(frame.draw(cmds))
                 steps[i] += frame.steps-1
             assert result[0]==result[1],(mode,slot)
-        print('Mode',mode,n,'indexed entries',draws,'commands unchanged. Host steps R10/R11',steps)
+        print('Mode',mode,n,'indexed entries',draws,'commands unchanged. Host steps',versions,steps)
 
 
 def restrict(old,new,code,gfx):

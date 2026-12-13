@@ -95,9 +95,12 @@ class Ink:
         return x,y,a
 
 
-    def art(self,q,phase=0):
+    def art(self,q,phase=0,*,suji_origin=None):
         """Sample a known 4-bit TIM with the packet's actual page and CLUT."""
-        bank = {0x36b6:b'icon',0x1832:b'maru',0x34f6:b'wind',0x35f6:b'lbut',0x35b6:b'lrke'}[q[2]>>16]
+        banks = {0x36b6:b'icon',0x1832:b'maru',0x34f6:b'wind',0x35f6:b'lbut',0x35b6:b'lrke'}
+        if suji_origin is not None:
+            banks[0x3636] = b'suji'
+        bank = banks[q[2]>>16]
         addr, = [a+4 for a in unpack_from('<42I',self.archive,12)
                  if self.archive[a+4:a+8]==bank]
         record = self.archive[addr:]
@@ -107,6 +110,10 @@ class Ink:
         colors = np.frombuffer(record,'<u2',16,28)
         assert colors[0]==0 and np.all(colors[1:]!=0)
         size,bx,by,bw,bh = unpack_from('<I4H',record,60)
+        if bank==b'suji':
+            # The archived sign matches UV relative to page 13. Require explicit opt-in.
+            assert (bx,by,bw,bh)==(851,162,40,12) and suji_origin==(832,0)
+            bx,by = suji_origin
         assert size==12+2*bw*bh
         packed = np.frombuffer(record,np.uint8,size-12,72)
         tex = np.stack((packed&15,packed>>4),axis=1).reshape(bh,4*bw)

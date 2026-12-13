@@ -1,0 +1,23 @@
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+17 slots 476 states 1428 ready edges
+12 slots 396 states 1188 ready edges
+Recorded order at bottom [(17, 'Radius', 0, 0), (12, 'Luccia', 0, 0), (12, 'Poshul', 0, 0), (12, 'Razzly', 4, 1), (12, 'Zappa', 6, 0), (12, 'Orcha', 0, 0), (12, 'Radius', 0, 0)]
+Footer comparisons 52 min letter gap 1 min icon gap 4
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+Tablet 10 fields, worst stock Dice 0.7778
+Pink at 112, changed holes ['a', 's'] changed components []
+R9 gaps [1, -1, 1, 2, 0, 1]
+R10 gaps [0, 0, 1, 1, 1, 1]
+Chrono_Cross_PS1_Layout_240p_R10_Disc1.bps e7d3d0ba78d35b39e0af09811c84f84162ead498959cf031ceb259e4f3d16d1b 128 bytes changed vs R9
+Chrono_Cross_PS1_Layout_240p_R10_Disc2.bps c628f27d0dfd6a3a859b19ded5a4539d9ae74da6ec7fedf31ec716d47206ef94 128 bytes changed vs R9
+US disc 1 synthetic sectors 934 935 953 and mutation checks passed
+Full synthetic replay, CRC delta, 4 sectors, 128 bytes
+Changed LBAs [963, 1160, 5144, 127713]
+Four matching menu copies, one byte differs at 0x801defe4. Both readers agree on 757586256 synthetic bytes. No clean BIN, runtime or hardware test.
+US disc 2 synthetic sectors 934 935 953 and mutation checks passed
+Full synthetic replay, CRC delta, 4 sectors, 128 bytes
+Changed LBAs [963, 1160, 5144, 126877]
+Four matching menu copies, one byte differs at 0x801defe4. Both readers agree on 762732432 synthetic bytes. No clean BIN, runtime or hardware test.
+Second R9 to R10 builds matched byte for byte on both discs.

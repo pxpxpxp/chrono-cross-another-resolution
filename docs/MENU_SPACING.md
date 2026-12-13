@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R10](../archive/2026-12-02-0888-source/PS1_SCROLL.md) raises the Elements Use consumable tag one row. Both US patches reproduced on the host. Clean sectors 934, 935 and 953 and live tests remain open. The roster stayed unchanged.
+
 [R9 Member roster and Tele-Porter](../archive/2026-12-02-0888-source/PS1_MEMBER.md) traces both roster loops and flags a conditional last-row border overlap. Preserve R9 pending live confirmation.
 
 [R9 Profile and contrast](../archive/2026-12-02-0888-source/PS1_CONTRAST.md) adds Kid and Serge, dim Controller and Customize rows, and per-letter comparisons. Preserve R9. The Member exchange screen has a separate card to investigate.

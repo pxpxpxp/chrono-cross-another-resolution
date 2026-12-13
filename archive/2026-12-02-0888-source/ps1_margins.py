@@ -69,12 +69,18 @@ def build(p,d):
     require(sha256(p).hexdigest()==DISCS[d][1],'Expected US R5 BPS')
     code=modules(p)[3]
     new=position(code)
-    source=Headers(p)
+    return rewrite_block(p,d,code,new,Headers(p),BLOCK,6)
+
+
+def rewrite_block(p,d,code,new,source,start,revision):
+    index,rem=divmod(start,PAYLOAD)
+    require(not rem and len(new)==len(code) and new[:start]==code[:start] and
+            new[start+PAYLOAD:]==code[start+PAYLOAD:],'Unexpected overlay extent')
     prior=Target(source,p)
     s=Sectors(prior)
-    for lba in (980,5161):
-        require(s.payload(lba,0,PAYLOAD,new[BLOCK:BLOCK+PAYLOAD])==code[BLOCK:BLOCK+PAYLOAD],
-                'Item code copies disagree')
+    for lba in (939+index,5120+index):
+        require(s.payload(lba,0,PAYLOAD,new[start:start+PAYLOAD])==code[start:start+PAYLOAD],
+                'Menu code copies disagree')
     packed=repack(new)
     require(decoded_overlay(packed,len(new),True)[0]==new,'Repack failed')
     for i in (6184,6188):
@@ -94,7 +100,7 @@ def build(p,d):
     verify_mapping(prior,revised,edits)
     require(int.from_bytes(revised.patch[-12:-8],'little')==SOURCE_CRC[d],'Source CRC mismatch')
     require(modules(revised.patch)[3]==new,'Staged code mismatch')
-    print(STEM.format(6,d),sha256(revised.patch).hexdigest(),len(edits),'bytes changed vs R5')
+    print(STEM.format(revision,d),sha256(revised.patch).hexdigest(),len(edits),f'bytes changed vs R{revision-1}')
     return revised.patch
 
 

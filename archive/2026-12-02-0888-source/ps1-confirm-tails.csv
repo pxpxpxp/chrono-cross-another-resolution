@@ -1,0 +1,13 @@
+variant,cutoff,t_to_q,p_to_k
+pre_t,88,2,-1
+R8,88,1,0
+probe,88,2,1
+pre_t,100,,-1
+R8,100,,0
+probe,100,,
+pre_t,112,,0
+R8,112,,1
+probe,112,,
+pre_t,128,,1
+R8,128,,2
+probe,128,,

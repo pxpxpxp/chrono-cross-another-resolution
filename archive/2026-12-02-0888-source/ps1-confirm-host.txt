@@ -1,0 +1,11 @@
+32 modeled choice transitions
+Stock NO triangle red bounds 408 376 428 387
+50 host fixtures, 32 message IDs, 124 line entries across states and slots.
+19 registered lines, 276 projected pairs, min gap 1
+Letter samples 327 M 19
+Host only. No physical media, write, load, exit or timing tests.
+Projected shared-row gaps at the forge [('pre_t', 88, 2, -1), ('R8', 88, 1, 0), ('probe', 88, 2, 1), ('pre_t', 100, None, -1), ('R8', 100, None, 0), ('probe', 100, None, None), ('pre_t', 112, None, 0), ('R8', 112, None, 1), ('probe', 112, None, None), ('pre_t', 128, None, 1), ('R8', 128, None, 2), ('probe', 128, None, None)]
+Extra enclosed regions at 112 ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 's']
+Lost enclosed regions at 112 []
+Rows 11 letters 136 pairs 120
+Missing registered samples JXj

@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R8 dialogs and letter samples](../archive/2026-12-02-0888-source/PS1_CONFIRM.md) covers both card slots and 49 of 52 letters. The forge p and k need a live check. The private R8 patch remains unchanged.
+
 [PS1 Layout R8](../archive/2026-12-02-0888-source/PS1_CARD.md) restores both US memory-card prompts and records 36 item comparisons. The host checks add E, G, U and Y. Six letters still lack registered samples. Clean-disc and runtime checks remain open.
 
 [R7 lettering and comparison](../archive/2026-12-02-0888-source/PS1_R7_LETTERS.md) checks the Customize caller and both letter cases. The private film compares stock references with projected R7 text. Live R7 captures are pending.

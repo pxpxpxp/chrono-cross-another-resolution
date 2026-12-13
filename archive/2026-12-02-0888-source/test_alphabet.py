@@ -78,6 +78,8 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = (b << (a & 31)) & MASK
             elif fn == 6:
                 regs[rd] = b>>(a&31)
+            elif fn == 7:  # srav
+                regs[rd] = ((b ^ 0x80000000) - 0x80000000) >> (a & 31) & MASK
             elif fn == 33:
                 regs[rd] = (a+b)&MASK
             elif fn == 35:
@@ -111,6 +113,9 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
             branch = (pc & 0xf0000000)|((w & 0x3ffffff)<<2)
         elif op in (4,5):
             if (a==b) == (op==4):
+                branch = pc+4+4*k
+        elif op == 7:  # bgtz
+            if 0 < a < 0x80000000:
                 branch = pc+4+4*k
         elif op == 6:
             if not a or a>=0x80000000:

@@ -233,4 +233,5 @@ int main(int argc,char **argv) {
     capture(headings);
     retro_unload_game();
     retro_deinit();
+    return 0;
 }

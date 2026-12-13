@@ -1,0 +1,29 @@
+New Game and Continue use two texture strips at the expected positions
+US glyph page, 64 x 160 VRAM words 745e83e7314ba9743714e6b385b16f9ec7d88e0767089091249cfffdd92f7105
+selector R15 white runs 766 R15 textured glyphs 3 PS1 and probe glyphs 59
+second R15 white runs 766 R15 textured glyphs 3 PS1 and probe glyphs 59
+empty1 R15 white runs 521 R15 textured glyphs 0 PS1 and probe glyphs 35
+empty2 R15 white runs 523 R15 textured glyphs 0 PS1 and probe glyphs 35
+A1 blank columns before dots 3
+F1 blank columns before dots 76
+P1 blank columns before dots 3
+A2 blank columns before dots 3
+F2 blank columns before dots 76
+P2 blank columns before dots 3
+F8 blank columns before dots 76
+P8 blank columns before dots 3
+1019 visible bright pixels reproduced from R15 selector runs
+59 title glyphs match game selector, 118 R15 in-game passes
+R15 party 15 samples without the title white-run signature
+R15 status 15 samples without the title white-run signature
+R15 kid 15 samples without the title white-run signature
+R15 gear 15 samples without the title white-run signature
+R15 elements 15 samples without the title white-run signature
+R15 allocate 15 samples without the title white-run signature
+R15 items 15 samples without the title white-run signature
+R15 customize 15 samples without the title white-run signature
+R15 controller 15 samples without the title white-run signature
+R15 load 15 samples without the title white-run signature
+R15 gamecard 15 samples without the title white-run signature
+2 MiB reel, matching zero-based frames 960 to 1214 inclusive
+8 MiB reel, matching zero-based frames 1118 to 1214 inclusive

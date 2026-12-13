@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R7](../archive/2026-12-02-0888-source/PS1_CONTROLLER.md) restores five original Controller messages. All six affected rows fit the modeled panels and more closely match archived 480i widths. Both private builds reproduced. The analog suffix, clean inputs and menu returns still need live checks.
+
 [PS1 Layout R6](../archive/2026-12-02-0888-source/PS1_MARGINS.md) clears the Items slot 6 period from the right border and balances the slot 51 heading. The revised panel check found zero text-to-frame intersections across 586 indexed Items and Equipment lines. Both private BPS files reproduced. Inferred sectors and runtime checks remain open.
 
 [PS1 Layout R5](../archive/2026-12-02-0888-source/PS1_LAYOUT_R5.md) corrects lowercase t spacing across both native text paths. The 480i comparison records a half-row bright baseline difference on Main and the existing two-row lift on equipped names. Two inferred source sectors still require clean-disc confirmation.

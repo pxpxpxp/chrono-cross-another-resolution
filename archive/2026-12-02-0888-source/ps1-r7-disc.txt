@@ -1,0 +1,10 @@
+US disc 1 code unchanged, including all R5 and R6 routines
+Full synthetic replay, CRC delta, 22 sectors, 35102 bytes
+Checked independent stage locations 1229 127782
+Two BPS readers agree on CRC and SHA-256 for 757586256 synthetic bytes.
+All four message copies agree. No real BIN, runtime or hardware check.
+US disc 2 code unchanged, including all R5 and R6 routines
+Full synthetic replay, CRC delta, 22 sectors, 35102 bytes
+Checked independent stage locations 1229 126946
+Two BPS readers agree on CRC and SHA-256 for 762732432 synthetic bytes.
+All four message copies agree. No real BIN, runtime or hardware check.

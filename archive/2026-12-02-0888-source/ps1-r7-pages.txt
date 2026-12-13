@@ -1,0 +1,11 @@
+Field R6 / R7 cells 235 274
+R6 title (64, 21, 214, 31) R7 title (64, 21, 318, 31)
+R7 native rectangles [(64, 21, 318, 31), (116, 50, 261, 58), (116, 62, 283, 70), (116, 74, 325, 84), (116, 86, 242, 96), (116, 98, 313, 108), (116, 110, 313, 120), (116, 122, 176, 130), (116, 134, 176, 142), (132, 163, 215, 171), (48, 163, 114, 171), (132, 175, 328, 185), (48, 175, 120, 185), (132, 187, 277, 195), (132, 199, 299, 207), (400, 173, 427, 182), (400, 197, 449, 205)]
+Battle R6 / R7 cells 241 255
+R6 title (64, 21, 224, 31) R7 title (64, 21, 328, 31)
+R7 native rectangles [(64, 21, 328, 31), (116, 50, 227, 58), (116, 62, 161, 70), (116, 74, 339, 84), (116, 86, 339, 96), (116, 98, 333, 108), (116, 110, 339, 120), (116, 122, 176, 130), (116, 134, 176, 142), (132, 163, 243, 171), (48, 163, 114, 171), (132, 175, 192, 183), (48, 175, 120, 185), (132, 187, 243, 195), (132, 199, 177, 207), (400, 173, 427, 182), (400, 197, 449, 205)]
+32 paired states, 8584 R7 glyph cells, one or five blank columns per adjacent cell.
+Two graphic packet forms per state, no text against frame/button boxes. Peak modeled bytes 28468
+Analog mark / closing parenthesis share one rectangle cell in both forms. Texture coverage unknown.
+16 cyclic button layouts. Injected mappings, two animated arrow assets excluded.
+Host only. Pool capacity, rasterization, input polling and return to field untested.

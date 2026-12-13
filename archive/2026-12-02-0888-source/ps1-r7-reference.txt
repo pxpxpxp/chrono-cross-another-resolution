@@ -1,0 +1,16 @@
+Page 0 row 4 M gaps [5, 1]
+Field title estimated gaps to recorded red arrows 16 26
+Field title stock ink 80 394 R6 and R7 right edges 268 398 480i pen with restored text 395 240-line model Y 29 39
+Cancel action stock ink 145 351 R6 and R7 right edges 312 354 480i pen with restored text 352 240-line model Y 70 78
+Key Items stock ink 145 405 R6 and R7 right edges 360 406 480i pen with restored text 405 240-line model Y 82 92
+Right stick stock ink 166 405 R6 and R7 right edges 272 410 480i pen with restored text 406 240-line model Y 183 193
+R3 action stock ink 166 371 R6 and R7 right edges 332 374 480i pen with restored text 372 240-line model Y 207 215
+Page 0 analog suffix shared-row gaps at 70 [1]
+Page 0 analog suffix shared-row gaps at 74 [1]
+Page 0 analog suffix shared-row gaps at 76 [1]
+Battle title estimated gaps to recorded red arrows 16 12
+Battle title stock ink 81 404 R6 and R7 right edges 280 410 480i pen with restored text 405 240-line model Y 29 39
+Page 1 analog suffix shared-row gaps at 70 [1]
+Page 1 analog suffix shared-row gaps at 74 [1]
+Page 1 analog suffix shared-row gaps at 76 []
+Right edge error decreased in all 18 threshold comparisons. Video ink vs command bounds only.

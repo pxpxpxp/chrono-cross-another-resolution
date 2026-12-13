@@ -137,11 +137,11 @@ def compare(stock,main,code,gfx,ink,video,out):
         alt = c[key][1]
         assert extent(alt,1)==tuple(v-int(key=='consumable' and i%2) for i,v in enumerate(extent(active,1)))
         l,t,r,z = extent(active,1)
-        ledger.append((key,score,best,x,y,*extent(original,112),*extent(active,112),l,t,r,z,
+        ledger.append((key,score,best,x,y,*extent(original,112),*(extent(active,112) or ('',)*4),l,t,r,z,
                        l*1.25,t+8,r*1.25,z+8,*extent(alt,1),min(gaps(active,1),default='')))
     assert len(ledger)==10
     print('Tablet',len(ledger),'fields, worst stock Dice',min(r[1] for r in ledger))
-    table(out/'ps1-r10-tablet.csv','part dice best dx dy src_x src_y src_end src_bottom '
+    table(out/'ps1-r10-tablet-bounds.csv','part dice best dx dy src_x src_y src_end src_bottom '
           'bright_x bright_y bright_end bright_bottom x y end bottom x640 y240 end640 bottom240 '
           'r10_x r10_y r10_end r10_bottom gap',ledger)
     for side in [0,1]:

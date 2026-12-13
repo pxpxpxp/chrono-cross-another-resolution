@@ -1,0 +1,20 @@
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+R10 US disc 1 pinned. Allocation immediate in direct copies from 960.
+R10 US disc 2 pinned. Allocation immediate in direct copies from 960.
+Inferred 960 body SHA256 47ad3be1184237c0f3ed750871b67ad571e9fe60db9bdcc5ca4330f8c23c1e26
+Reference 24 fields, 9 registered at 47 s, worst Dice 0.822
+White at 112, changed holes ['a', 's'] changed components []
+use 121 min digit, name-count, wall, row gaps [2, 50, 13, 2]
+scrolled 121 min digit, name-count, wall, row gaps [2, 50, 13, 2]
+manual 121 min digit, name-count, wall, row gaps [2, 50, 13, 2]
+auto 121 min digit, name-count, wall, row gaps [2, 50, 13, 2]
+Prefix stress, first fixture with shared quantity pixels (199, 13, 193, 270, 461, -5, -12, -4, 20)
+163 R10 7 min gaps [1, -1, 1, 2, 0, 1] max shared [0, 2, 0, 0, 0, 0] bright header conflicts 0
+163 up1 7 min gaps [0, 0, 1, 1, 1, 1] max shared [0, 0, 0, 0, 0, 0] bright header conflicts 0
+164 R10 42 min gaps [-1, -1, 1, -1, 0, 1] max shared [3, 4, 0, 1, 0, 0] bright header conflicts 2
+164 up1 42 min gaps [-2, 0, 1, -2, 1, 1] max shared [6, 0, 0, 4, 0, 0] bright header conflicts 4
+Single Ally 167 R2 native [(410, 362), (411, 363)] R10 active (411,181)
+Single Ally 170 R2 native [(410, 362), (411, 363)] R10 active (411,181)
+No common X within +/-7 retains a blank bright row on all seven targets
+PASS host fixtures and archive only. No clean discs, live emulator or hardware.

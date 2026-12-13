@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R10 Elements allocation](../archive/2026-12-02-0888-source/PS1_ALLOCATE.md) checks 484 list rows and nine archived fields. The Innate-color label can collide with Single Ally. Keep R10 while actual combinations and the disabled palette remain unverified.
+
 [PS1 Layout R10](../archive/2026-12-02-0888-source/PS1_SCROLL.md) raises the Elements Use consumable tag one row. Both US patches reproduced on the host. Clean sectors 934, 935 and 953 and live tests remain open. The roster stayed unchanged.
 
 [R9 Member roster and Tele-Porter](../archive/2026-12-02-0888-source/PS1_MEMBER.md) traces both roster loops and flags a conditional last-row border overlap. Preserve R9 pending live confirmation.

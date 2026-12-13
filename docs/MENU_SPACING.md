@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R8](../archive/2026-12-02-0888-source/PS1_CARD.md) restores both US memory-card prompts and records 36 item comparisons. The host checks add E, G, U and Y. Six letters still lack registered samples. Clean-disc and runtime checks remain open.
+
 [R7 lettering and comparison](../archive/2026-12-02-0888-source/PS1_R7_LETTERS.md) checks the Customize caller and both letter cases. The private film compares stock references with projected R7 text. Live R7 captures are pending.
 
 [PS1 Layout R7](../archive/2026-12-02-0888-source/PS1_CONTROLLER.md) restores five original Controller messages. All six affected rows fit the modeled panels and more closely match archived 480i widths. Both private builds reproduced. The analog suffix, clean inputs and menu returns still need live checks.

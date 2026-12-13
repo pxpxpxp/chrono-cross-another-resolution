@@ -1,0 +1,10 @@
+16 card states, 2 border forms. No overlaps. Selector unchanged. Peak modeled bytes 8904
+15 names x 4 decorative phases. No decoration contact. One corner box touches Q: {(8, 3, (212, 177, 222, 186), (138, 185, 218, 225))}
+Two corner bounds end at exclusive 225. Original 450. Texture and clipping unknown.
+M/m at level 112 by letter, stems and final row Counter({('M', 3, 6): 17, ('m', 3, 6): 8})
+36 item comparisons, 20 with sampled 480i references.
+New observed letters ['E', 'G', 'U', 'Y'] remaining ['J', 'X', 'Z', 'j', 'q', 'x']
+336 sampled letter instances. M/m 17 8
+266 same-word projected pairs with shared bright rows, minimum gap 1
+Cross-line modeled ink gaps across 204 threshold checks 1 to 2 rows
+Host and projected pixels only. No media access, input timing or return test.

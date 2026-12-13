@@ -39,10 +39,11 @@ def restore(gfx):
 
 
 class Direct(Headers):
-    """Only permit copied fragments already known from the complete R6 cached target."""
-    def __init__(self,p,gfx):
+    """Only permit copied fragments already known from the complete prior cached target."""
+    def __init__(self,p,gfx,block=BLOCK,lba=1058):
+        self.lba=lba
         super().__init__(p)
-        self.data=source_sector(gfx[BLOCK],[])
+        self.data=source_sector(gfx[block],[])
         self.copied=set()
 
     def __getitem__(self,span):
@@ -50,7 +51,7 @@ class Direct(Headers):
         end=x+span.stop-span.start
         if end<=16:
             return super().__getitem__(span)
-        require(sector==1058 and all(i in self.copied for i in range(x,end)),
+        require(sector==self.lba and all(i in self.copied for i in range(x,end)),
                 'Read outside unchanged sector fragments')
         return self.data[x:end]
 
@@ -59,26 +60,34 @@ def build(p,disc):
     require(sha256(p).hexdigest()==DISCS[disc][1],'Use pinned R6')
     gfx=graphics(p)
     revised=restore(gfx)
-    source=Direct(p,gfx)
+    return install_records(p,disc,gfx,revised,BLOCK,1058,1070,378,7)
+
+
+def install_records(p,disc,gfx,revised,block,src,dst,count,rev):
+    """Replace one graphics sector only when the entire literal support matches."""
+    require(block.stop-block.start==PAYLOAD and len(gfx)==len(revised) and
+            gfx[:block.start]==revised[:block.start] and gfx[block.stop:]==revised[block.stop:],
+            'Unexpected edits outside record sector')
+    source=Direct(p,gfx,block,src)
     base=Target(source,p)
-    expected=source_sector(revised[BLOCK],[])
+    expected=source_sector(revised[block],[])
     diffs={i for i in range(16,SECTOR_SIZE) if expected[i]!=source.data[i]}
     literals=set()
     for pos,n,k,ref,*_ in base.commands:
-        if pos//SECTOR_SIZE!=1070 or pos%SECTOR_SIZE<16:
+        if pos//SECTOR_SIZE!=dst or pos%SECTOR_SIZE<16:
             continue
         off=pos%SECTOR_SIZE
         if k==1:
             literals.update(range(off,off+n))
         else:
-            require(k==2 and ref==1058*SECTOR_SIZE+off,'Unexpected source mapping')
+            require(k==2 and ref==src*SECTOR_SIZE+off,'Unexpected source mapping')
             source.copied.update(range(off,off+n))
-    require(len(diffs)==378 and diffs==literals and source.copied==set(range(16,2352))-diffs,
+    require(len(diffs)==count and diffs==literals and source.copied==set(range(16,2352))-diffs,
             'Replacement and parity support differ from original BPS literal mask')
-    require(base.read(1070*SECTOR_SIZE+16,2336)==source.data[16:],'R6 direct copy mismatch')
+    require(base.read(dst*SECTOR_SIZE+16,2336)==source.data[16:],'Prior direct copy mismatch')
     s=Sectors(base)
-    for lba,start in ((1070,0),(5113,CACHE+4096)):
-        require(s.payload(lba,start,PAYLOAD,revised[BLOCK])==gfx[BLOCK],'Graphics copies differ')
+    for lba,start in ((dst,0),(5113,CACHE+block.start)):
+        require(s.payload(lba,start,PAYLOAD,revised[block])==gfx[block],'Graphics copies differ')
     packed=repack(revised)
     require(decoded_overlay(packed,len(gfx),True)[0]==revised,'Unsafe compressed overlay')
     for idx in (6186,6190):
@@ -96,11 +105,11 @@ def build(p,disc):
     edits=dict(s.edits())
     result=Target(source,compose(base,edits))
     verify_mapping(base,result,edits)
-    require(result.read(1070*SECTOR_SIZE+16,2336)==expected[16:],'Wrong restored sector')
+    require(result.read(dst*SECTOR_SIZE+16,2336)==expected[16:],'Wrong restored sector')
     require(graphics(result.patch)==revised and
             int.from_bytes(result.patch[-12:-8],'little')==SOURCE_CRC[disc],'Candidate mismatch')
-    print(STEM.format(7,disc),sha256(result.patch).hexdigest(),len(edits),'changed bytes vs R6')
-    print('Direct LBA 1070 literal mask matches all 378 changes, including parity.',
+    print(STEM.format(rev,disc),sha256(result.patch).hexdigest(),len(edits),f'changed bytes vs R{rev-1}')
+    print(f'Direct LBA {dst} literal mask matches all {count} changes, including parity.',
           'Staged bytes',len(packed),'free',free*8)
     return result.patch
 

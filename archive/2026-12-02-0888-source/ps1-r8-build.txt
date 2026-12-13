@@ -1,0 +1,12 @@
+Chrono_Cross_PS1_Layout_240p_R8_Disc1.bps 95f2076f02ffb8ecf290076bc1edd008d1902239f7638e890e4571e348ca9e56 36447 changed bytes vs R7
+Direct LBA 1069 literal mask matches all 278 changes, including parity. Staged bytes 18044 free 384
+Chrono_Cross_PS1_Layout_240p_R8_Disc2.bps 40acf9f419de7b28088f5d3879a8ec1248e3e9910aee24ed7d8815ffd8f6d0f1 36447 changed bytes vs R7
+Direct LBA 1069 literal mask matches all 278 changes, including parity. Staged bytes 18044 free 384
+Chrono_Cross_PS1_Layout_240p_R8_Disc1.bps 95f2076f02ffb8ecf290076bc1edd008d1902239f7638e890e4571e348ca9e56 36447 changed bytes vs R7
+Direct LBA 1069 literal mask matches all 278 changes, including parity. Staged bytes 18044 free 384
+Chrono_Cross_PS1_Layout_240p_R8_Disc2.bps 40acf9f419de7b28088f5d3879a8ec1248e3e9910aee24ed7d8815ffd8f6d0f1 36447 changed bytes vs R7
+Direct LBA 1069 literal mask matches all 278 changes, including parity. Staged bytes 18044 free 384
+Chrono_Cross_PS1_Layout_240p_R7_Disc1.bps f118da30551f4a1486705f7d61dc6f8a6c3d9398eafdbcaa4ba1637f2d191a18 35102 changed bytes vs R6
+Direct LBA 1070 literal mask matches all 378 changes, including parity. Staged bytes 18060 free 368
+Chrono_Cross_PS1_Layout_240p_R7_Disc2.bps f04ac9418d377f1bd935581ee3ef02bac2c25382a42cd55ca6c0913f4da3fa99 35102 changed bytes vs R6
+Direct LBA 1070 literal mask matches all 378 changes, including parity. Staged bytes 18060 free 368

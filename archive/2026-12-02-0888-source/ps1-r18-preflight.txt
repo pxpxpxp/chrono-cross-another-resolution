@@ -1,0 +1,59 @@
+Chrono_Cross_PS1_Layout_240p_R18.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R18_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R18_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R18_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R18_Disc2.cue: OK
+README.txt: OK
+verify_r18.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+L2 4002eac7c00aa37330294cb77b526ed131879c6321a53373192b3d64162bec5e e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8
+L1 3f69844056c298f2097274a8d04afdc679ec23279b143d667d736d086787a7a3 d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff
+d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff  live/L1.bin
+e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8  live/L2.bin
+Main, 16 temporary names per boot, all letters and digits. RGB565 exact.
+A1 7550 ink pixels, 8 of 80 pairs touch
+R2 4227 ink pixels, 0 of 80 pairs touch
+R8 4227 ink pixels, 0 of 80 pairs touch
+Status 183 gear IDs, 110 clear above rule and 73 descend to rule
+Equipment 183 gear IDs, 110 clear above rule and 73 descend to rule
+US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.
+59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.
+2 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+2 MiB status 1103 white runs to zero. Fully black frames 0 in both.
+2 MiB equip 1099 white runs to zero. Fully black frames 1 in both.
+2 MiB use 995 white runs to zero. Fully black frames 2 in both.
+2 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+2 MiB six visits, field returns and reopen. 8926925 draws, zero white runs.
+8 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+8 MiB status 1106 white runs to zero. Fully black frames 0 in both.
+8 MiB equip 1102 white runs to zero. Fully black frames 1 in both.
+8 MiB use 990 white runs to zero. Fully black frames 2 in both.
+8 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+8 MiB six visits, field returns and reopen. 9293525 draws, zero white runs.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+11 scenes, 15 samples each, 912 stock Y origins halved. R17 to R18 changed only Equipment headings.
+13 additional samples per boot, both Controller pages. Expanded Profile text checked by image.
+A1 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 230 2 3
+R2 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 0 2 3
+R8 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 0 2 3
+US 1 passed, native USFO SHA-256 6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731
+US 2 passed, native USFO SHA-256 6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731
+Equipment 405 lines, 7004 cells, 6599 comparable pairs, min gap 1 tightest right margin 2 minimum clear rows 2
+Items 181 lines, 4005 cells, 3824 comparable pairs, min gap 1 tightest right margin 2 minimum clear rows 2
+Counter changes at 112 [('a', 1, 2), ('s', 1, 2)]
+Controller mark and parenthesis, minimum horizontal gap 1
+New digit contacts [(27, 1), (35, 1), (39, 1), (92, 1)]
+Recovery / alternate numeric minima and contacts [(1, 1, 1, 10, 200, 60, 208, 65, 13, '', 0, 0), (1, 2, 1, 90, 192, 60, 208, 65, 5, 0, 50, 0), (1, 1, 112, 10, 200, 60, 208, 65, 13, '', 0, 0), (1, 2, 112, 90, 192, 60, 208, 65, 5, 0, 26, 0)] [(0, 2, 112, 90, 186, 60, 202, 65, '', 0, 26, 0), (0, 3, 112, 900, 178, 60, 202, 65, '', 0, 431, 0)]
+22 US Disc 1 cold boots. R15 through R18 matched at the common input schedule.
+Stock 278/66. Patched 290/68 at 2 MiB, 290/226 at 8 MiB. Times in emulator steps.
+R18 8 MiB reads 5113..6035 in steps 1632..2000. Early inputs converge on 2071.
+Selecting after cache completion took 68 steps. A tap starting at display moved the cursor.
+a7c71f5b586d2e7a9c68095b45799b42928705b149cbe5846ef8e5b289be37d9  Chrono_Cross_PS1_Layout_240p_R18_Both_Discs.zip
+e4127fc00cd46b740cc57016e808b2545c44ade0341d2e8e090ae8989222b835  Chrono_Cross_R18_Preflight.png

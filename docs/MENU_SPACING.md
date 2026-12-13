@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R18 preflight](../archive/2026-12-02-0888-source/PS1_PREFLIGHT_R18.md) covers live alphabet samples, populated Key Items, gear baselines and the expanded-memory startup delay. The R18 pair is unchanged.
+
 [PS1 Layout R18](../archive/2026-12-02-0888-source/PS1_GEAR_R18.md) restores the original widths and starting positions for Weapon, Armor and Accessories. All 37 Disc 1 heading comparisons improved against the US original. Only the headings changed in 990 paired emulator frames. Both US patches reproduced. Keep R17 as the fallback.
 
 [PS1 Layout R17](../archive/2026-12-02-0888-source/PS1_CAPTIONS.md) uses both scanlines of fixed captions. All 90 sampled instances were closer to the original US scanline pairs. The 912 matched letter and symbol origins retained the expected vertical positions. Keep [R16](../archive/2026-12-02-0888-source/PS1_NATIVE.md) as a fallback. Both US builds reproduced. Hardware and Disc 2 gameplay remain open.

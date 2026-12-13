@@ -14,7 +14,7 @@ DRP = '47717f1a49f0221ca2c1d96c7c26dea2e426b4f2ff2881b4ecf3a6c69b930e95'
 USFO = '6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731'
 
 
-def texture(patch):
+def texture(patch, expected_drp=DRP):
     read = projection(patch,parse(patch)[3])
     def block(lba,start,count):
         # A source-copy byte would be None and reject the entire read.
@@ -25,7 +25,7 @@ def texture(patch):
     addr,size = unpack_from('<II',block(bank,24,8))
     require((bank,addr,size)==(5113,0x804a6fa8,0x1cc68),'Wrong graphics cache')
     data = block(bank,addr-0x80480000,size)
-    require(sha256(data).hexdigest()==DRP and data.startswith(b'drp\0'),'Wrong archive')
+    require(sha256(data).hexdigest()==expected_drp and data.startswith(b'drp\0'),'Wrong archive')
     for key in (6185,6189):
         a,b = catalog(key),catalog(key+1)
         require(b-a==47,'Unexpected stage length')

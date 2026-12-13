@@ -46,21 +46,21 @@ Keep R12 and R4 as fallbacks. No game image or save is included.
 """
 
 
-def package(folder, output):
-    files = {'README.txt': README.encode('ascii'),
-             'verify_r13.py': Path(__file__).with_name('verify_r13.py').read_bytes()}
+def package(folder, output, *, name_prefix=NAME, readme=README, checker='verify_r13.py', hashes=DISCS):
+    files = {'README.txt': readme.encode('ascii'),
+             checker: Path(__file__).with_name(checker).read_bytes()}
     cues = []
     for disc in (1, 2):
-        base = f'{NAME}_Disc{disc}'
+        base = f'{name_prefix}_Disc{disc}'
         patch = (folder / (base + '.bps')).read_bytes()
-        if sha256(patch).hexdigest() != DISCS[disc][1]:
-            raise ValueError(f'Unexpected R13 patch for Disc {disc}')
+        if sha256(patch).hexdigest() != hashes[disc][1]:
+            raise ValueError(f'Unexpected {name_prefix} patch for Disc {disc}')
         files[base + '.bps'] = patch
         cues.append(base + '.cue')
         files[cues[-1]] = (f'FILE "{base}.bin" BINARY\r\n'
                            '  TRACK 01 MODE2/2352\r\n'
                            '    INDEX 01 00:00:00\r\n').encode('ascii')
-    files[NAME + '.m3u'] = ''.join(cue + '\r\n' for cue in cues).encode('ascii')
+    files[name_prefix + '.m3u'] = ''.join(cue + '\r\n' for cue in cues).encode('ascii')
     files['SHA256SUMS.txt'] = ''.join(
         f'{sha256(files[name]).hexdigest()}  {name}\n' for name in sorted(files)
     ).encode('ascii')

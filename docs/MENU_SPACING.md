@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R14](../archive/2026-12-02-0888-source/PS1_RAILS.md) restores original gear baselines and retains the [R13 green bars](../archive/2026-12-02-0888-source/PS1_BARS.md). Both US patches reproduced. The 2 MiB Disc 1 emulator sweep checks 183 item IDs in each of Status and Equipment using temporary RAM fixtures. Keep R13 for extra clearance. Disc 2 gameplay, 8 MiB and hardware remain open.
+
 [PS1 Layout R12](../archive/2026-12-02-0888-source/PS1_BADGE.md) restores the center of the Elements ×1 badge in host projections. The separate Single Ally header trial stays out of the build. Keep R11 pending live captures and clean US disc checks.
 
 [PS1 Layout R11](../archive/2026-12-02-0888-source/PS1_SYMBOLS.md) fits the assigned Elements signs and counts into the existing renderer. Both US test patches reproduced. Confirm the live drawing path and clean inputs before promotion. R10 remains the fallback.

@@ -39,19 +39,23 @@ def install(main):
     return main
 
 
-def revise(code, main, new):
+def revise(code, main, new, *, original_origins=False):
     for pc,(old,word) in CALLERS.items():
-        code = replace(code,pc-OVERLAY,pack('<I',old),pack('<I',word))
+        # R14 keeps the original offsets in both menus. R13's renderer
+        # already bypasses the older per-glyph Equipment shift.
+        require(unpack('<I',code[pc-OVERLAY:pc-OVERLAY+4])[0]==old, 'Name caller mismatch')
+        if not original_origins:
+            code = replace(code,pc-OVERLAY,pack('<I',old),pack('<I',word))
     return replace(code,CHECK_LOAD,load_t3(sum(main)),load_t3(sum(new)))
 
 
-def build(p, source, d):
+def build(p, source, d, *, original_origins=False):
     require(sha256(p).hexdigest()==DISCS[d][1] and sha256(source).hexdigest()==DISCS[d][0],
             'Expected R12 and the corresponding clean US disc')
     check_sectors(source)
     main,font,head,code = modules(p)
     new = install(main)
-    updated = revise(code,main,new)
+    updated = revise(code,main,new,original_origins=original_origins)
     prior = Target(source,p)
     s = Sectors(prior)
     for start in (939,5120):

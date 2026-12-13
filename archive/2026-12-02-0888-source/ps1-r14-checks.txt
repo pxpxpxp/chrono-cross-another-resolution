@@ -1,0 +1,52 @@
+Standalone R14 from R12 and clean US sources
+US 1 42 sectors 64935 bytes d677c147af7ea4d6703ad916a252f046eb1b83b426418f4e85416f896e14e0df
+US 2 42 sectors 64935 bytes a79aaccbdef10880932c08cbe1cd1c511ade959a211d74c277a942a1d5d14fa1
+US 1 words, branches and loads (560, 133, 40)
+42 changed and sealed sectors, two readers agree 561f01fb1da57c8b0d4f937031d735f962000156af375e98b602230b4d9c53af
+R13 to R14, all five origins per menu restored at 0x801dcea8 0x801dcebc 0x801e666c
+US 2 words, branches and loads (560, 133, 40)
+42 changed and sealed sectors, two readers agree 7e0a5f43de39fd21621e581542ceb79768534a39025c68c6a3f6694214e17e09
+R13 to R14, all five origins per menu restored at 0x801dcea8 0x801dcebc 0x801e666c
+5832 bar and exclusion streams, 180 eligible
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+192 packed and separate mixed-line regressions passed
+1792 one-pixel rule cases retained positive height
+Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Main 128 synthetic streams passed, A–Z and a–z included
+Status 128 synthetic streams passed, A–Z and a–z included
+Equipment 128 synthetic streams passed, A–Z and a–z included
+Items 128 synthetic streams passed, A–Z and a–z included
+Elements 128 synthetic streams passed, A–Z and a–z included
+Profile 128 synthetic streams passed, A–Z and a–z included
+Controller 128 synthetic streams passed, A–Z and a–z included
+Customize 128 synthetic streams passed, A–Z and a–z included
+Memory card 128 synthetic streams passed, A–Z and a–z included
+Seven negative eligibility checks passed
+Mode 3 221 indexed entries 7004 commands unchanged. Host steps R12/R14 [2406858, 2322810]
+Mode 4 64 indexed entries 4005 commands unchanged. Host steps R12/R14 [1359743, 1323698]
+3072 seeded mixed control, line, sprite and polygon commands identical
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  561f01fb1da57c8b0d4f937031d735f962000156af375e98b602230b4d9c53af
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  7e0a5f43de39fd21621e581542ceb79768534a39025c68c6a3f6694214e17e09
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+
+Live PCSX-ReARMed 2 MiB, US Disc 1
+Status 183 item IDs. R14 last bright row relative to line {-2: 110, 0: 73} rightmost X 206
+Equipment 183 item IDs. R14 last bright row relative to line {-2: 110, 0: 73} rightmost X 206
+serge y bottom PS1/R12/R13/R14 282 140 138 140 rule 240p 140
+kidstatus y bottom PS1/R12/R13/R14 282 140 138 140 rule 240p 140
+armor y bottom PS1/R12/R13/R14 298 146 146 148 rule 240p 148
+kidgear y bottom PS1/R12/R13/R14 298 146 146 148 rule 240p 148
+Six Status reentries retained the same Kid gear panel.
+Column 1 full and detail RGB mean absolute errors vs PS1/R12/R13 [[5.05, 31.07, 46.61], [4.26, 22.44, 29.6]]
+Column 2 full and detail RGB mean absolute errors vs PS1/R12/R13 [[30.81, 5.03, 30.21], [21.95, 4.18, 16.28]]
+Column 3 full and detail RGB mean absolute errors vs PS1/R12/R13 [[46.29, 30.39, 5.22], [29.11, 16.37, 4.26]]
+
+Private checksums
+d3f0125da53ef9730ac1172f415e51402c32acae14920638c66c820a4ac05150  Chrono_Cross_PS1_Layout_240p_R14_Both_Discs.zip
+7b4b01bf9eb8a77f1f2ed1fbc48f7de1798103a82eee9058b29fe97363bfff50  Chrono_Cross_R13_Live.mp4
+691 PPM captures reproduced byte-for-byte and 366 measured rows matched
+Six clips per build, 165 frames each. Bright ink stable in all 40 focus regions.

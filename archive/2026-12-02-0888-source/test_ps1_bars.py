@@ -61,24 +61,30 @@ def bars(m,n):
     print(counter,'bar and exclusion streams,',hits,'eligible')
 
 
-def disc(root,other,source,d):
-    p,q=[(folder/STEM.format(rev,d)).read_bytes() for folder,rev in ((root,12),(other,13))]
-    for patch,v in ((p,verify_r12),(q,verify_r13)):
+def disc(root,other,source,d, *, original_origins=False):
+    if original_origins:
+        import verify_r14 as verifier
+        version,shift_new = 14,0
+    else:
+        verifier = verify_r13
+        version,shift_new = 13,-4
+    p,q=[(folder/STEM.format(rev,d)).read_bytes() for folder,rev in ((root,12),(other,version))]
+    for patch,v in ((p,verify_r12),(q,verifier)):
         assert sha256(patch).hexdigest()==v.DISCS[d][1]
     m,font,head,code=modules(p)
     n=install(m)
-    updated=revise(code,m,n)
+    updated=revise(code,m,n,original_origins=original_origins)
     assert modules(q)==(n,font,head,updated)
     assert graphics(p)==graphics(q)
     print('US',d,'words, branches and loads',check(n))
-    for block,overlay,shift in ((m,code,0),(n,updated,-4)):
+    for block,overlay,shift in ((m,code,0),(n,updated,shift_new)):
         assert Status(block,head,1,0,0,0).origins(overlay)==[
             (i,82,y+shift,0x808080) for i,y in enumerate([196,244,292,316,340])]
     assert Slots(n,head,3,0,0,0).origins(updated)==[
-        (i,82,y,0x808080) for i,y in enumerate([208,256,304,328,352])]
+        (i,82,y+shift_new,0x808080) for i,y in enumerate([212,260,308,332,356])]
     with source.open('rb') as f, mmap(f.fileno(),0,access=ACCESS_READ) as raw:
-        assert sha256(raw).hexdigest()==verify_r13.DISCS[d][0]
-        verify_r13.check_sectors(f)
+        assert sha256(raw).hexdigest()==verifier.DISCS[d][0]
+        verifier.check_sectors(f)
         a,b=Target(raw,p),Target(raw,q)
         prior,s=Sectors(a),Sectors(b)
         allowed={36,5113}
@@ -109,8 +115,13 @@ def disc(root,other,source,d):
                 if u!=v:
                     assert u[:24]==v[:24] and seal(v)==v
                     changes.add((pos+j)//2352)
-        assert {263,1116,5267,959,5140,978,5159,1007,5188,5113}<=changes<=allowed
-        assert verify_r13.stream_hash(raw,q)[1]==digest.hexdigest()
+        required = {263,1116,5267,1007,5188,5113}
+        if original_origins:
+            assert changes.isdisjoint({959,5140,978,5159})
+        else:
+            required.update({959,5140,978,5159})
+        assert required<=changes<=allowed
+        assert verifier.stream_hash(raw,q)[1]==digest.hexdigest()
         print(len(changes),'changed and sealed sectors, two readers agree',digest.hexdigest())
     return p,m,n,updated,graphics(p)
 

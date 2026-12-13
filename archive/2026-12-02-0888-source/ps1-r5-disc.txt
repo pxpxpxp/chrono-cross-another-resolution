@@ -1,0 +1,6 @@
+US disc 1 607cead66915e247dd4887d138c4a0f7fdf489ad2710c743833d02e5922ef585
+Full synthetic replay, CRC delta, 73 sectors, 144876 bytes
+Direct, cached, and both staged copies agree. Inferred clean LBAs 934 and 935. Real source and runtime unverified.
+US disc 2 9bc74d2fd0500349f604c6f9f7bbcd79b48a4dfafe44bddbf42b3068a835c47d
+Full synthetic replay, CRC delta, 73 sectors, 144876 bytes
+Direct, cached, and both staged copies agree. Inferred clean LBAs 934 and 935. Real source and runtime unverified.

@@ -1,0 +1,14 @@
+Encoded {'pairs': 2704, 'R4_tight': 52, 'R5_tight': 0}
+ASCII {'pairs': 2704, 'R4_tight': 52, 'R5_tight': 0}
+All 52 x 52 pairs on both paths have one clear column between cells.
+Main 8 string probes, 1 grew, max 1 pixels
+Status 6 string probes, 0 grew, max 0 pixels
+Equipment 5 string probes, 1 grew, max 1 pixels
+Items 3 string probes, 1 grew, max 1 pixels
+Elements 2 string probes, 2 grew, max 2 pixels
+Profile 1 string probes, 0 grew, max 0 pixels
+Controller 5 string probes, 4 grew, max 2 pixels
+Customize 18 string probes, 8 grew, max 2 pixels
+Memory card 8 string probes, 1 grew, max 1 pixels
+28 chapter pairs measured and drawn separately. CR, LF, CRLF, tab and spaces exercised.
+Recovered strings are routed through the ASCII loop as fixtures. In-game dispatch remains unverified.

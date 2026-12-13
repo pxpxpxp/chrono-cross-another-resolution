@@ -1,0 +1,8 @@
+Identical glyph data, banks and converters. Both US discs have the same revised overlay.
+Equipment 405 nonempty lines {'slots': 221, 'commands': 7004, 'boundaries': 6599, 'M_pairs': 98, 'R4_no_gap': 467, 'R5_no_gap': 0, 'R4_short_space': 46}
+Equipment tight pairs {'At': 5, 'St': 3, 'at': 88, 'ct': 30, 'et': 4, 'ft': 3, 'ht': 2, 'it': 37, 'lt': 1, 'nt': 63, 'ot': 23, 'rt': 10, 'st': 57, 'tt': 30, 'ut': 94, 'yt': 17}
+Equipment max right edge exclusive R4/R5, max growth 482 484 5 minimum remaining columns 2
+Items 181 nonempty lines {'slots': 64, 'commands': 4005, 'boundaries': 3824, 'R4_no_gap': 199, 'R5_no_gap': 0, 'R4_short_space': 118, 'M_pairs': 8}
+Items tight pairs {'It': 8, 'at': 54, 'ct': 3, 'et': 8, 'ht': 2, 'it': 32, 'lt': 2, 'nt': 21, 'ot': 9, 'pt': 1, 'rt': 6, 'st': 30, 'tt': 10, 'ut': 13}
+Items max right edge exclusive R4/R5, max growth 491 493 5 minimum remaining columns 8
+Coordinates and box gaps only. Blank slots excluded. No live rendering or button texture test.

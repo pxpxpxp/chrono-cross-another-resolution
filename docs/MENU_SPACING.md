@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R5](../archive/2026-12-02-0888-source/PS1_LAYOUT_R5.md) corrects lowercase t spacing across both native text paths. The 480i comparison records a half-row bright baseline difference on Main and the existing two-row lift on equipped names. Two inferred source sectors still require clean-disc confirmation.
+
 [PS1 Layout R4](../archive/2026-12-02-0888-source/PS1_LAYOUT_R4.md) aligns the bright strokes of mixed-height letters in 240p. The host trace uses one consistent sampling pattern across 572 indexed Equipment and Items lines. Five projected labels share a level baseline. Both discs rebuilt identically. Live checks remain open.
 
 [PS1 Layout R3](../archive/2026-12-02-0888-source/PS1_LAYOUT_R3.md) keeps all 15 sampled rows of M, raises equipped names and gives Equipment descriptions a 12-row pitch. The indexed host trace reduces 278 cross-line letter-box intersections to zero. The 480i reference remains R2. Clean-disc and live checks remain open.

@@ -1,0 +1,12 @@
+R4 ut minimum clear columns at cutoff 88 0
+R4 yt minimum clear columns at cutoff 88 0
+R5 ut minimum clear columns at cutoff 88 1
+R5 yt minimum clear columns at cutoff 88 1
+R4 yt minimum clear columns at cutoff 88 0
+R5 yt minimum clear columns at cutoff 88 1
+Cutoff 64 same-word letter pairs 42 R4/R5 with contact 3 0
+Cutoff 88 same-word letter pairs 42 R4/R5 with contact 3 0
+Cutoff 112 same-word letter pairs 42 R4/R5 with contact 3 0
+Cutoff 128 same-word letter pairs 42 R4/R5 with contact 0 0
+Cutoff 156 same-word letter pairs 42 R4/R5 with contact 0 0
+Two archived US frames. Ink approximation using R4 and R5 rendering commands. No live R5 frames.

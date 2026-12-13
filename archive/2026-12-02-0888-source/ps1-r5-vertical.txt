@@ -1,0 +1,14 @@
+Made out of mythril silver. body letters 21 top and bottom offsets, all cutoffs {(-1, -1): 209, (0, -1): 22}
+Mythril Mail body letters 10 top and bottom offsets, all cutoffs {(-5, -5): 99, (-4, -5): 11}
+Silver Swallow body letters 13 top and bottom offsets, all cutoffs {(-5, -5): 143}
+Miki body letters 4 top and bottom offsets, all cutoffs {(-1, -1): 44}
+Kid body letters 3 top and bottom offsets, all cutoffs {(-1, -1): 33}
+INNATE registered top and bottom line shifts at 11 cutoffs {(-2, 0): 44}
+stats registered top and bottom line shifts at 11 cutoffs {(-1, -1): 803}
+HP registered top and bottom line shifts at 11 cutoffs {(-2, -1): 352}
+Repeated reference cells at 156, mismatched pixel count to frequency {0: 82, 2: 1}
+Equipment M.RES. source registration is two columns right of its inherited .888 X. Y agrees.
+109 label, slash and digit rectangles on four cards. 26 distinct UVs.
+Full-height coordinates. Each output row covers two lines. A one-line offset equals half a 240p row.
+Y in Mythril Mail uses the same source glyph in the description where the rule does not obscure its tail.
+Registered host projections only. Actual presentation phase, GPU sampling and field timing unverified.

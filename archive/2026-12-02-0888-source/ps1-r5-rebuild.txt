@@ -1,0 +1,7 @@
+Disc 1 inferred LBA 934 SHA256 from byte 16 0c770e129d0de17695d73d7d9f24081b3ea7d34f627b219cc622b3f8ff485e65
+Disc 1 inferred LBA 935 SHA256 from byte 16 464ab59c2e03ba674e9a5733899a44c0ad88452f619a30e81f74e1fd55d21eb4
+Chrono_Cross_PS1_Layout_240p_R5_Disc1.bps 607cead66915e247dd4887d138c4a0f7fdf489ad2710c743833d02e5922ef585 144876 bytes changed vs R4
+Disc 2 inferred LBA 934 SHA256 from byte 16 0c770e129d0de17695d73d7d9f24081b3ea7d34f627b219cc622b3f8ff485e65
+Disc 2 inferred LBA 935 SHA256 from byte 16 464ab59c2e03ba674e9a5733899a44c0ad88452f619a30e81f74e1fd55d21eb4
+Chrono_Cross_PS1_Layout_240p_R5_Disc2.bps 9bc74d2fd0500349f604c6f9f7bbcd79b48a4dfafe44bddbf42b3068a835c47d 144876 bytes changed vs R4
+R5 build repeated. Both BPS files and the build logs are byte-identical.

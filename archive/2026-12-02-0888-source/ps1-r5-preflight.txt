@@ -1,0 +1,3 @@
+US disc 1 BPS SHA-256 matched. Synthetic input check rejected eight mutations.
+US disc 2 BPS SHA-256 matched. Synthetic input check rejected eight mutations.
+No retail image available. Clean input hashes and both sector predictions still need a real run.

@@ -1,0 +1,16 @@
+R2 480i companion and R5 240p each agree across US discs, matching original graphics and text banks.
+Main 128 position fixtures, 752 glyphs, top shifts in 480i lines {0: 431, -1: 321}
+Status 128 position fixtures, 804 glyphs, top shifts in 480i lines {0: 407, -1: 397}
+Equipment 128 position fixtures, 1230 glyphs, top shifts in 480i lines {0: 617, -1: 613}
+Items 128 position fixtures, 993 glyphs, top shifts in 480i lines {0: 497, -1: 496}
+Elements 128 position fixtures, 2085 glyphs, top shifts in 480i lines {0: 1049, -1: 1036}
+Profile 128 position fixtures, 1146 glyphs, top shifts in 480i lines {0: 574, -1: 572}
+Controller 128 position fixtures, 1850 glyphs, top shifts in 480i lines {0: 495, -1: 1355}
+Customize 128 position fixtures, 1754 glyphs, top shifts in 480i lines {0: 871, -1: 883}
+Memory card 128 position fixtures, 898 glyphs, top shifts in 480i lines {0: 384, -1: 514}
+Equipment {1: 221, 2: 112, 3: 72} indexed nonempty lines by position. Offsets from halved R2 origins [0, 4, 8]
+Items {1: 64, 2: 63, 3: 54} indexed nonempty lines by position. Offsets from halved R2 origins [0, 0, 0]
+Name offset 0 clearance to divider in output rows {'M': 0, 'y': -2, 'g': -2, 'j': -2, 'p': -2, 'q': -2}
+Name offset -1 clearance to divider in output rows {'M': 1, 'y': -1, 'g': -1, 'j': -1, 'p': -1, 'q': -1}
+Name offset -2 clearance to divider in output rows {'M': 2, 'y': 0, 'g': 0, 'j': 0, 'p': 0, 'q': 0}
+Negative clearance is box overlap. Zero is adjacent. Host fixtures and packet traces only.

@@ -97,7 +97,7 @@ class Ink:
 
     def art(self,q,phase=0):
         """Sample a known 4-bit TIM with the packet's actual page and CLUT."""
-        bank = {0x36b6:b'icon',0x1832:b'maru',0x34f6:b'wind'}[q[2]>>16]
+        bank = {0x36b6:b'icon',0x1832:b'maru',0x34f6:b'wind',0x35f6:b'lbut',0x35b6:b'lrke'}[q[2]>>16]
         addr, = [a+4 for a in unpack_from('<42I',self.archive,12)
                  if self.archive[a+4:a+8]==bank]
         record = self.archive[addr:]

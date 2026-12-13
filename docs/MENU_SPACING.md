@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R9 Member roster and Tele-Porter](../archive/2026-12-02-0888-source/PS1_MEMBER.md) traces both roster loops and flags a conditional last-row border overlap. Preserve R9 pending live confirmation.
+
 [R9 Profile and contrast](../archive/2026-12-02-0888-source/PS1_CONTRAST.md) adds Kid and Serge, dim Controller and Customize rows, and per-letter comparisons. Preserve R9. The Member exchange screen has a separate card to investigate.
 
 [PS1 Layout R9](../archive/2026-12-02-0888-source/PS1_PARTY_INK.md) aligns M.RES. across three card layouts. The private two-disc candidate preserves digit origins and HP. Includes 170 registered comparisons and host replay. Clean media and live return checks remain open.

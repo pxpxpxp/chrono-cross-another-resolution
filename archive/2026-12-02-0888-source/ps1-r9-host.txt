@@ -1,0 +1,31 @@
+Chrono_Cross_PS1_Layout_240p_R9_Disc1.bps ae57fd0fbbe2c0480bf73ceddb3002f77b6fc01a511603e7521a0d101a34d82f 18448 changed bytes vs R8 18040 compressed 392 free
+Chrono_Cross_PS1_Layout_240p_R9_Disc2.bps 783e1a946344c089b6518fa9e104c711ee7d4c3d3386a461023cac046b51e17b 18448 changed bytes vs R8 18040 compressed 392 free
+US disc 1 code unchanged, including the R5 pen and R6 margins
+Full synthetic replay, CRC delta, 18 sectors, 18448 bytes
+Changed [36, 1074, 1075, 1076, 1229, 1233, 1234, 1235, 1236, 1237, 5255, 5256, 127782, 127786, 127787, 127788, 127789, 127790]
+Checked independent stage locations 1229 127782
+Two BPS readers agree on CRC and SHA-256 for 757586256 synthetic bytes.
+All four graphics copies agree. No real BIN, runtime or hardware check.
+US disc 2 code unchanged, including the R5 pen and R6 margins
+Full synthetic replay, CRC delta, 18 sectors, 18448 bytes
+Changed [36, 1074, 1075, 1076, 1229, 1233, 1234, 1235, 1236, 1237, 5255, 5256, 126946, 126950, 126951, 126952, 126953, 126954]
+Checked independent stage locations 1229 126946
+Two BPS readers agree on CRC and SHA-256 for 762732432 synthetic bytes.
+All four graphics copies agree. No real BIN, runtime or hardware check.
+Disc 1 R4 cache and both stages agree
+Disc 1 R8 cache and both stages agree
+Disc 2 R4 cache and both stages agree
+Disc 2 R8 cache and both stages agree
+Native US font SHA-256 6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731
+R9 disc 1 code, native archive and revised graphics verified
+R9 disc 2 code, native archive and revised graphics verified
+Stock horizontal anchor differences R8 and R9 Counter({0: 167, -2: 3}) Counter({0: 160, -1: 10}) minimum Dice 0.9714
+M.RES ['240p', 1, 112, 0, 1, 0, 7000, 3000]
+M.RES ['240p', 1, 113, 1, 0, 0, 5000, 5000]
+M.RES ['240p', 1, 114, 2, -1, 5000, 1000, 4000]
+M.RES ['240p', 112, 112, 1, 2, 0, 0, 10000]
+M.RES ['240p', 112, 113, 2, 1, 0, 0, 10000]
+M.RES ['240p', 112, 114, 3, 0, 0, 5000, 5000]
+HP valid pairs per cutoff and model 500499
+HP 240p bright minima and balance counts [['240p', 112, 3, -1, 495450, 8, 3, 7, 7, 7480, 468470, 19500], ['240p', 112, 3, 0, 495450, 8, 4, 6, 7, 0, 0, 495450], ['240p', 112, 3, 1, 495450, 8, 5, 5, 7, 301830, 92980, 100640]]
+Only host execution and projected ink. No emulator, live RAM or hardware checks.

@@ -1,0 +1,76 @@
+view,start,group,title,focus,capture,width,frames60,stock_unique30,r12_unique30
+1,00:00.000,Party,Fort Dragonia,HP and innate color,01,512,160,19,18
+2,00:02.667,Party,Leena’s party,Leena’s HP and innate color,03,512,160,15,12
+3,00:05.333,Party,Doc’s party,Doc’s defensive stats,04,512,160,22,19
+4,00:08.000,Party,Arni Village,Serge’s starting stats,05,512,160,21,18
+5,00:10.667,Status,Serge’s profile,Silent Protagonist,06,512,182,91,62
+6,00:13.700,Status,Serge’s gear,Silver Swallow,07,512,160,80,72
+7,00:16.367,Status,Kid’s profile,Mysterious Traveler,08,512,182,91,61
+8,00:19.400,Status,Kid’s gear,Mythril Dagger,09,512,160,80,54
+9,00:22.067,Status,Fargo’s profile,Pirate Captain,10,512,182,91,61
+10,00:25.100,Status,Fargo’s gear,Silver Sword,11,512,160,80,72
+11,00:27.767,Status,Leena’s profile,Sweet Country Gal,12,512,182,91,74
+12,00:30.800,Status,Leena’s gear,Frypan Ag47,13,512,160,80,79
+13,00:33.467,Status,Doc’s profile,Village Physician,14,512,182,91,91
+14,00:36.500,Status,Doc’s gear,Silver Shot,15,512,160,80,80
+15,00:39.167,Equipment,Silver Swallow,Attack and hit rate,16,512,160,14,14
+16,00:41.833,Equipment,Mythril Mail,Armor slot,17,512,160,15,15
+17,00:44.500,Equipment,Accessories,Accessory slots,18,512,160,25,26
+18,00:47.167,Equipment,Mythril Dagger,Kid’s weapon,19,512,160,14,14
+19,00:49.833,Equipment,Silver Sword,Fargo’s weapon,20,512,160,14,14
+20,00:52.500,Equipment,Frypan Ag47,Leena’s weapon,21,512,160,13,14
+21,00:55.167,Equipment,Silver Shot,Doc’s weapon,22,512,160,13,13
+22,00:57.833,Equipment,Arni equipment,Starting weapon,23,512,160,13,14
+23,01:00.500,Elements,Use or allocate,Use and Allocate,24,512,160,16,15
+24,01:03.167,Elements,Party recovery,Stamina recovery,25,512,160,24,27
+25,01:05.833,Elements,Allocation grid,Tablet in the grid,26,512,160,43,42
+26,01:08.500,Elements,Remove one,Single slot help,27,512,160,47,48
+27,01:11.167,Elements,Fill the gaps,Automatic allocation,28,512,160,45,47
+28,01:13.833,Elements,Auto allocate,Grid replacement,29,512,160,47,47
+29,01:16.500,Elements,Reorder,Sorting rules,30,512,160,56,60
+30,01:19.167,Elements,Tablet,Badge and quantity,31,512,160,13,14
+31,01:21.833,Elements,PhotonRay,Laser description,32,512,160,17,16
+32,01:24.500,Elements,IceLance,Spear description,33,512,160,16,18
+33,01:27.167,Elements,Cure,Level adjustment,34,512,160,30,32
+34,01:29.833,Elements,Capsule,Medium recovery,35,512,160,30,32
+35,01:32.500,Elements,Dash&Slash,Serge’s tech,36,512,160,30,28
+36,01:35.167,Elements,Clear the grid,Confirmation prompt,37,512,160,51,51
+37,01:37.833,Elements,Element stock,Inventory counts,38,512,160,67,70
+38,01:40.500,Elements,PhotonBeam,Full laser description,39,512,160,65,66
+39,01:43.167,Elements,MagmaBomb,Fireball description,40,512,160,60,59
+40,01:45.833,Elements,RecoverAll,Group healing,41,512,160,61,61
+41,01:48.500,Elements,Meteorite,Long description,42,512,160,57,61
+42,01:51.167,Elements,ElectroBolt,Lightning description,43,512,160,55,56
+43,01:53.833,Elements,MeteorShower,Multi-target spell,44,512,160,47,44
+44,01:56.500,Arni shop,Buy and sell,Shop commands,45,512,160,11,18
+45,01:59.167,Arni shop,Tablet price,Consumable badge,46,512,160,34,15
+46,02:01.833,Arni shop,Cure price,Healing description,47,512,160,37,17
+47,02:04.500,Arni shop,Fireball price,Attack description,48,512,160,30,18
+48,02:07.167,Arni shop,AquaBeam price,Target and damage,49,512,160,37,15
+49,02:09.833,Arni shop,Medicine price,Recovery description,50,512,160,29,13
+50,02:12.500,Arni shop,Antidote price,Status recovery,51,512,160,40,12
+51,02:15.167,Arni shop,Choose quantity,Number and price,52,512,160,6,6
+52,02:17.833,Arni shop,After purchase,Allocated and in stock,53,512,160,27,16
+53,02:20.500,Arni shop,Sell Elements,Resale value,54,512,160,41,18
+54,02:23.167,Arni shop,Use a Tablet,Consumable badge,55,512,160,31,28
+55,02:25.833,Arni shop,Allocate a Tablet,Available Tablets,56,512,160,49,49
+56,02:28.500,Blacksmith,Forging services,Service menu,57,512,160,15,21
+57,02:31.167,Blacksmith,Forge equipment,Gear categories,58,512,160,17,22
+58,02:33.833,Blacksmith,Ivory Dagger,Materials on hand,59,512,160,37,12
+59,02:36.500,Blacksmith,Bone Glove,Forging fee,60,512,160,25,12
+60,02:39.167,Blacksmith,Ivory Vest,Armor materials,61,512,160,34,12
+61,02:41.833,Blacksmith,Ivory Mail,Bone and scale,62,512,160,25,14
+62,02:44.500,Blacksmith,Ivory Helmet,Accessory materials,63,512,160,31,14
+63,02:47.167,Blacksmith,Disassemble,Disassembly prompt,64,512,160,20,27
+64,02:49.833,Blacksmith,Equipped weapon,Disassembly prompt,65,512,160,36,16
+65,02:52.500,Memory card,Continue,Memory card slots,71,640,160,24,23
+66,02:55.167,Memory card,Arni Village save,Chapter and play time,72,640,160,4,3
+67,02:57.833,Memory card,Save or load,Action description,74,640,160,10,12
+68,03:00.500,Memory card,Save destination,Memory card slots,75,640,160,27,29
+69,03:03.167,Memory card,Empty block,Empty block,76,640,160,5,4
+70,03:05.833,Memory card,Overwrite prompt,Overwrite warning,77,640,160,14,16
+71,03:08.500,Settings,Customize,Sound and window frame,66,512,160,27,31
+72,03:11.167,Settings,Window style,Custom window frame,67,512,160,40,37
+73,03:13.833,Settings,Field controls,Field configuration,68,512,160,53,58
+74,03:16.500,Settings,Battle controls,Battle configuration,69,512,160,53,59
+75,03:19.167,Settings,Name entry,Capital M,70,512,160,5,6

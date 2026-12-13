@@ -1,0 +1,49 @@
+US 1 words, branches and loads (560, 133, 40)
+94 changed and sealed sectors, two readers agree 17f1113a5d7fb4abeb992b7e6911da4148eb1ad418f34886e656072799189b99
+US 2 words, branches and loads (560, 133, 40)
+94 changed and sealed sectors, two readers agree 2ba683f105bdfde544305522a1591f3a74e68eaed8a8dc339c14ede197ae860b
+5832 bar and exclusion streams, 180 eligible
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+192 packed and separate mixed-line regressions passed
+1792 one-pixel rule cases retained positive height
+Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Main 128 synthetic streams passed, A–Z and a–z included
+Status 128 synthetic streams passed, A–Z and a–z included
+Equipment 128 synthetic streams passed, A–Z and a–z included
+Items 128 synthetic streams passed, A–Z and a–z included
+Elements 128 synthetic streams passed, A–Z and a–z included
+Profile 128 synthetic streams passed, A–Z and a–z included
+Controller 128 synthetic streams passed, A–Z and a–z included
+Customize 128 synthetic streams passed, A–Z and a–z included
+Memory card 128 synthetic streams passed, A–Z and a–z included
+Seven negative eligibility checks passed
+Mode 3 221 indexed entries 7004 commands unchanged. Host steps R12/R13 [2406858, 2322810]
+Mode 4 64 indexed entries 4005 commands unchanged. Host steps R12/R13 [1359743, 1323698]
+3072 seeded mixed control, line, sprite and polygon commands identical
+75 matched final frames, 42 pixel-identical to R12
+34 card masks match stock after combining row pairs, 31 restored
+40 Status and Equipment ink comparisons match across five characters
+Mythril y retained its bright strokes and moved two rows up with the line
+9 105 A M 217 230 y 221 234 underline 232 rule minus y end -2
+9 105 B M 108 114 y 110 116 underline 116 rule minus y end 0
+9 105 C M 106 112 y 108 114 underline 116 rule minus y end 2
+9 129 A M 265 278 y 269 282 underline 280 rule minus y end -2
+9 129 B M 132 138 y 134 140 underline 140 rule minus y end 0
+9 129 C M 130 136 y 132 138 underline 140 rule minus y end 2
+19 113 A M 233 246 y 237 250 underline 248 rule minus y end -2
+19 113 B M 114 120 y 116 122 underline 124 rule minus y end 2
+19 113 C M 114 120 y 116 122 underline 124 rule minus y end 2
+19 137 A M 281 294 y 285 298 underline 296 rule minus y end -2
+19 137 B M 138 144 y 140 146 underline 148 rule minus y end 2
+19 137 C M 138 144 y 140 146 underline 148 rule minus y end 2
+Both Mythril lines stable from frame 16 through 159 in 9
+Both Mythril lines stable from frame 0 through 159 in 19
+1644 R13 video frames, 2284 card region checks with 39 lit pixels each
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  17f1113a5d7fb4abeb992b7e6911da4148eb1ad418f34886e656072799189b99
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  2ba683f105bdfde544305522a1591f3a74e68eaed8a8dc339c14ede197ae860b
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+cb7be4690a252af6466c2c15060d43f37235f8a2629436bac228383a90056d08  Chrono_Cross_PS1_Layout_240p_R13_Both_Discs.zip

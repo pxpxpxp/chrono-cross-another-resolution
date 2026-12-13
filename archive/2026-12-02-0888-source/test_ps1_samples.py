@@ -14,7 +14,7 @@ MODES = {'Main':0, 'Status':1, 'Equipment':3, 'Items':4, 'Elements':2,
          'Profile':1, 'Controller':5, 'Customize':5, 'Memory card':6}
 
 
-def exercise(main, gfx):
+def exercise(main, gfx, *, positional_lift=True):
     # Compare the exact packet list against expected fields. Mode 7 also
     # covers allocation. The Controller and Customize overlay uses mode 5.
     table = gfx[0x8d3c:]
@@ -47,7 +47,7 @@ def exercise(main, gfx):
             raw = f.draw(stream)
             assert len(raw)==4 and raw[1][0]==0x2c404040
             _,glyph,rule = unpack_pairs(raw)
-            lift = 2 if (mode==3 and 81<=x<216 and
+            lift = 2 if (positional_lift and mode==3 and 81<=x<216 and
                          any(start<=y//2<=start+6 for start in (106,130,154,166,178))) else 0
             assert glyph[::2]==quad[::2] and glyph[1::2]==tuple(
                 xy(c&65535,y//2-lift+(j//2)*((h+1)//2)) for j,c in enumerate(quad[1::2]))

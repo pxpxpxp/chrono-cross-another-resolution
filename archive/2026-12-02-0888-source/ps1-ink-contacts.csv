@@ -1,0 +1,8 @@
+menu,record_or_phase,upper_x,upper_y,lower_x,lower_y,shared_cells,upper_ink,lower_ink,collisions,vertical_gap
+Elements,71,421,172,418,181,8,4,0,0,1
+Elements,134,330,172,328,181,5,3,0,0,1
+Elements,77,372,172,372,181,7,4,0,0,1
+Customize,0,212,177,138,185,6,0,,0,
+Customize,1,212,177,138,185,6,0,,0,
+Customize,2,212,177,138,185,6,0,,0,
+Customize,3,212,177,138,185,6,0,,0,

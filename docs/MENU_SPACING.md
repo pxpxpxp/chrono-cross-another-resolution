@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Native R8 ink measurements](../archive/2026-12-02-0888-source/PS1_NATIVE_INK.md) verify all 52 letter textures and resolve Controller, Elements and Customize contacts. J, X and j still need screen samples. Keep R8 unchanged pending live review.
+
 [R8 dialogs and letter samples](../archive/2026-12-02-0888-source/PS1_CONFIRM.md) covers both card slots and 49 of 52 letters. The forge p and k need a live check. The private R8 patch remains unchanged.
 
 [PS1 Layout R8](../archive/2026-12-02-0888-source/PS1_CARD.md) restores both US memory-card prompts and records 36 item comparisons. The host checks add E, G, U and Y. Six letters still lack registered samples. Clean-disc and runtime checks remain open.

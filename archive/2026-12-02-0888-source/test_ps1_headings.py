@@ -55,15 +55,15 @@ def art_test(a,b,d,e):
           'Both sampling phases, shared s, USFO, palette and glyph table checked.')
 
 
-def test_disc(old,new,clean,disc):
-    p,q=[(folder/STEM.format(rev,disc)).read_bytes() for folder,rev in ((old,14),(new,15))]
-    for patch,v in ((p,verify_r14),(q,verify_r15)):
+def test_disc(old,new,clean,disc,*,revs=(14,15),checks=(verify_r14,verify_r15),audit=art_test):
+    p,q=[(folder/STEM.format(rev,disc)).read_bytes() for folder,rev in zip((old,new),revs)]
+    for patch,v in zip((p,q),checks):
         assert sha256(patch).hexdigest()==v.DISCS[disc][1]
     main,font,header,overlay=modules(p)
     assert modules(q)==(main,font,header,overlay)
     with clean.open('rb') as f,mmap(f.fileno(),0,access=ACCESS_READ) as src:
-        assert sha256(src).hexdigest()==verify_r15.DISCS[disc][0]
-        verify_r15.check_sectors(f)
+        assert sha256(src).hexdigest()==checks[1].DISCS[disc][0]
+        checks[1].check_sectors(f)
         a,b=Target(src,p),Target(src,q)
         prior,now=Sectors(a),Sectors(b)
         assert a.size==b.size
@@ -104,7 +104,7 @@ def test_disc(old,new,clean,disc):
                             assert tail==old_tail
                     else:
                         assert not any(payload[end:]) and n-end==(lo>>24)*8
-        art_test(*art,*records)
+        audit(*art,*records)
         digest=sha256()
         changes=set()
         for pos in range(0,b.size,2352*256):
@@ -121,7 +121,7 @@ def test_disc(old,new,clean,disc):
                 assert k in allowed and u[:24]==v[:24] and seal(v)==v
                 assert all(ok or x==y for x,y,ok in zip(u[24:],v[24:],allowed[k]))
                 changes.add(k)
-        assert verify_r15.stream_hash(src,q)[1]==digest.hexdigest()
+        assert checks[1].stream_hash(src,q)[1]==digest.hexdigest()
         print('US',disc,len(changes),'changed sectors. EDC/ECC, copies, packed stages,',
               'renderer, overlay and font passed. Output',digest.hexdigest())
         return [sha256(chunk).hexdigest() for chunk in (art[1],records[1])]

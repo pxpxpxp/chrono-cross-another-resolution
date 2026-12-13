@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R18](../archive/2026-12-02-0888-source/PS1_GEAR_R18.md) restores the original widths and starting positions for Weapon, Armor and Accessories. All 37 Disc 1 heading comparisons improved against the US original. Only the headings changed in 990 paired emulator frames. Both US patches reproduced. Keep R17 as the fallback.
+
 [PS1 Layout R17](../archive/2026-12-02-0888-source/PS1_CAPTIONS.md) uses both scanlines of fixed captions. All 90 sampled instances were closer to the original US scanline pairs. The 912 matched letter and symbol origins retained the expected vertical positions. Keep [R16](../archive/2026-12-02-0888-source/PS1_NATIVE.md) as a fallback. Both US builds reproduced. Hardware and Disc 2 gameplay remain open.
 
 [PS1 Layout R15](../archive/2026-12-02-0888-source/PS1_HEADINGS.md) clarifies Weapon, Armor and Accessories in Status and Equipment. Both standalone US patches reproduced. Across 990 Disc 1 emulator frame pairs, only the heading pixels changed. R14 item baselines and rules remain in place. Disc 2 reached card selection. Disc 2 gameplay, 8 MiB and hardware remain open.

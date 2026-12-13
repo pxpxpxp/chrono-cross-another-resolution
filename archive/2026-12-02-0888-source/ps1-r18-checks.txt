@@ -1,0 +1,54 @@
+Index 6185 payload 95527 of 96256 unused units 91
+Index 6189 payload 95527 of 96256 unused units 91
+Index 6186 payload 18040 of 18432 unused units 49
+Index 6190 payload 18040 of 18432 unused units 49
+US 1 228373 edited bytes with parity 3f69844056c298f2097274a8d04afdc679ec23279b143d667d736d086787a7a3
+Index 6185 payload 95527 of 96256 unused units 91
+Index 6189 payload 95527 of 96256 unused units 91
+Index 6186 payload 18040 of 18432 unused units 49
+Index 6190 payload 18040 of 18432 unused units 49
+US 2 228373 edited bytes with parity 4002eac7c00aa37330294cb77b526ed131879c6321a53373192b3d64162bec5e
+K2 4002eac7c00aa37330294cb77b526ed131879c6321a53373192b3d64162bec5e e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8
+K1 3f69844056c298f2097274a8d04afdc679ec23279b143d667d736d086787a7a3 d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff
+15 references. Clean US widths and X positions. No other directory or texture changes.
+US 1 126 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff
+15 references. Clean US widths and X positions. No other directory or texture changes.
+US 2 126 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8
+Matching menu resources on both discs 832e01b0621bf9b5dfb776b2223b79191b2c69e0a0d557e25179771d41f9607e 8194de22095c719b233acbac75e9756b6641e2cf3056e3e493fdd2e22610cd3b
+serge 593 changed pixels inside headings only
+kidstatus 593 changed pixels inside headings only
+acc 593 changed pixels inside headings only
+equip 816 changed pixels inside headings only
+armor 734 changed pixels inside headings only
+kidgear 816 changed pixels inside headings only
+slots 816 changed pixels inside headings only
+slot1 856 changed pixels inside headings only
+slot2 856 changed pixels inside headings only
+slot3 856 changed pixels inside headings only
+retgear0 593 changed pixels inside headings only
+retgear1 593 changed pixels inside headings only
+retgear2 593 changed pixels inside headings only
+retgear3 593 changed pixels inside headings only
+retgear4 593 changed pixels inside headings only
+retgear5 593 changed pixels inside headings only
+37 matched crops. Mean RGB absolute error 64.178 to 17.927 (72.1% lower)
+Initial party, six field returns and reopened party identical
+serge 165 paired frames, stable heading ink and no other changes
+dagger 165 paired frames, stable heading ink and no other changes
+armor 165 paired frames, stable heading ink and no other changes
+kidgear 165 paired frames, stable heading ink and no other changes
+acc 165 paired frames, stable heading ink and no other changes
+slots 165 paired frames, stable heading ink and no other changes
+8 MiB continuous Status, six heading matches, six returns and reopen
+8 MiB equip8 all side and list heading ink matches
+8 MiB armor8 all side and list heading ink matches
+8 MiB acc8 all side and list heading ink matches
+US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.
+59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.
+a7c71f5b586d2e7a9c68095b45799b42928705b149cbe5846ef8e5b289be37d9 Chrono_Cross_PS1_Layout_240p_R18_Both_Discs.zip
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  d351d1cbc2ffcfc3b2c4975e395f02199839f2605aedffdc46c9bb8cea36d0ff
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  e7ca0f95fb8663e8093dfc222ef98a097b700a58f04cbc7f67ecfc1b0b83b7f8
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+47bba9d70270f6ec80c8fb1a98aa99d68bce8ef08b7c3c89d7ea790ea79bcc45  Chrono_Cross_PS1_vs_R18_Headings.png

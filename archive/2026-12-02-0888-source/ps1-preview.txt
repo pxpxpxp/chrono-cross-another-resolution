@@ -1,0 +1,3 @@
+party verified input, 448 recovered rows, 224 selected, 240 doubled presentation rows
+Recovery 10 spans 242–248 and 251–259 in the 640-wide reference
+equipment verified input, 448 recovered rows, 224 selected, 240 doubled presentation rows

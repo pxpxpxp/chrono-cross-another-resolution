@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R1](../archive/2026-12-02-0888-source/PS1_LAYOUT.md) is a separate experiment with original menu positioning. The 480i variant requests 512 × 448 and the 240p variant converts native menu packets. All four private patches passed host replay. Matching live captures remain open.
+
 [Type 128](../archive/2026-12-02-0888-source/RECOVERY.md) separates two-digit Equipment recovery values in the host projection and retains the M.DEF. window. Both private patches reproduce. Live verification remains open.
 
 [Type 127](../archive/2026-12-02-0888-source/ITEMS.md) centers the Items slot 51 heading with equal 66-pixel margins. Native glyph packets now cover 160 linked description lines. The two-disc host tests also isolate a 320-glyph capacity limit under synthetic load. Live confirmation remains open.

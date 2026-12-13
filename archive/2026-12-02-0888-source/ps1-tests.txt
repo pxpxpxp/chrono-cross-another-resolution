@@ -1,0 +1,20 @@
+Chrono_Cross_PS1_Layout_480i_R1_Disc
+Disc 1 7dfe1adbcb58293f0020b71821d44338f7a752d7722bd7090f9ca7ef0fd5bf14
+Full synthetic replay, CRC delta, 97 sectors, 169450 bytes
+512 x 448 setup for both buffers. Direct and five cached inputs retain the OT argument and restore SP and RA.
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Disc 2 57154d5a7218236c15de31c9a2e935fd806c44cc98962b8fccfd5f18b407808b
+Full synthetic replay, CRC delta, 97 sectors, 169450 bytes
+512 x 448 setup for both buffers. Direct and five cached inputs retain the OT argument and restore SP and RA.
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Chrono_Cross_PS1_Layout_240p_R1_Disc
+Disc 1 47816983eee872f1e34cc936f481925e794918acbebb7cea443f344c46bec7a6
+Full synthetic replay, CRC delta, 61 sectors, 86315 bytes
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Disc 2 fad22ee9016c90765867075bafab836b4f3dd2c5ccc29b3e5fb67e163fd0623d
+Full synthetic replay, CRC delta, 61 sectors, 86315 bytes
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Host checks only. No live emulator or hardware test.

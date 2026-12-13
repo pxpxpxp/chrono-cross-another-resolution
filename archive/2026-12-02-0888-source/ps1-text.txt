@@ -1,0 +1,4 @@
+Equipment 221 nonempty slots, 7004 commands. X, UV, palette, order and count preserved. Heights positive.
+Items 64 nonempty slots, 4005 commands. X, UV, palette, order and count preserved. Heights positive.
+PS1 Layout 240p retained all 330 quads in the synthetic M-name inventory.
+Type 128 with the same input hit the 320 record limit. Actual inventory reachability unknown.

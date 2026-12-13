@@ -1,0 +1,64 @@
+Index 6185 payload 95639 of 96256 unused units 77
+Index 6189 payload 95639 of 96256 unused units 77
+US 1 216054 edited bytes including parity 8891fd9e292c4c8d974a875acf787daaa120a41cd7bb04c7439a7f33be1c0b6d
+Index 6185 payload 95639 of 96256 unused units 77
+Index 6189 payload 95639 of 96256 unused units 77
+US 2 216054 edited bytes including parity 9192d20b483ffcdd919574418b2e42e6a018c84af64d500e5579f2b8ab7a8fec
+J2 9192d20b483ffcdd919574418b2e42e6a018c84af64d500e5579f2b8ab7a8fec e315fad2997cc2cd7ea813e829c9f3d8463d45700e528d55e2a38cc38870e941
+J1 8891fd9e292c4c8d974a875acf787daaa120a41cd7bb04c7439a7f33be1c0b6d cdf27ed93ddf1e1210047278b8a3b190a6f7d8d906f095bb1442a22f13ba8234
+
+27 fixed caption rectangles. UVs, palettes, R15 headings, USFO and directory unchanged.
+US 1 115 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output cdf27ed93ddf1e1210047278b8a3b190a6f7d8d906f095bb1442a22f13ba8234
+27 fixed caption rectangles. UVs, palettes, R15 headings, USFO and directory unchanged.
+US 2 115 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output e315fad2997cc2cd7ea813e829c9f3d8463d45700e528d55e2a38cc38870e941
+Matching archive and directory on both discs 25391ff57058be892ff1138018c1d0cd773606ddaabdb6fa824e85b836d5aab2 b3e8e6074dbce1232361730fe2f0c8d88022efb8e9efbc0be3192665650e0df9
+
+party Serge HP blank columns at slash and before INNATE 6 7 9
+party changed RGB565 pixels 1669 inside 22 regions
+status Serge HP blank columns at slash and before INNATE 6 7 9
+status changed RGB565 pixels 1150 inside 10 regions
+kid changed RGB565 pixels 1150 inside 10 regions
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+gear changed RGB565 pixels 1064 inside 14 regions
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+elements changed RGB565 pixels 1677 inside 23 regions
+allocate changed RGB565 pixels 182 inside 2 regions
+items changed RGB565 pixels 135 inside 2 regions
+customize changed RGB565 pixels 159 inside 1 regions
+controller changed RGB565 pixels 591 inside 6 regions
+load changed RGB565 pixels 0 inside 0 regions
+gamecard changed RGB565 pixels 0 inside 0 regions
+Fixed captions 90 improved 90 mean green error per instance 4.2218 to 2.9718
+R16 to R17 selected textured draws agree on all 15 samples in each view.
+Matched USFO glyphs 912 all Y=floor(PS1/2). X deltas [(0, 595), (1, 223), (2, 78), (3, 14), (4, 2)]
+US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.
+59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.
+2 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+2 MiB status 1103 white runs to zero. Fully black frames 0 in both.
+2 MiB equip 1099 white runs to zero. Fully black frames 1 in both.
+2 MiB use 995 white runs to zero. Fully black frames 2 in both.
+2 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+2 MiB six visits, field returns and reopen. 8926925 draws, zero white runs.
+8 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+8 MiB status 1106 white runs to zero. Fully black frames 0 in both.
+8 MiB equip 1102 white runs to zero. Fully black frames 1 in both.
+8 MiB use 990 white runs to zero. Fully black frames 2 in both.
+8 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+8 MiB six visits, field returns and reopen. 9293525 draws, zero white runs.
+2 MiB menu replay. 6297983 draws, zero white runs.
+
+R1 at 265. Steps to stable first Profile line for PS1, R16 and R17 [126, 71, 71]
+PS1 M bright X 82 90 Y 265 278
+PS1 y bright X 94 99 Y 269 282
+R16 M bright X 82 90 Y 132 138
+R16 y bright X 94 99 Y 134 140
+R17 M bright X 82 90 Y 132 138
+R17 y bright X 94 99 Y 134 140
+150 Status frames. R16 and R17 gear panels match pixel for pixel.
+
+488a40e7d93a9581c1dabe0c37fc1d1ebf2d7bbcbc8f14f9a07b28109a7566ee Chrono_Cross_PS1_Layout_240p_R17_Both_Discs.zip
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  cdf27ed93ddf1e1210047278b8a3b190a6f7d8d906f095bb1442a22f13ba8234
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  e315fad2997cc2cd7ea813e829c9f3d8463d45700e528d55e2a38cc38870e941
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

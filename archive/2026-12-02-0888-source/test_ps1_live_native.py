@@ -6,7 +6,7 @@ import test_ps1_font_trace as font
 import test_ps1_transitions as trans
 
 
-def card(stock, out):
+def prompts(stock, out):
     font.root=stock
     ref={key:[font.half(c) for c in font.quads(font.frames("A1-"+key)[0],0x2c3c)]
          for key in ("selector","second","empty1","empty2")}
@@ -27,6 +27,10 @@ def card(stock, out):
         assert np.nonzero(bright[:,429:443])[1].min()+429==430
     print("US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.")
     print("59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.")
+
+
+def card(stock, out):
+    prompts(stock,out)
     for tag in 'party status kid gear elements allocate items customize controller load gamecard'.split():
         cmds=font.frames("H1-"+tag)
         assert all(not font.white(c) for c in cmds)

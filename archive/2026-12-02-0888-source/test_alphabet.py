@@ -28,7 +28,7 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
     else:
         regs[4], regs[5], regs[6] = TEXT, role, scale
         pc = 0x80191398
-    lo = 0
+    hi = lo = 0
     branch = load = None
     output = []
     stops = getattr(call, "stops", ())
@@ -65,7 +65,11 @@ def run(font, text, role, scale, draw, batched=False, *, call=None):
                 regs[rd] = pc+8
                 branch = a
             elif fn == 24:
-                lo = (a*b)&MASK
+                # Signed MULT. Grid quantities use MFHI with the division-by-10 constant.
+                product = ((a ^ 0x80000000)-0x80000000)*((b ^ 0x80000000)-0x80000000)
+                lo,hi = product & MASK,(product >> 32) & MASK
+            elif fn == 16:
+                regs[rd] = hi
             elif fn == 18:
                 regs[rd] = lo
             elif fn == 0:

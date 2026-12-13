@@ -1,0 +1,11 @@
+Verified US disc 1 R2/R9 and R9 texture
+Verified US disc 2 R2/R9 and R9 texture
+US R10 pinned Disc 1 main, graphics, texture and overlay checked
+US R10 pinned Disc 2 main, graphics, texture and overlay checked
+42 TIM palettes checked, no embedded CLUT at (512,177)
+47 s stock fits [('element', 0.9773), ('level', 0.9794), ('number', 0.9667), ('tablet', 0.9176), ('times', 1.0), ('five', 1.0)] 0.999e archived fits [('times', 1.0), ('five', 1.0)]
+Virtual probe 196 bytes. No installation address.
+Rows 242 counts 0-99, adjustments -7..7, minimum bright gaps 1 1
+Changed quantity components [2, 5, 9] changed holes [0, 4, 8, 9]
+11 reveal states, ID 238, and 14 unaffected control packets passed
+PASS host only. No new game capture or physical disc test.

@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R4](../archive/2026-12-02-0888-source/PS1_LAYOUT_R4.md) aligns the bright strokes of mixed-height letters in 240p. The host trace uses one consistent sampling pattern across 572 indexed Equipment and Items lines. Five projected labels share a level baseline. Both discs rebuilt identically. Live checks remain open.
+
 [PS1 Layout R3](../archive/2026-12-02-0888-source/PS1_LAYOUT_R3.md) keeps all 15 sampled rows of M, raises equipped names and gives Equipment descriptions a 12-row pitch. The indexed host trace reduces 278 cross-line letter-box intersections to zero. The 480i reference remains R2. Clean-disc and live checks remain open.
 
 [PS1 Layout R2](../archive/2026-12-02-0888-source/PS1_LAYOUT_R2.md) adds a second vertical sample for eligible 240p lettering and restores direct 480i cleanup. All nine groups have 128 reference trials each. The comparisons use a host model. Live captures remain open.

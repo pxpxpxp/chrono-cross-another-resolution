@@ -302,61 +302,36 @@ shade:
     beq $at,$zero,names
     nop
 filter:
-    # Enable only when retry, texture-window and mask-check flags allow.
-    xori $at,$s1,1
-    bne $at,$zero,emit
-    # Most menu text is neutral and full strength.
-    lui $t8,0x2c80
-    ori $t8,$t8,0x8080
-    beq $v1,$t8,neutral
-    addiu $t8,$zero,128
-    # Match neutral modulation through a fade, preserving hue and intensity.
+    # Leave mask/window cases untouched. Retry still uses the primary rows.
+    sltiu $at,$s1,2
+    beq $at,$zero,emit
     srl $at,$v1,24
     xori $at,$at,44
     bne $at,$zero,emit
-    srl $t6,$v1,8
-    xor $t6,$t6,$v1
-    andi $at,$t6,65535
-    bne $at,$zero,emit
-    andi $t8,$v1,255
-    addiu $at,$t8,-1
-    sltiu $at,$at,128
-    beq $at,$zero,emit
-neutral:
     andi $t0,$s7,0x19f
     lhu $t1,14($s2)
     xori $at,$t0,8
-    bne $at,$zero,save_text
+    beq $at,$zero,text_check
     xori $at,$t1,0x2c20
-    beq $zero,$zero,text_check
-    nop
-save_text:
     xori $at,$t0,10
-    bne $at,$zero,caption
+    beq $at,$zero,text_check
     xori $at,$t1,0x2c28
-    beq $zero,$zero,text_check
-    nop
-caption:
     xori $at,$t0,12
-    bne $at,$zero,digit
+    beq $at,$zero,text_check
     xori $at,$t1,0x1832
-    beq $zero,$zero,text_check
-    nop
-digit:
     xori $at,$t0,13
     bne $at,$zero,emit
     xori $at,$t1,0x34f6
 text_check:
     bne $at,$zero,emit
-    nop
     # Screen and texture rectangles must have matching edges. Reject
     # mirrors, page seams, warped art and heights outside 6..20.
     # t7 distinguishes the two native text pages from panel art.
     sltiu $t7,$t0,12
     bne $t7,$zero,read_uv
-    xori $at,$t8,128
-    bne $at,$zero,emit
-    nop
+    lui $at,0x2c80
+    ori $at,$at,0x8080
+    bne $at,$v1,emit
 read_uv:
     lhu $t0,12($s2)
     lhu $t1,20($s2)
@@ -385,22 +360,15 @@ read_uv:
     # Two short native punctuation cells, with exact UV and dimensions.
     beq $t7,$zero,emit
     xori $at,$t0,0x0e2c
-    bne $at,$zero,hyphen
+    bne $t4,$t5,emit
+    nop
+    beq $at,$zero,small
     xori $at,$t4,3
-    bne $at,$zero,emit
-    xori $at,$t5,3
-    beq $at,$zero,check_shape
-    nop
-    beq $zero,$zero,emit
-    nop
-hyphen:
     xori $at,$t0,0x0a11
     bne $at,$zero,emit
     xori $at,$t4,4
+small:
     bne $at,$zero,emit
-    xori $at,$t5,4
-    bne $at,$zero,emit
-    nop
 check_shape:
     lw $t0,8($s2)
     lw $t1,16($s2)
@@ -419,48 +387,61 @@ check_shape:
     addiu $t6,$t6,1
     sltiu $at,$t6,3
     beq $at,$zero,emit
-    addiu $at,$s2,80
-    sltu $at,$at,$s3
-    beq $at,$zero,capacity
-    # A native odd-height cell needs two different output heights.
-    # Require source height equality, including for unconverted quads.
-    and $t7,$t7,$t5
-    beq $t7,$zero,make_pair
+    # t6 marks an odd-height native cell. Verify the raw height as well.
+    and $t6,$t7,$t5
+    beq $t7,$zero,art
     sltiu $at,$a2,64
-    beq $at,$zero,make_pair
+    beq $at,$zero,native
     lhu $t1,6($a0)
     lhu $t2,22($a0)
     nop
     subu $t2,$t2,$t1
     andi $t2,$t2,65535
     bne $t2,$t5,emit
+native:
+    # Both heights start on the second source row for the full draw.
+    # Use the same primary for a tinted cell or the capacity fallback.
+    beq $s1,$zero,single
+    lui $t8,0x2c80
+    ori $t8,$t8,0x8080
+    beq $t8,$v1,full
+    srl $t1,$v1,8
+    xor $t1,$t1,$v1
+    andi $at,$t1,65535
+    bne $at,$zero,single
+    andi $t8,$v1,255
+    addiu $at,$t8,-1
+    sltiu $at,$at,128
+    beq $at,$zero,single
+    addiu $t8,$t8,1
+    # Underlay is half the incoming neutral intensity, rounded up.
+    srl $t1,$t8,1
+    sll $t2,$t1,8
+    or $t1,$t1,$t2
+    sll $t2,$t2,8
+    or $t1,$t1,$t2
+    lui $t2,0x2c00
+    beq $zero,$zero,make_pair
+    or $t8,$t1,$t2
+full:
+    lui $t8,0x2c40
+    beq $zero,$zero,make_pair
+    ori $t8,$t8,0x4040
+art:
+    beq $s1,$zero,emit
+    lui $t8,0x2c4e
+    ori $t8,$t8,0x4e4e
 make_pair:
-    # Two 9-word draws, with one DMA tag each. Even cells use R2 phases.
+    addiu $at,$s2,80
+    sltu $at,$at,$s3
+    beq $at,$zero,capacity
     addiu $t0,$s2,40
     subu $t1,$t0,$t9
     lui $t2,0x0900
     or $t1,$t1,$t2
     sw $t1,0($s2)
     sw $v1,44($s2)
-    # Neutral underlay = round(channel * 39 / 64). Full strength = 78.
-    xori $at,$t8,128
-    lui $t1,0x2c4e
-    beq $at,$zero,underlay
-    ori $t1,$t1,0x4e4e
-    sll $t1,$t8,5
-    sll $t2,$t8,3
-    addu $t1,$t1,$t2
-    subu $t1,$t1,$t8
-    addiu $t1,$t1,32
-    srl $t1,$t1,6
-    sll $t2,$t1,8
-    or $t1,$t1,$t2
-    sll $t2,$t2,8
-    or $t1,$t1,$t2
-    lui $t2,0x2c00
-    or $t1,$t1,$t2
-underlay:
-    sw $t1,4($s2)
+    sw $t8,4($s2)
     addiu $t2,$s2,8
 duplicate:
     lw $t3,0($t2)
@@ -471,33 +452,50 @@ duplicate:
     addiu $t2,$t2,8
     bne $t2,$t0,duplicate
     nop
-    beq $t7,$zero,emit
+    beq $t6,$zero,emit
     or $s2,$t0,$zero
-    # Odd cells. The underlay samples 1,3,...,h-2. The foreground
-    # samples 0,2,...,h-1. Both advance two texels per screen row.
-    # Top UVs exchange phases. The two exclusive endpoints already fit.
-    lw $t1,12($s2)
-    lw $t2,20($s2)
+    # An odd cell has one extra row in the underlay. Swap the bottom
+    # UV endpoints and set the two XY endpoints independently.
+    lw $t1,28($s2)
+    lw $t2,36($s2)
     addiu $t3,$t1,-256
     addiu $t4,$t2,-256
-    sw $t1,-28($s2)
-    sw $t2,-20($s2)
-    sw $t3,12($s2)
-    sw $t4,20($s2)
+    sw $t1,-12($s2)
+    sw $t2,-4($s2)
+    sw $t3,28($s2)
+    sw $t4,36($s2)
+    beq $zero,$zero,odd_bottom
+    addiu $t6,$zero,1
+single:
+    # Advance V at the top. For even heights advance the bottom too.
+    addiu $t0,$s2,12
+    addiu $t1,$s2,44
+    sll $at,$t6,4
+    subu $t1,$t1,$at
+uv:
+    lw $t2,0($t0)
+    addiu $t0,$t0,8
+    addiu $t2,$t2,256
+    bne $t0,$t1,uv
+    sw $t2,-8($t0)
+    beq $t6,$zero,emit
+    or $t6,$zero,$zero
+odd_bottom:
     srl $t1,$t5,1
     sll $t1,$t1,16
     lw $t2,8($s2)
     lw $t3,16($s2)
     addu $t2,$t2,$t1
     addu $t3,$t3,$t1
-    sw $t2,-16($s2)
-    sw $t3,-8($s2)
+    sw $t2,24($s2)
+    beq $t6,$zero,emit
+    sw $t3,32($s2)
     lui $at,1
     addu $t2,$t2,$at
     addu $t3,$t3,$at
-    sw $t2,24($s2)
+    sw $t2,-16($s2)
     beq $zero,$zero,emit
-    sw $t3,32($s2)
+    sw $t3,-8($s2)
 state:
     # Keep E2 and E6 state across packed and separate drawing commands.
     xori $at,$a2,230

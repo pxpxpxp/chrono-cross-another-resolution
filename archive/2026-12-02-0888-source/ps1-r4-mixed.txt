@@ -1,0 +1,5 @@
+416 neutral and 1248 colored or boosted alphabet probes agree on the primary sample
+819 dual and 820 fallback quads retain the primary draw, including both letter cases and pages
+Equipment {'letters': 6632, 'lines': 398, 'mixed_R3': 397, 'mixed_R4': 0}
+Items {'letters': 3817, 'lines': 174, 'mixed_R3': 174, 'mixed_R4': 0}
+A mixed line means more than one primary texture row parity among letters. No pixel or reachability inference.

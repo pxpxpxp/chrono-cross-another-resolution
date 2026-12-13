@@ -15,7 +15,7 @@ DETAIL = 0x8018a4b4
 
 
 def name(interlace):
-    return 'Chrono_Cross_PS1_Layout_' + ('480i_R2' if interlace else '240p_R3') + '_Disc'
+    return 'Chrono_Cross_PS1_Layout_' + ('480i_R2' if interlace else '240p_R4') + '_Disc'
 
 
 def install(main):

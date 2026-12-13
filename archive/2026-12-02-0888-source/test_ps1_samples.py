@@ -1,4 +1,4 @@
-"""Probe the R3 menu overlay with streams of native-sized synthetic commands."""
+"""Probe the R4 menu overlay with streams of native-sized synthetic commands."""
 from pathlib import Path
 from struct import unpack_from
 from hashlib import sha256
@@ -45,7 +45,7 @@ def exercise(main, gfx):
             ref = (tag, sprite if trial&1 else quad, line)
             stream = [sum(ref,())] if trial&2 else ref
             raw = f.draw(stream)
-            assert len(raw)==4 and raw[1][0]==0x2c4e4e4e
+            assert len(raw)==4 and raw[1][0]==0x2c404040
             _,glyph,rule = unpack_pairs(raw)
             lift = 2 if (mode==3 and 81<=x<216 and
                          any(start<=y//2<=start+6 for start in (106,130,154,166,178))) else 0

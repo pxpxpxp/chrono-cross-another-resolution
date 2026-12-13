@@ -1,0 +1,12 @@
+Disc 1 dc97d6ea3f4cc9a7f4040677378c1d903588970a70ee9326f2b045b415ab8035
+Disc 2 b32bc8ca3c995c50760e4cae0e74e5bf08caf5894a56ebf8393e64b38b00f251
+2016 descriptor probes with exact two-row steps across both Y parities and packet forms
+1792 neutral modulation probes, steps 1 through 128, including M, m and punctuation
+Tint, mask, texture-window, punctuation, scaled-cell and bank-retry guards passed
+Equipment {'inputs': 7004, 'periods': 248, 'hyphens': 13, 'M': 98, 'odd': 3194, 'extra_row_vs_truncation': 3193}
+Items {'inputs': 4005, 'periods': 79, 'hyphens': 19, 'M': 8, 'odd': 1722, 'extra_row_vs_truncation': 1708}
+Indexed totals {'inputs': 11009, 'periods': 327, 'hyphens': 32, 'M': 106, 'odd': 4916, 'extra_row_vs_truncation': 4901}
+Equipment R3 7004 dual draws, 0 cross-line box intersections in 0 slots, minimum row gap 2
+Equipment R4 7004 dual draws, 0 cross-line box intersections in 0 slots, minimum row gap 2
+Items R3 4005 dual draws, 0 cross-line box intersections in 0 slots, minimum row gap 2
+Items R4 4005 dual draws, 0 cross-line box intersections in 0 slots, minimum row gap 2

@@ -78,18 +78,19 @@ def unpack_pairs(commands):
     rows = iter(commands)
     logical = []
     for base in rows:
-        if base[0]==0x2c4e4e4e:
+        if base[0] in (0x2c404040,0x2c4e4e4e):
             top = next(rows)
             assert len(base)==len(top)==9 and top[0]==0x2c808080
-            if top[2]+256 == base[2]:
-                # R3 native odd-height pair. Reconstruct one logical cell.
-                assert top[1:5:2]==base[1:5:2]
-                assert all(top[i]==(base[i]+65536)&0xffffffff for i in (5,7))
-                assert top[4]+256==base[4] and (top[4]>>16&0x19f) in (8,10)
-                assert all(top[i]==base[i]+256 for i in (6,8))
+            assert top[1:5:2]==base[1:5:2]
+            assert all(top[i]==base[i]+256 for i in (2,4))
+            if top[6]+256==base[6]:
+                # R4 odd cells carry the extra row in the dim pass.
+                assert base[0]==0x2c404040 and (top[4]>>16&0x19f) in (8,10)
+                assert all(base[i]==(top[i]+65536)&0xffffffff for i in (5,7))
+                assert top[8]+256==base[8]
                 for q in (base,top):
                     assert (q[6]&65535)-(q[2]&65535)==512*((q[5]-q[1])>>16&65535)
-                logical.append((*top[:6],base[6],top[7],base[8]))
+                logical.append((top[0],*base[1:6],top[6],base[7],top[8]))
             else:
                 assert top[1::2]==base[1::2]
                 assert all((a>>8&255)<255 and b==a+256 for a,b in zip(base[2::2],top[2::2]))

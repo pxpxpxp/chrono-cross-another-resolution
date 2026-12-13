@@ -23,7 +23,7 @@ def expected(c):
     a = c[0]&255
     assert c[0]==0x2c000000+a*0x10101 and 0<a<=128
     result = []
-    for start,level in ((h%2,(a*78+64)//128),(1-h%2,a)):
+    for start,level in ((0,(a+1)//2),(1,a)):
         indices = list(range(start,h,2))
         bottom = y+len(indices)
         u = uv+256*start
@@ -59,7 +59,7 @@ def compare(prior, data, bank, gfx):
     before = modules(prior)
     assert extract(prior)==bank and graphics(prior)==gfx
     for mode in (3,4):
-        for rev,bundle in [('R2',before),('R3',data)]:
+        for rev,bundle in [('R3',before),('R4',data)]:
             q = LineTrace(bundle[3],b'',mode,0,0,0)
             frame = Frame(bundle[0],b'',mode,0,0,0)
             hits,slots,gaps,extra = 0,0,[],0
@@ -73,12 +73,13 @@ def compare(prior, data, bank, gfx):
                 boxes = []
                 j = 0
                 for k,line in enumerate(q.lines):
-                    if out[j][0]==0x2c4e4e4e:
+                    base = out[j]
+                    if base[0] in (0x2c4e4e4e,0x2c404040):
                         j += 1
                     c = out[j]
                     j += 1
                     assert (cmds[k][1]&65535)==(c[1]&65535)
-                    boxes.append((line,c[1]&65535,c[1]>>16,c[3]&65535,c[5]>>16))
+                    boxes.append((line,c[1]&65535,c[1]>>16,c[3]&65535,max(c[5],base[5])>>16))
                 assert j==len(out) and len(boxes)==len(cmds)
                 amount = sum(1 for a,x,y,r,b in boxes for d,u,v,w,z in boxes
                              if a<d and x<w and u<r and y<z and v<b)
@@ -89,9 +90,7 @@ def compare(prior, data, bank, gfx):
                     starts = [r[2] for r in boxes if r[0]==line+1]
                     if ends and starts:
                         gaps.append(min(starts)-max(ends))
-            assert (hits,slots)==((278,82) if mode==3 and rev=='R2' else (0,0))
-            if rev=='R3':
-                assert min(gaps)>=2
+            assert (hits,slots)==(0,0) and min(gaps)>=2
             print('Equipment' if mode==3 else 'Items',rev,extra,'dual draws,',hits,
                   'cross-line box intersections in',slots,'slots, minimum row gap',min(gaps))
 
@@ -118,8 +117,8 @@ def indexed(data, bank, gfx):
                 local['hyphens'] += (c[2]&65535)==0x0a11
                 local['M'] += (c[2]&65535)==0x173a
                 local['odd'] += h%2
-                local['extended'] += h%2 and not (c[1]>>16&1)
-                x,y,r,b = pair[1][1]&65535,pair[1][1]>>16,pair[1][3]&65535,pair[1][5]>>16
+                local['extra_row_vs_truncation'] += h%2 and not (c[1]>>16&1)
+                x,y,r,b = pair[1][1]&65535,pair[1][1]>>16,pair[1][3]&65535,max(pair[0][5],pair[1][5])>>16
                 assert 0<=x<r<=512 and 0<=y<b<=224,(mode,i,c)
                 # Compare newly covered rows with every other glyph rectangle.
                 if b>c[5]>>17:
@@ -208,5 +207,5 @@ if __name__=='__main__':
     test(data[0],gfx)
     indexed(data,bank,gfx)
     prior = Path(sys.argv[2]).read_bytes()
-    assert sha256(prior).hexdigest()=='8be4c0b9eca95e79649bc4d68f258c07a4fe0a204f06200de9c4e02bbd525f03'
+    assert sha256(prior).hexdigest()=='b2512b83b5200a68e68fd8849abe7a6f7242b8df4990bdc0e58b953cd349e56d'
     compare(prior,data,bank,gfx)

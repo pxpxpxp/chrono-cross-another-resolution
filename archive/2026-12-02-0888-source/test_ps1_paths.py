@@ -1,8 +1,9 @@
-"""Bound the R3 converter and count host instructions. These are not frame timings."""
+"""Bound the R4 converter and count host instructions. These are not frame timings."""
 from pathlib import Path
 import sys
 from hashlib import sha256
 from build_ps1_layout import BASE, ENTRY, DETAIL, name
+from build_menu_type import CHECK_LOAD, load_t3
 from cached_text import extract
 from native_items import Native, graphics
 from test_origins import modules
@@ -22,17 +23,31 @@ class Count(Frame):
 
 
 def check(prior, out):
-    assert sha256(prior).hexdigest()=='8be4c0b9eca95e79649bc4d68f258c07a4fe0a204f06200de9c4e02bbd525f03'
+    assert sha256(prior).hexdigest()=='b2512b83b5200a68e68fd8849abe7a6f7242b8df4990bdc0e58b953cd349e56d'
     old,_,_,oldcode = modules(prior)
     new,_,_,newcode = modules(out)
     assert graphics(prior)==graphics(out)
+    assert oldcode[CHECK_LOAD:CHECK_LOAD+8]==load_t3(sum(old))
+    assert newcode==oldcode[:CHECK_LOAD]+load_t3(sum(new))+oldcode[CHECK_LOAD+8:]
+    print('Graphics unchanged. Overlay changed only to load the new main checksum.')
     diffs = {i+BASE for i,(a,b) in enumerate(zip(old,new)) if a!=b}
     assert diffs and all(DETAIL<=p<0x8018a574 or ENTRY<=p<0x8018b200 for p in diffs)
     assert old[0x374:0x800]==new[0x374:0x800]
-    print('Only the two converter ranges differ in the main module. Suspended and allocation-failure paths unchanged.')
+    # The helper has four relative branches into emit. Check their
+    # destinations as well as all of the non-relocated bytes.
+    relocs=(0x2bc,0x2c8,0x2d8,0x2e4)
+    assert {p-BASE for p in diffs if p<ENTRY}==set(relocs)
+    def destination(image,pc):
+        return pc+4+4*int.from_bytes(image[pc:pc+2],'little',signed=True)
+    for image in (old,new):
+        assert len({destination(image,pc) for pc in relocs})==1
+    s,t=destination(old,relocs[0]),destination(new,relocs[0])
+    assert BASE+t==0x8018b18c and s-t==4 and old[s:s+28]==new[t:t+28]
+    print('Four clearance branches follow the relocated emit block.')
+    print('Suspended and allocation-failure paths unchanged.')
     bank = extract(prior)[3]
     for slot in (32,35):
-        for label,main,code in [('R2',old,oldcode),('R3',new,newcode)]:
+        for label,main,code in [('R3',old,oldcode),('R4',new,newcode)]:
             cmds,_ = Native(code,b'',3,0,0,0).trace(graphics(prior),bank,slot)
             f = Count(main,b'',3,0,0,0)
             draws = f.draw(cmds)

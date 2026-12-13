@@ -1,0 +1,11 @@
+Shared installed code and source character descriptors verified.
+Main 128 synthetic streams passed, A–Z and a–z included
+Status 128 synthetic streams passed, A–Z and a–z included
+Equipment 128 synthetic streams passed, A–Z and a–z included
+Items 128 synthetic streams passed, A–Z and a–z included
+Elements 128 synthetic streams passed, A–Z and a–z included
+Profile 128 synthetic streams passed, A–Z and a–z included
+Controller 128 synthetic streams passed, A–Z and a–z included
+Customize 128 synthetic streams passed, A–Z and a–z included
+Memory card 128 synthetic streams passed, A–Z and a–z included
+Seven negative eligibility checks passed

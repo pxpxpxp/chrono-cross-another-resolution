@@ -1,0 +1,10 @@
+Graphics unchanged. Overlay changed only to load the new main checksum.
+Four clearance branches follow the relocated emit block.
+Suspended and allocation-failure paths unchanged.
+Slot 32 R3 51 inputs, 102 quads, 17952 host instruction steps
+Slot 32 R4 51 inputs, 102 quads, 18195 host instruction steps
+Slot 35 R3 23 inputs, 46 quads, 8100 host instruction steps
+Slot 35 R4 23 inputs, 46 quads, 8212 host instruction steps
+Synthetic name-band input 819 letters, 1638 quads, 262208 host instruction steps
+Synthetic name-band input 820 letters, 820 quads, 482954 host instruction steps
+Timing, GPU work and field return still require live tests.

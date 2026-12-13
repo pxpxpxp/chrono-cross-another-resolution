@@ -1,0 +1,4 @@
+Five native equipped-name calls at X 82, Y [212, 260, 308, 332, 356]
+360 name probes. M clears the rule by two rows and y ends immediately above it.
+64 exact party rules reduced to 72/128 intensity. 320 near matches unchanged.
+640 mode and boundary probes passed

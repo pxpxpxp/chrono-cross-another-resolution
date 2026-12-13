@@ -6,7 +6,6 @@ from hashlib import sha256
 from collections import Counter
 import numpy as np
 
-from build_ps1_layout import name
 from cached_text import extract,CHARS
 from native_items import graphics, descriptor
 from ps1_trials import read, VIDEO
@@ -114,4 +113,4 @@ def measure(r2,r3,video,out):
 
 if __name__=='__main__':
     old,new,video,out = map(Path,sys.argv[1:])
-    measure(old.read_bytes(),(new/(name(False)+'1.bps')).read_bytes(),video,out)
+    measure(old.read_bytes(),(new/('Chrono_Cross_PS1_Layout_240p_R3_Disc1.bps')).read_bytes(),video,out)

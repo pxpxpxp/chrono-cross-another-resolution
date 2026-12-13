@@ -1,0 +1,16 @@
+field 17 runs, 274 cells
+battle 17 runs, 255 cells
+custom 25 runs, 199 cells
+items 3 runs, 70 cells
+equipment 3 runs, 47 cells
+party 2 runs, 7 cells
+Letters with detectable samples: 820 of 820
+All 52 letters on both pen paths, shared US overlay and converter.
+No registered instance: EGJUXYZjqx
+M/m observed: 8 14
+40 host states, 7980 glyphs with matching reference UV and input Y.
+Each state includes the 24 token fields and a separate Left or Right prefix.
+Minimum gap from label to option 56 active columns.
+Smallest selected right inset 9 columns. No frame or icon intersections.
+Digital and Analog g bounds extend one row below the fill, matching two source rows.
+Injected origin, device and mapping. No live render, input or return test.

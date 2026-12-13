@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R7 lettering and comparison](../archive/2026-12-02-0888-source/PS1_R7_LETTERS.md) checks the Customize caller and both letter cases. The private film compares stock references with projected R7 text. Live R7 captures are pending.
+
 [PS1 Layout R7](../archive/2026-12-02-0888-source/PS1_CONTROLLER.md) restores five original Controller messages. All six affected rows fit the modeled panels and more closely match archived 480i widths. Both private builds reproduced. The analog suffix, clean inputs and menu returns still need live checks.
 
 [PS1 Layout R6](../archive/2026-12-02-0888-source/PS1_MARGINS.md) clears the Items slot 6 period from the right border and balances the slot 51 heading. The revised panel check found zero text-to-frame intersections across 586 indexed Items and Equipment lines. Both private BPS files reproduced. Inferred sectors and runtime checks remain open.

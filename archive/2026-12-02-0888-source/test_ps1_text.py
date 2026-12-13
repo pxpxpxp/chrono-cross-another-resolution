@@ -16,8 +16,9 @@ def native_quads(f,commands):
     for cmd,out in zip(commands,result):
         assert len(cmd)==9 and cmd[0]>>24==0x2c
         assert out[::2]==cmd[::2]
-        assert all((a&65535)==(b&65535) and (a>>17)==(b>>16)
-                   for a,b in zip(cmd[1::2],out[1::2]))
+        height = (cmd[5]-cmd[1])>>16
+        assert all((a&65535)==(b&65535) and (cmd[1]>>17)+(i//2)*((height+1)//2)==(b>>16)
+                   for i,(a,b) in enumerate(zip(cmd[1::2],out[1::2])))
         assert out[1]>>16 < out[5]>>16
     return len(raw)-len(commands)
 

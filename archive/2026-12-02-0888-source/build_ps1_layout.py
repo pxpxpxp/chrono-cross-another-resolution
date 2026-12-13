@@ -7,21 +7,25 @@ from build_equipment_spacing import Sectors, Target, compose
 from build_menu_type import CHECK_LOAD, MAIN_COPIES, MAIN_SIZE, FONT_SIZE, fnv, load_t3, replace, stage
 from build_party_hp import resources, update, verify_mapping
 from party_spacing import BASE_PATCHES, PAYLOAD, SOURCE_CRC, require
-from ps1_asm import encode
+from ps1_asm import assemble
 
 BASE = 0x8018a200
 ENTRY = 0x8018aa00
+DETAIL = 0x8018a4b4
 
 
 def name(interlace):
-    return 'Chrono_Cross_PS1_Layout_' + ('480i' if interlace else '240p') + '_R2_Disc'
+    return 'Chrono_Cross_PS1_Layout_' + ('480i_R2' if interlace else '240p_R3') + '_Disc'
 
 
 def install(main):
     require(sum(main) == 0xce8af, 'Unexpected base')
     # Leave acquire/release, suspended-state paths, counters and epilogue intact.
     addr = ENTRY-BASE
-    body = encode(Path(__file__).with_name('ps1_layout.s').read_text(), ENTRY)
+    helper,body = assemble([(DETAIL,Path(__file__).with_name('ps1_clearance.s').read_text()),
+                            (ENTRY,Path(__file__).with_name('ps1_layout.s').read_text())])
+    require(DETAIL+len(helper)<=0x8018a574, 'Clearance code touches suspended path')
+    main = main[:DETAIL-BASE]+helper+main[DETAIL-BASE+len(helper):]
     require(ENTRY+len(body) <= 0x8018b200, 'Renderer exceeds the displaced drawing loop')
     op = pack('<II', 0x08000000 | ((ENTRY >> 2) & 0x3ffffff), 0)
     main = replace(main, 0x8018a4ac-BASE, pack('<II',0x3c018019,0x8c22e000), op)
@@ -43,6 +47,10 @@ def prepare(base, code, gfx, interlace):
         from ps1_interlace import native
         revised = native(s,revised)
         return update(base,code,gfx,revised,sprites,sectors=s)
+    # The native glyphs can reach 20 rows. Keep the Type 126 24-row
+    # Equipment pitch on the compact display. Leave the 480i overlay stock.
+    from description_origins import origins
+    revised = origins(revised,s)
     before, after = load_t3(sum(main)), load_t3(sum(new))
     revised = replace(revised, CHECK_LOAD, before, after)
     for lba, off in MAIN_COPIES:

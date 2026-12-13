@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R3](../archive/2026-12-02-0888-source/PS1_LAYOUT_R3.md) keeps all 15 sampled rows of M, raises equipped names and gives Equipment descriptions a 12-row pitch. The indexed host trace reduces 278 cross-line letter-box intersections to zero. The 480i reference remains R2. Clean-disc and live checks remain open.
+
 [PS1 Layout R2](../archive/2026-12-02-0888-source/PS1_LAYOUT_R2.md) adds a second vertical sample for eligible 240p lettering and restores direct 480i cleanup. All nine groups have 128 reference trials each. The comparisons use a host model. Live captures remain open.
 
 [PS1 Layout R1](../archive/2026-12-02-0888-source/PS1_LAYOUT.md) is a separate experiment with original menu positioning. The 480i variant requests 512 × 448 and the 240p variant converts native menu packets. All four private patches passed host replay. Matching live captures remain open.

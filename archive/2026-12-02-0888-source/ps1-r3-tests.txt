@@ -1,0 +1,25 @@
+Chrono_Cross_PS1_Layout_480i_R2_Disc
+Disc 1 dffa875e175c93fd8445fc094be7c8b01c9a75b3eb553d40348baf62e378b978
+Full synthetic replay, CRC delta, 97 sectors, 171462 bytes
+Exit calls GPU drain, blank and native cleanup in order.
+512 x 448 setup for both buffers. Direct and five cached inputs retain the OT argument and restore SP and RA.
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Disc 2 fa7d25096dfbd9111ca5f088beda5b6e0029147422bf45a9ff3a98f995782052
+Full synthetic replay, CRC delta, 97 sectors, 171462 bytes
+Exit calls GPU drain, blank and native cleanup in order.
+512 x 448 setup for both buffers. Direct and five cached inputs retain the OT argument and restore SP and RA.
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Chrono_Cross_PS1_Layout_240p_R3_Disc
+Disc 1 b2512b83b5200a68e68fd8849abe7a6f7242b8df4990bdc0e58b953cd349e56d
+Full synthetic replay, CRC delta, 65 sectors, 91831 bytes
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+Disc 2 c0dcecc7ebc11076d315390f88c4b61c95928edd24e343447bc06bf79f621fcf
+Full synthetic replay, CRC delta, 65 sectors, 91831 bytes
+All direct, cache and staged readbacks passed. Recovered PS1 coordinate sectors agree.
+352 polygon, line and rectangle cases plus 9 mode inputs with packed state commands
+456 descriptor projections on both packet forms
+192 packed and separate mixed-line regressions passed
+1792 one-pixel rule cases retained positive height
+Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638
+Capacity, cyclic and invalid pointers, truncated commands and transfer rejection passed
+Host checks only. No live emulator or hardware test.

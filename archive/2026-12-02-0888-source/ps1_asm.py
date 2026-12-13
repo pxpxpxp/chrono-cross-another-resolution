@@ -10,8 +10,17 @@ MEM = dict(lw=35, sw=43, lhu=37, lh=33, sh=41)
 SHIFT = dict(sll=0, srl=2, sra=3)
 
 
-def encode(source, pc):
-    labels, code = {}, []
+def assemble(parts):
+    """Resolve branches between the two disjoint regions before encoding."""
+    labels, programs = {}, []
+    for pc,source in parts:
+        code = []
+        programs.append((pc,code))
+        parse(source,pc,labels,code)
+    return [encode(code,pc,labels) for pc,code in programs]
+
+
+def parse(source,pc,labels,code):
     for raw in source.splitlines():
         line = raw.partition('#')[0].strip().replace('$','')
         if line.endswith(':'):
@@ -19,6 +28,11 @@ def encode(source, pc):
             labels[line[:-1]] = pc + len(code)*4
         elif line and not line.startswith('.'):
             code.append(re.split(r'[\s,()]+',line.rstrip(')')))
+        elif line:
+            assert line in ('.set noreorder','.set noat'), line
+
+
+def encode(code,pc,labels):
     result = bytearray()
     reg = REGS.index
     for op, *p in code:

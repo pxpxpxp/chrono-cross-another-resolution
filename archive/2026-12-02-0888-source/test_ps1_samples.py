@@ -1,4 +1,4 @@
-"""Probe the R2 menu overlay with streams of native-sized synthetic commands."""
+"""Probe the R3 menu overlay with streams of native-sized synthetic commands."""
 from pathlib import Path
 from struct import unpack_from
 from hashlib import sha256
@@ -47,8 +47,10 @@ def exercise(main, gfx):
             raw = f.draw(stream)
             assert len(raw)==4 and raw[1][0]==0x2c4e4e4e
             _,glyph,rule = unpack_pairs(raw)
+            lift = 2 if (mode==3 and 81<=x<216 and
+                         any(start<=y//2<=start+6 for start in (106,130,154,166,178))) else 0
             assert glyph[::2]==quad[::2] and glyph[1::2]==tuple(
-                xy(c&65535,c>>17) for c in quad[1::2])
+                xy(c&65535,y//2-lift+(j//2)*((h+1)//2)) for j,c in enumerate(quad[1::2]))
             assert rule==(line[0],xy(x,(y+h+2)//2),xy(x+w+7,(y+h+2)//2))
         print(menu,'128 synthetic streams passed, A–Z and a–z included')
     # Reject palette mismatches, shading, warped quads, UV seams and flipped sprites.

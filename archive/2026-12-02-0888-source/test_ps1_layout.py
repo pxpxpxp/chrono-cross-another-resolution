@@ -81,9 +81,19 @@ def unpack_pairs(commands):
         if base[0]==0x2c4e4e4e:
             top = next(rows)
             assert len(base)==len(top)==9 and top[0]==0x2c808080
-            assert top[1::2]==base[1::2]
-            assert all((a>>8&255)<255 and b==a+256 for a,b in zip(base[2::2],top[2::2]))
-            logical.append((top[0],*base[1:]))
+            if top[2]+256 == base[2]:
+                # R3 native odd-height pair. Reconstruct one logical cell.
+                assert top[1:5:2]==base[1:5:2]
+                assert all(top[i]==(base[i]+65536)&0xffffffff for i in (5,7))
+                assert top[4]+256==base[4] and (top[4]>>16&0x19f) in (8,10)
+                assert all(top[i]==base[i]+256 for i in (6,8))
+                for q in (base,top):
+                    assert (q[6]&65535)-(q[2]&65535)==512*((q[5]-q[1])>>16&65535)
+                logical.append((*top[:6],base[6],top[7],base[8]))
+            else:
+                assert top[1::2]==base[1::2]
+                assert all((a>>8&255)<255 and b==a+256 for a,b in zip(base[2::2],top[2::2]))
+                logical.append((top[0],*base[1:]))
         else:
             logical.append(base)
     return logical
@@ -161,7 +171,8 @@ def test_renderer(main, gfx):
             for quad in (False,True):
                 cmds = packet(d,42,42,quad)
                 result = unpack_pairs(f.draw(cmds))[-1]
-                assert result[:4]==(0x2c808080,xy(x+42,(y+42)//2),c<<16|u,xy(x+42+w,(y+42)//2))
+                color = 0x2c484848 if (u,c,w,h)==(0x1158,0x34f6,96,2) else 0x2c808080
+                assert result[:4]==(color,xy(x+42,(y+42)//2),c<<16|u,xy(x+42+w,(y+42)//2))
                 assert result[5] == xy(x+42,(y+42+h)//2)
                 assert result[7] == xy(x+42+w,(y+42+h)//2)
                 assert result[4]>>16 == page&511
@@ -230,6 +241,15 @@ def verify(path, patch, disc, native):
     if native:
         from test_interlace import verify_native
         verify_native(a,b,code,revised,allowed)
+    else:
+        from build_party_hp import BASE
+        for pc,old,y in ((0x801e7028,356,364),(0x801e704c,372,388)):
+            pos = pc-BASE
+            assert revised[pos:pos+4]==pack('<I',0x24060000|old)
+            revised[pos:pos+4] = pack('<I',0x24060000|y)
+        for lba in (980,5161):
+            assert b.payload(lba,0,PAYLOAD)==revised[41*PAYLOAD:42*PAYLOAD]
+            allowed.add(lba)
     for sector,offset in MAIN_COPIES:
         assert b.payload(sector,offset,len(new))==new
         allowed.update(range(sector,sector+(offset+len(new)+2047)//2048))

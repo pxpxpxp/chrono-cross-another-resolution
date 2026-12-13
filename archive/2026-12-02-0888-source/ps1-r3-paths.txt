@@ -1,0 +1,8 @@
+Only the two converter ranges differ in the main module. Suspended and allocation-failure paths unchanged.
+Slot 32 R2 51 inputs, 100 quads, 15514 host instruction steps
+Slot 32 R3 51 inputs, 102 quads, 17952 host instruction steps
+Slot 35 R2 23 inputs, 45 quads, 7011 host instruction steps
+Slot 35 R3 23 inputs, 46 quads, 8100 host instruction steps
+Synthetic name-band input 819 letters, 1638 quads, 259751 host instruction steps
+Synthetic name-band input 820 letters, 820 quads, 411617 host instruction steps
+Timing, GPU work and field return still require live tests.

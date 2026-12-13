@@ -1,0 +1,8 @@
+Equipment slot 35 matches all 23 registered letter boxes
+Mythril Mail shifted two output rows up. Miki is fixed. Card rule modulation 128 to 72.
+Four 10 by 15 M luminance masks match at threshold 88
+R2 M sampling by draw [[78, [0, 2, 4, 6, 9, 11, 13]], [128, [1, 3, 5, 7, 10, 12, 14]]]
+R3 M sampling by draw [[78, [1, 3, 5, 7, 9, 11, 13]], [128, [0, 2, 4, 6, 8, 10, 12, 14]]]
+Equipment slot 32 [(288, 340), (288, 356), (288, 372)] glyphs by line {0: 17, 1: 15, 2: 19}
+Equipment slot 32 [(288, 340), (288, 364), (288, 388)] glyphs by line {0: 17, 1: 15, 2: 19}
+All projections use emitted row spans with nearest rounding. Live rasterization pending.

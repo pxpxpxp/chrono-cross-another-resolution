@@ -3,6 +3,11 @@
 # Keep the native texture, palette, horizontal coordinates and packet order.
 .set noreorder
 .set noat
+    # ra was saved by the outer routine. Retain the source for one bounded
+    # retry without the optional second sample if the packet bank fills.
+    or $ra,$s5,$zero
+    addiu $s1,$zero,1
+restart:
     or $s2,$s4,$zero
     addiu $s6,$zero,4096
     or $s7,$zero,$zero
@@ -85,7 +90,6 @@ line:
     addiu $t0,$t0,4
     addiu $a3,$t0,8
     andi $at,$a2,8
-    subu $a3,$a3,$t1
     beq $at,$zero,copy
     lui $t1,0xf000
     ori $t1,$t1,0xf000
@@ -137,7 +141,7 @@ rect_space:
     addu $at,$s2,$v0
     addiu $at,$at,4
     sltu $at,$at,$s3
-    beq $at,$zero,fail
+    beq $at,$zero,capacity
     nop
     lh $t4,6($a0)
     lhu $t5,4($a0)
@@ -196,7 +200,7 @@ sprite:
     or $t4,$t4,$t6
     or $t7,$t7,$t6
     sw $t4,28($s2)
-    beq $zero,$zero,emit
+    beq $zero,$zero,shade
     sw $t7,36($s2)
 copy:
     addu $at,$a0,$a3
@@ -205,7 +209,7 @@ copy:
     addu $at,$s2,$a3
     addiu $at,$at,4
     sltu $at,$at,$s3
-    beq $at,$zero,fail
+    beq $at,$zero,capacity
     or $v0,$a3,$zero
     or $t1,$zero,$zero
 clone:
@@ -248,8 +252,145 @@ vertex:
     sltu $at,$t2,$t1
     bne $at,$zero,vertex
     nop
-    beq $zero,$zero,emit
+    # A one-row axis-aligned panel rule can collapse to zero height.
+    # Only restore opposite corners of genuine flat and textured rectangles.
+    andi $at,$a2,0xf8
+    xori $at,$at,0x28
+    bne $at,$zero,emit
     nop
+    addu $t2,$a0,$t0
+    addu $t3,$t2,$t0
+    addu $t4,$t3,$t0
+    lw $t5,4($a0)
+    lw $t6,4($t2)
+    lw $t7,4($t3)
+    lw $t8,4($t4)
+    srl $at,$t5,16
+    srl $t1,$t6,16
+    bne $at,$t1,emit
+    lui $t1,1
+    addu $t5,$t5,$t1
+    bne $t5,$t7,maybe_shade
+    addu $t6,$t6,$t1
+    bne $t6,$t8,emit
+    andi $at,$at,1
+    bne $at,$zero,emit
+    sll $t2,$t0,1
+    addu $t2,$t2,$s2
+    addu $t3,$t2,$t0
+    lw $t4,8($t2)
+    lw $t5,8($t3)
+    addu $t4,$t4,$t1
+    addu $t5,$t5,$t1
+    sw $t4,8($t2)
+    beq $zero,$zero,emit
+    sw $t5,8($t3)
+maybe_shade:
+    xori $at,$a2,44
+    bne $at,$zero,emit
+    nop
+shade:
+    # Only neutral, opaque, modulated FT4s from known text pages.
+    beq $s1,$zero,emit
+    lui $at,0x2c80
+    ori $at,$at,0x8080
+    bne $at,$v1,emit
+    andi $t0,$s7,0x19f
+    lhu $t1,14($s2)
+    xori $at,$t0,8
+    bne $at,$zero,save_text
+    xori $at,$t1,0x2c20
+    beq $zero,$zero,text_check
+    nop
+save_text:
+    xori $at,$t0,10
+    bne $at,$zero,caption
+    xori $at,$t1,0x2c28
+    beq $zero,$zero,text_check
+    nop
+caption:
+    xori $at,$t0,12
+    bne $at,$zero,digit
+    xori $at,$t1,0x1832
+    beq $zero,$zero,text_check
+    nop
+digit:
+    xori $at,$t0,13
+    bne $at,$zero,emit
+    xori $at,$t1,0x34f6
+text_check:
+    bne $at,$zero,emit
+    nop
+    # Screen and texture rectangles must have matching edges. Reject
+    # mirrors, page seams, warped art and heights outside 6..20.
+    lhu $t0,12($s2)
+    lhu $t1,20($s2)
+    lhu $t2,28($s2)
+    lhu $t3,36($s2)
+    subu $t4,$t1,$t0
+    addiu $at,$t4,-1
+    sltiu $at,$at,192
+    beq $at,$zero,emit
+    xor $at,$t0,$t1
+    andi $at,$at,0xff00
+    bne $at,$zero,emit
+    subu $t5,$t2,$t0
+    andi $at,$t5,255
+    bne $at,$zero,emit
+    addu $at,$t2,$t4
+    bne $at,$t3,emit
+    andi $at,$t2,0xff00
+    xori $at,$at,0xff00
+    beq $at,$zero,emit
+    srl $t5,$t5,8
+    addiu $at,$t5,-6
+    sltiu $at,$at,15
+    beq $at,$zero,emit
+    nop
+    lw $t0,8($s2)
+    lw $t1,16($s2)
+    lw $t2,24($s2)
+    lw $t3,32($s2)
+    addu $at,$t0,$t4
+    bne $at,$t1,emit
+    addu $at,$t2,$t4
+    bne $at,$t3,emit
+    subu $t6,$t2,$t0
+    andi $at,$t6,65535
+    bne $at,$zero,emit
+    srl $t6,$t6,16
+    sll $t6,$t6,1
+    subu $t6,$t6,$t5
+    addiu $t6,$t6,1
+    sltiu $at,$t6,3
+    beq $at,$zero,emit
+    addiu $at,$s2,80
+    sltu $at,$at,$s3
+    beq $at,$zero,capacity
+    nop
+    # Two 9-word draws, with one DMA tag each. The original V phase
+    # supplies the dim underlay. The other phase supplies the full strokes.
+    addiu $t0,$s2,40
+    subu $t1,$t0,$t9
+    lui $t2,0x0900
+    or $t1,$t1,$t2
+    sw $t1,0($s2)
+    sw $v1,44($s2)
+    lui $t1,0x2c4e
+    ori $t1,$t1,0x4e4e
+    sw $t1,4($s2)
+    addiu $t2,$s2,8
+duplicate:
+    lw $t3,0($t2)
+    lw $t4,4($t2)
+    sw $t3,40($t2)
+    addiu $t4,$t4,256
+    sw $t4,44($t2)
+    addiu $t2,$t2,8
+    bne $t2,$t0,duplicate
+    nop
+    beq $zero,$zero,emit
+    or $s2,$t0,$zero
 state:
     xori $at,$a2,225
     bne $at,$zero,clip
@@ -306,6 +447,11 @@ finish:
     sw $at,0($s2)
     j 0x8018b508
     or $s1,$s4,$zero
+capacity:
+    beq $s1,$zero,fail
+    or $s5,$ra,$zero
+    beq $zero,$zero,restart
+    or $s1,$zero,$zero
 fail:
     j 0x8018b508
     or $s1,$zero,$zero

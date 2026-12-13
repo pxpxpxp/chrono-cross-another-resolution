@@ -73,6 +73,22 @@ def xy(x,y):
     return (x&65535) | (y&65535)<<16
 
 
+def unpack_pairs(commands):
+    """Check the underlay and bright phase, then return one logical command per input."""
+    rows = iter(commands)
+    logical = []
+    for base in rows:
+        if base[0]==0x2c4e4e4e:
+            top = next(rows)
+            assert len(base)==len(top)==9 and top[0]==0x2c808080
+            assert top[1::2]==base[1::2]
+            assert all((a>>8&255)<255 and b==a+256 for a,b in zip(base[2::2],top[2::2]))
+            logical.append((top[0],*base[1:]))
+        else:
+            logical.append(base)
+    return logical
+
+
 def test_renderer(main, gfx):
     from native_items import descriptor
     f = Frame(main,b'',0,0,0,0)
@@ -120,7 +136,7 @@ def test_renderer(main, gfx):
                 cmd.append(0x34f60103)
             if op&24 == 0:
                 cmd.append(xy(width,height))
-            out = f.draw([[a[0]]+cmd])[-1]
+            out = unpack_pairs(f.draw([[a[0]]+cmd]))[-1]
             y0,y1 = y//2,max(y//2+1,(y+height)//2)
             if op&4:
                 expected = ((0x2c|op&3)<<24|0x808080,xy(x,y0),0x34f60103,xy(x+width,y0),
@@ -144,14 +160,46 @@ def test_renderer(main, gfx):
             x,y,u,c,w,h,page = d
             for quad in (False,True):
                 cmds = packet(d,42,42,quad)
-                result = f.draw(cmds)[-1]
+                result = unpack_pairs(f.draw(cmds))[-1]
                 assert result[:4]==(0x2c808080,xy(x+42,(y+42)//2),c<<16|u,xy(x+42+w,(y+42)//2))
                 assert result[5] == xy(x+42,(y+42+h)//2)
                 assert result[7] == xy(x+42+w,(y+42+h)//2)
                 assert result[4]>>16 == page&511
                 count += 1
     print(count,'descriptor projections on both packet forms')
+    # Mixed streams used to inherit a stale length register on line commands.
+    for op in range(64,96):
+        line = [op<<24,xy(12,13)]
+        if op&16:
+            line.append(0x808080)
+        line.append(xy(218,13))
+        if op&8:
+            line.append(0x50005000)
+        for prefix in [(0xe1000008,), (0x600000ff,xy(7,7),xy(8,4)),
+                       (0x64808080,xy(22,34),0x2c201220,xy(9,14))]:
+            state = (0xe1000008,)
+            expected = f.draw([state,prefix])+f.draw([line])
+            assert f.draw([state,prefix,line]) == f.draw([state+prefix+tuple(line)]) == expected
+    print('192 packed and separate mixed-line regressions passed')
+    for y in range(448):
+        for op in (0x28,0x2a,0x2c,0x2e):
+            rule = [op<<24|0x808080]
+            for i in range(4):
+                rule.append(xy(40+(i&1)*176,y+(i>>1)))
+                if op&4:
+                    rule.append(0x100+i)
+            result, = f.draw([rule])
+            points = result[1::2] if op&4 else result[1:]
+            assert [w>>16 for w in points]==[y//2]*2+[y//2+1]*2
+    print('1792 one-pixel rule cases retained positive height')
     text = (0x64808080,xy(100,81),0x2c201220,xy(9,13))
+    framed = [(0xe1000008,)]
+    for n in (1,330,819,820,1638):
+        result = f.draw(framed+[text]*n)
+        assert len(result)==1+(2*n if n<=819 else n)
+        assert len(unpack_pairs(result))==n+1
+    f.draw(framed+[text]*1639,False)
+    print('Second sample enabled through 819 test glyphs, single-pass retry at 820 and 1638')
     assert len(f.draw([text]*1638))==1638
     f.draw([text]*1639,False)
     f.draw([()],False,end=OT&0xffffff)

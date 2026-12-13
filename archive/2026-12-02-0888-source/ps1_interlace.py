@@ -31,7 +31,11 @@ def native(s, code):
     # Both memory paths converge here, including 80480860 -> 80480ce0.
     # Keep the expanded wrapper and restore table intact. Tail-call DrawOTag
     # with the incoming a0/ra, so the compact hooks never install.
+    # There is no compact list to release. After the existing GPU drain and
+    # blanking call, return directly to the original menu cleanup.
+    # Keep 3ec0 and the RAM-specific restore table in their original pairing.
     edits = {0x801f4c10: (0x27bdffc0, 0x08004969),
+             0x801d3f34: (jal(0x801f5304),jal(0x8003ccb0)),
              0x801f4c14: (0xafbf001c, 0),
              0x801d94a0: (0x241100e0, 0x241101c0)}
     edits.update({pc:(jal(old),jal(new)) for pc,(old,new) in CALLS.items()})

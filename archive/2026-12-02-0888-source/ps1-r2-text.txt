@@ -1,0 +1,4 @@
+Equipment 221 nonempty slots, 7004 inputs, 6743 second samples. X, palette, source UV and order checked.
+Items 64 nonempty slots, 4005 inputs, 3907 second samples. X, palette, source UV and order checked.
+PS1 Layout 240p retained all 330 quads in the synthetic M-name inventory.
+Type 128 with the same input hit the 320 record limit. Actual inventory reachability unknown.

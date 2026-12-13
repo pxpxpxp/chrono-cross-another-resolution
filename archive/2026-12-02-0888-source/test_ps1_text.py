@@ -6,11 +6,12 @@ from native_items import Native, FullPage, Inventory
 from description_records import Transform
 from build_ps1_layout import name
 from test_origins import modules
-from test_ps1_layout import Frame
+from test_ps1_layout import Frame, unpack_pairs
 
 
 def native_quads(f,commands):
-    result = f.draw(commands)
+    raw = f.draw(commands)
+    result = unpack_pairs(raw)
     assert len(result)==len(commands)
     for cmd,out in zip(commands,result):
         assert len(cmd)==9 and cmd[0]>>24==0x2c
@@ -18,6 +19,7 @@ def native_quads(f,commands):
         assert all((a&65535)==(b&65535) and (a>>17)==(b>>16)
                    for a,b in zip(cmd[1::2],out[1::2]))
         assert out[1]>>16 < out[5]>>16
+    return len(raw)-len(commands)
 
 
 def check(data, bank, gfx):
@@ -26,15 +28,15 @@ def check(data, bank, gfx):
     for mode in (3,4):
         q = Native(overlay,b'',mode,0,0,0)
         f.mode = mode
-        count = total = 0
+        count = total = dual = 0
         for i in range(1,(len(bank[mode][1])-1)//3):
             cmds,_ = q.trace(gfx,bank[mode],i)
             if cmds:
-                native_quads(f,cmds)
+                dual += native_quads(f,cmds)
                 count += 1
                 total += len(cmds)
         print('Equipment' if mode==3 else 'Items',count,'nonempty slots,',total,
-              'commands. X, UV, palette, order and count preserved. Heights positive.')
+              'inputs,',dual,'second samples. X, palette, source UV and order checked.')
     p = FullPage(overlay,b'',4,0,0,0)
     p.slots = Inventory(overlay,b'',4,0,0,0).entries(((1<<15)-1)<<36)
     p.row = 14

@@ -14,7 +14,7 @@ ENTRY = 0x8018aa00
 
 
 def name(interlace):
-    return 'Chrono_Cross_PS1_Layout_' + ('480i' if interlace else '240p') + '_R1_Disc'
+    return 'Chrono_Cross_PS1_Layout_' + ('480i' if interlace else '240p') + '_R2_Disc'
 
 
 def install(main):

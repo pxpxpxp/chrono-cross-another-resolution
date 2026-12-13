@@ -1,0 +1,8 @@
+R5 and R6 pinned. Both US disc pairs share the relevant menu modules and banks.
+Items frame (238, 159, 494, 203) side-wall inner bounds 241 491 exclusive
+Items {'cells': 4005, 'lines': 181, 'pairs': 3824} R6 min right clearance 2
+Equipment frame (253, 166, 489, 210) side-wall inner bounds 256 486 exclusive
+Equipment {'cells': 7004, 'lines': 405, 'pairs': 6599} R6 min right clearance 2
+R5/R6 intersections [('Items', 5, 6, 3, (490, 197, 493, 199), (491, 169, 494, 199), 4)]
+Changed lines {(4, 6, 1): ((246, 167, 481, 177), (242, 167, 477, 177)), (4, 6, 2): ((246, 179, 473, 189), (242, 179, 469, 189)), (4, 6, 3): ((246, 191, 493, 201), (242, 191, 489, 201)), (4, 51, 1): ((266, 167, 415, 177), (291, 167, 440, 177))}
+All coordinates half-open. Panel texture coverage and live composition unverified.

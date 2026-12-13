@@ -1,0 +1,4 @@
+US disc 1 757586256 generated output bytes. Two readers agree on CRC and SHA-256.
+Eight sector mutations and one patch mutation rejected. Retail source still unverified.
+US disc 2 762732432 generated output bytes. Two readers agree on CRC and SHA-256.
+Eight sector mutations and one patch mutation rejected. Retail source still unverified.

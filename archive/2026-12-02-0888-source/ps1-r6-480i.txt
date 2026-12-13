@@ -1,0 +1,4 @@
+Slot 6 512 placements, 2 clear, best balanced X [242, 243] R6 uses 242
+Slot 51 512 placements, 96 clear, best balanced X [291, 292] R6 uses 291
+R6 top times two minus R2 raw top, in active 480i lines {0: 3989, -1: 16}
+Both discs agree. Every Items Y and UV preserved before conversion. No live display timing measured.

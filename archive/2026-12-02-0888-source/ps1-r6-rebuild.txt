@@ -1,0 +1,3 @@
+Chrono_Cross_PS1_Layout_240p_R6_Disc1.bps ba0fba5e6ab8f1bc17176bce1f29425dc0b3581eab946db4846cf0026983f620 60809 bytes changed vs R5
+Chrono_Cross_PS1_Layout_240p_R6_Disc2.bps b7e451acec719586c397573f6851c362640eafb99f6af39beead98087e16e185 60809 bytes changed vs R5
+Both builds and logs reproduced byte for byte.

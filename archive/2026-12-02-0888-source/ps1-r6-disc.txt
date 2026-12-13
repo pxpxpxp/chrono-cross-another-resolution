@@ -1,0 +1,8 @@
+US disc 1 ba0fba5e6ab8f1bc17176bce1f29425dc0b3581eab946db4846cf0026983f620 28 different instructions
+Full synthetic replay, CRC delta, 33 sectors, 60809 bytes
+Four copies agree. Pen, converter, glyphs and both description banks unchanged.
+No new inferred sectors. Clean LBAs 934 and 935 still need confirmation from disc.
+US disc 2 b7e451acec719586c397573f6851c362640eafb99f6af39beead98087e16e185 28 different instructions
+Full synthetic replay, CRC delta, 33 sectors, 60809 bytes
+Four copies agree. Pen, converter, glyphs and both description banks unchanged.
+No new inferred sectors. Clean LBAs 934 and 935 still need confirmation from disc.

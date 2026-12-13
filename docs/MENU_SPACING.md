@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[PS1 Layout R6](../archive/2026-12-02-0888-source/PS1_MARGINS.md) clears the Items slot 6 period from the right border and balances the slot 51 heading. The revised panel check found zero text-to-frame intersections across 586 indexed Items and Equipment lines. Both private BPS files reproduced. Inferred sectors and runtime checks remain open.
+
 [PS1 Layout R5](../archive/2026-12-02-0888-source/PS1_LAYOUT_R5.md) corrects lowercase t spacing across both native text paths. The 480i comparison records a half-row bright baseline difference on Main and the existing two-row lift on equipped names. Two inferred source sectors still require clean-disc confirmation.
 
 [PS1 Layout R4](../archive/2026-12-02-0888-source/PS1_LAYOUT_R4.md) aligns the bright strokes of mixed-height letters in 240p. The host trace uses one consistent sampling pattern across 572 indexed Equipment and Items lines. Five projected labels share a level baseline. Both discs rebuilt identically. Live checks remain open.

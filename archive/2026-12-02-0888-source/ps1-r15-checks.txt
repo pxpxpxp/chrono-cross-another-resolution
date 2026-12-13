@@ -1,0 +1,59 @@
+Private R15 from R14 and clean US inputs. No BINs, states or captures in source.
+Index 6185 payload 95976 of 96256 unused units 35
+Index 6189 payload 95976 of 96256 unused units 35
+Index 6186 payload 18048 of 18432 unused units 48
+Index 6190 payload 18048 of 18432 unused units 48
+US 1 228583 edited bytes including parity d4ab8f12e4cf2098b6f8ca93c1a483c988a98735996494e2ddf42f382e6b575c
+Index 6185 payload 95976 of 96256 unused units 35
+Index 6189 payload 95976 of 96256 unused units 35
+Index 6186 payload 18048 of 18432 unused units 48
+Index 6190 payload 18048 of 18432 unused units 48
+US 2 228583 edited bytes including parity 333ab948e2a0dadfdd799ca587e23d07d0c84be56671b597c2d991bdee78b27a
+
+15 sprite references. Only heading texels and positions/dimensions changed. Both sampling phases, shared s, USFO, palette and glyph table checked.
+US 1 125 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output c95a57ae01a80de31c550591a299b887abe78ae97d35df03249707ee98c219b4
+15 sprite references. Only heading texels and positions/dimensions changed. Both sampling phases, shared s, USFO, palette and glyph table checked.
+US 2 125 changed sectors. EDC/ECC, copies, packed stages, renderer, overlay and font passed. Output 8e6803877d619459181c9b32676f4dfc1a73ab951f3ab8002f178cd8e50d686c
+Matching archive and directory on both discs 7643427820aed16996c782513eb67ab6510ba9ea6251934f98554cd48d36d279 b3e8e6074dbce1232361730fe2f0c8d88022efb8e9efbc0be3192665650e0df9
+
+dda94e5b578f05de7f8c289320a1d4b7f14b1ee686e372b774d9500df0a0314b Chrono_Cross_PS1_Layout_240p_R15_Both_Discs.zip
+dda94e5b578f05de7f8c289320a1d4b7f14b1ee686e372b774d9500df0a0314b Chrono_Cross_PS1_Layout_240p_R15_Both_Discs.zip
+Chrono_Cross_PS1_Layout_240p_R15.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R15_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R15_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R15_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R15_Disc2.cue: OK
+README.txt: OK
+verify_r15.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  c95a57ae01a80de31c550591a299b887abe78ae97d35df03249707ee98c219b4
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  8e6803877d619459181c9b32676f4dfc1a73ab951f3ab8002f178cd8e50d686c
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+
+PCSX-ReARMed, 2 MiB, Disc 1, R14 vs R15
+serge 595 changed pixels, all inside headings
+kidstatus 595 changed pixels, all inside headings
+acc 595 changed pixels, all inside headings
+equip 814 changed pixels, all inside headings
+armor 734 changed pixels, all inside headings
+kidgear 814 changed pixels, all inside headings
+slots 814 changed pixels, all inside headings
+slot1 881 changed pixels, all inside headings
+slot2 881 changed pixels, all inside headings
+slot3 881 changed pixels, all inside headings
+retgear0 595 changed pixels, all inside headings
+retgear1 595 changed pixels, all inside headings
+retgear2 595 changed pixels, all inside headings
+retgear3 595 changed pixels, all inside headings
+retgear4 595 changed pixels, all inside headings
+retgear5 595 changed pixels, all inside headings
+Initial party, six returns and reopened party pixel-identical
+serge 165 paired frames, stable delta and no other changed pixels
+dagger 165 paired frames, stable delta and no other changed pixels
+armor 165 paired frames, stable delta and no other changed pixels
+kidgear 165 paired frames, stable delta and no other changed pixels
+acc 165 paired frames, stable delta and no other changed pixels
+slots 165 paired frames, stable delta and no other changed pixels
+Independent recapture matched 48 PPMs and 12 RGB565 sequences byte for byte.
+Disc 2 title, Continue and card selector samples matched R14. No Disc 2 gameplay.

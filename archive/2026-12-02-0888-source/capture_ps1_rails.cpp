@@ -103,7 +103,19 @@ std::string padded(int n, int digits) {
     return std::string(digits-s.size(),'0') + s;
 }
 
-void capture() {
+// Optional R14/R15 route. Keep test gear and states local to each cold boot.
+void clip(const char *name) {
+    std::ofstream out("movie/"+prefix+name+".raw",std::ios::binary);
+    for (int i=0;i<165;i++) {
+        run({1});
+        assert(width==512 && height==240 && pixels.size()==512*240);
+        out.write(reinterpret_cast<const char *>(pixels.data()),pixels.size()*2);
+    }
+    out.close();
+    assert(out);
+}
+
+void capture(bool headings) {
     run({1100,Start,230,Start,56,X,100,X,85,X,150});
     if (prefix=="A1") run({X,60,X,270,Down,21,X,60,X,156,Start,112,Start,214});
     else run({X,60,X,80,Start,40,X,90,Down,22,X,40,X,140,Start,90,Start,240});
@@ -114,27 +126,45 @@ void capture() {
     auto field=mark();
     run({Triangle,195});
     auto party=mark();
+    if (headings) shot("party");
     run({X,45,X,134,X,52});
     shot("serge");
+    if (headings) clip("serge");
     restore(party);
     run({X,45,Right,26,X,134,X,52});
     shot("kidstatus");
+    if (headings) clip("dagger");
     restore(party);
-    run({Down,20,Down,20,X,56,X,125,Down,42});
+    run({Down,20,Down,20,X,56,X,125});
+    if (headings) shot("equip");
+    run({Down,42});
     shot("armor");
-    run({165,R1,130});
+    if (headings) clip("armor");
+    else run({165});
+    run({R1,130});
     shot("kidgear");
+    if (headings) clip("kidgear");
     restore(field);
     gear(2,204); gear(3,219); gear(4,225);
     run({Triangle,190});
     auto filled=mark();
     run({X,46,X,134,X,65});
     shot("acc");
+    if (headings) clip("acc");
     restore(filled);
-    run({Down,22,Down,22,X,62,X,134,Down,28,Down,32});
+    run({Down,22,Down,22,X,62,X,134});
+    if (headings) shot("slots");
+    run({Down,28,Down,32});
     shot("slot1");
+    if (headings) {
+        clip("slots");
+        run({Down,32});
+        shot("slot2");
+        run({Down,32});
+        shot("slot3");
+    }
     if (prefix=="C1") return;
-    if (prefix=="D1") {
+    if (prefix=="D1" || headings) {
         restore(field);
         for (int i=0;i<6;i++) {
             run({Triangle,190,X,42,Right,25,X,130,X,53});
@@ -144,6 +174,7 @@ void capture() {
         }
         run({Triangle,185});
         shot("retmenu");
+        if (headings) return;
     }
     restore(party);
     run({X,45,X,135,X,51});
@@ -176,12 +207,14 @@ void capture() {
 }
 
 int main(int argc,char **argv) {
-    if (argc != 3 || std::string(argv[1]).size()!=1 ||
-        !std::strchr("ABCD",argv[1][0])) {
-        std::cerr << "Usage: capture A|B|C|D disc1.cue\n";
+    bool headings = argc==4 && std::string(argv[3])=="--headings";
+    if ((!headings && argc!=3) || std::string(argv[1]).size()!=1 ||
+        !std::strchr(headings ? "DF" : "ABCD",argv[1][0])) {
+        std::cerr << "Usage: capture A|B|C|D disc1.cue or capture D|F disc1.cue --headings\n";
         return 2;
     }
     prefix=std::string(argv[1])+"1";
+    if (headings) std::filesystem::create_directory("movie");
     std::filesystem::create_directory("still");
     std::filesystem::create_directory("system");
     std::string path=std::filesystem::absolute(argv[2]).string();
@@ -197,7 +230,7 @@ int main(int argc,char **argv) {
     retro_set_controller_port_device(0,RETRO_DEVICE_JOYPAD);
     retro_game_info info={path.c_str(),nullptr,0,nullptr};
     assert(retro_load_game(&info));
-    capture();
+    capture(headings);
     retro_unload_game();
     retro_deinit();
 }

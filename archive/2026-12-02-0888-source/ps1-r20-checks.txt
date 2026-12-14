@@ -1,0 +1,74 @@
+459 py parsed
+5 sh parsed
+OK capture_ps1_clock18.cpp
+OK capture_ps1_controls19.cpp
+OK capture_ps1_font.cpp
+OK capture_ps1_gear18.cpp
+OK capture_ps1_native.cpp
+OK capture_ps1_open19.cpp
+OK capture_ps1_pairs19.cpp
+OK capture_ps1_preflight18.cpp
+OK capture_ps1_preload19.cpp
+OK capture_ps1_rails.cpp
+OK capture_ps1_transitions.cpp
+936 host cases, including all 32 single-bit boundary faults and adjacent request sizes
+US 1 801 changed bytes including parity at 144 and 146
+K1 b3ab1744fd68c6909ef65b74fe5220c8723aecc9492c4d867970222d0fae9cd3 adbe65422f5002cd014893e8c63be59df778d068ed929076daead2b90265ab39
+Disc 1 reproduced, 308 executable bytes match assembly
+US 2 801 changed bytes including parity at 144 and 146
+K2 0ba4e9c5a24849630a2136d9854a6e10f82c40427523b139fe29424c9db4fb4a 7ce745e189337d7d53be956d19fb9c52d1b7625fdf0e71b20558b9b2dde612b0
+Disc 2 reproduced, 308 executable bytes match assembly
+US 1 passed, native USFO SHA-256 6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731
+US 2 passed, native USFO SHA-256 6520274d526979911ed144a73d2a6b35d8d76e773033955a14e6ce6689a92731
+Equipment 405 lines, 7004 cells, 6599 comparable pairs, min gap 1 tightest right margin 2 minimum clear rows 2
+Items 181 lines, 4005 cells, 3824 comparable pairs, min gap 1 tightest right margin 2 minimum clear rows 2
+Counter changes at 112 [('a', 1, 2), ('s', 1, 2)]
+Controller mark and parenthesis, minimum horizontal gap 1
+New digit contacts [(27, 1), (35, 1), (39, 1), (92, 1)]
+Recovery / alternate numeric minima and contacts [(1, 1, 1, 10, 200, 60, 208, 65, 13, '', 0, 0), (1, 2, 1, 90, 192, 60, 208, 65, 5, 0, 50, 0), (1, 1, 112, 10, 200, 60, 208, 65, 13, '', 0, 0), (1, 2, 112, 90, 192, 60, 208, 65, 5, 0, 26, 0)] [(0, 2, 112, 90, 186, 60, 202, 65, '', 0, 26, 0), (0, 3, 112, 900, 178, 60, 202, 65, '', 0, 431, 0)]
+936 host cases, including all 32 single-bit boundary faults and adjacent request sizes
+Main, 778 names per boot, 4668 positions per boot.
+Exact visible ink pixels per run, stock and R19 347033 196937
+Shared-row blank columns over unique directed pairs
+480i [(0, 42), (1, 3125), (2, 447), (3, 163), (4, 62), (5, 4), (6, 1)]
+240p both modes [(1, 3215), (2, 414), (3, 150), (4, 60), (5, 4), (6, 1)]
+A1 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 0 122012 1762 106
+R2 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 60 68473 1762 0
+R8 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 60 68473 1762 0
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+Disc 1, 2 MiB, 11 scenes, 912 matched origins
+Main, 16 temporary names per boot, all letters and digits. RGB565 exact.
+A1 7550 ink pixels, 8 of 80 pairs touch
+R2 4227 ink pixels, 0 of 80 pairs touch
+R8 4227 ink pixels, 0 of 80 pairs touch
+A1 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 230 2 3
+R2 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 0 2 3
+R8 57 Key Item selections including dummy 64 and Equipment 251. Cells, rule crossings, comparable pairs, contacts, J and j 12615 389 11553 0 2 3
+16 prompt captures, 15 frames each, 11280 glyph placements
+15 to 7 rows, matched odd stock rows at green >=40. E 2 to 7, L 1 to 6, digit 2 2 to 6.
+11 cold boots, including two prefix faults. R19 read traces and timing logs reproduced.
+2 MiB, 11 game screens, six returns and reopen, 8926925 draws without white runs
+8 MiB, 11 game screens, six returns and reopen, 9408581 draws without white runs
+All 11 Disc 1 2 MiB in-game frames identical to R19.
+2 MiB, 103 R19/R20 menu stills identical and all name strips and draws identical
+8 MiB, 103 R19/R20 menu stills identical and all name strips and draws identical
+US 1 9 sectors including repacks, 1296 bytes spare per staged copy
+K1 c0102ea887385f9cce8dff0d14613741a4b656baac41145dc60378afeba1c8a0 001019ad8b47c3f4db80b83f9eb5b4bd21ae24c73c9016263bc42f850b18dc75
+US 2 9 sectors including repacks, 1296 bytes spare per staged copy
+K2 c0a774e5e66d1c4a29b0c5b398b500f32bbea5073ada7e8a0535470527eff615 2c45a9aa6b1ec3c64c33d81785165fbf0b6231eca61f27df9b4e2c92257ee021
+fb8e3dc4e082ea71f1cb1a8a92c42ce4285322ed53f7f3eec218569057856c4d Chrono_Cross_PS1_Layout_240p_R20_Both_Discs.zip
+Chrono_Cross_PS1_Layout_240p_R20.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R20_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R20_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R20_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R20_Disc2.cue: OK
+README.txt: OK
+verify_r20.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  001019ad8b47c3f4db80b83f9eb5b4bd21ae24c73c9016263bc42f850b18dc75
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  2c45a9aa6b1ec3c64c33d81785165fbf0b6231eca61f27df9b4e2c92257ee021
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

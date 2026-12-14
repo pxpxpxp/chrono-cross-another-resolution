@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Another Resolution · R20 menu inspection</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0a1017;color:#f2f5f8;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1370px;margin:auto;padding:26px 3vw 50px}
+header,.row,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding-bottom:18px;border-bottom:1px solid #314051}
+section{margin:24px 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(22px,3vw,32px);letter-spacing:-.04em}h2{font-size:20px}
+small,.eyebrow{font:600 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}
+.eyebrow,.accent{color:#87edd1}
+.gold{color:#ffd9a0}
+p,small{color:#afc0cf}
+p{font-size:14px;margin:6px 0 13px}
+button,select,input{font:inherit;background:#15202d;color:#f2f6fa;border-radius:6px;border:1px solid #38495b;padding:7px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#87edd1}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #87edd1}
+select{max-width:100%;min-width:0}input{width:74px;font:20px/1.2 ui-monospace,monospace;cursor:text;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure{margin:0;background:#101b27;border-radius:8px;overflow:hidden}
+figcaption{padding:9px 13px;font-size:14px;font-weight:630;display:flex;justify-content:space-between;align-items:center}
+img,canvas{display:block;width:100%;image-rendering:pixelated;background:#06090c}
+#frames img{aspect-ratio:4/3;cursor:zoom-in}
+#frames.raw img{aspect-ratio:auto}
+#foot{border-top:1px solid #314051;padding-top:14px}
+#nav{flex:1}#scene{flex:1}
+#nav button{font-size:19px;line-height:1.45}
+#sample{letter-spacing:.12em;font:600 18px ui-monospace,monospace;color:#87edd1}
+#strips canvas{aspect-ratio:3.6}
+#tip{min-height:22px}
+@media(max-width:760px){.grid,.three{grid-template-columns:minmax(0,1fr)}#nav{flex-basis:100%}#nav select{width:0;font-size:14px}main{padding:16px}p{font-size:13px}.controls{gap:6px}}
+</style>
+<main>
+<header><div><div class="eyebrow">Chrono Cross  /  US PlayStation</div><h1>Another Resolution <span class="accent">· R20</span></h1></div><small>Private test &nbsp; / &nbsp; PCSX-ReARMed</small></header>
+<section>
+<div class="row"><h2>Memory card lettering</h2><small>Disc 1 &nbsp; / &nbsp; 2 MiB</small></div>
+<p>Look at the feet of E and L in SELECT. R20 keeps the same seven rows and samples the middle of each source interval.</p>
+<div class="grid three" id="detail">
+<figure><figcaption class="gold">Original PS1 <small>480i</small></figcaption><canvas width="348" height="160"></canvas></figure>
+<figure><figcaption>R19 <small>240p</small></figcaption><canvas width="348" height="160"></canvas></figure>
+<figure><figcaption class="accent">R20 <small>240p</small></figcaption><canvas width="348" height="160"></canvas></figure>
+</div>
+</section>
+<section>
+<div class="row">
+<div class="controls" id="nav"><button id="prev" aria-label="Previous screen">‹</button><select id="scene" aria-label="Menu screen"></select><button id="next" aria-label="Next screen">›</button></div>
+<div class="controls"><select id="ram" aria-label="R20 memory mode"><option value="0">2 MiB</option><option value="1">8 MiB</option></select><select id="aspect" aria-label="Aspect ratio"><option>4:3 display</option><option>Raw raster</option></select><small id="counter"></small></div>
+</div>
+<p id="tip">Select any screen or use the arrow keys. Click a frame to inspect its original pixels.</p>
+<div class="grid" id="frames">
+<figure><figcaption class="gold">Original PS1 <small></small></figcaption><a target="_blank"><img alt="Original PS1"></a></figure>
+<figure><figcaption class="accent">R20 <small></small></figcaption><a target="_blank"><img alt="R20"></a></figure>
+</div>
+<p>Matched menu states from independent boots. Character animation, party members, clocks and cursor phases can vary. Disc 1 supplies the in-game views. Inventory tests used temporary RAM fixtures, including an unused item.</p>
+</section>
+<section>
+<div class="row"><h2>Letter pairs</h2><span id="sample" aria-live="polite"></span></div>
+<p>Find any two letters or digits, including mixed case. These are live Main menu name strips from 778 temporary names per boot. Case matters.</p>
+<div class="controls" id="search"><input id="pair" maxlength="2" value="Mm" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="Case sensitive letter pair">
+<button>Mm</button><button>My</button><button>tt</button><button>gj</button><button>as</button><button>WM</button><button>27</button></div>
+<div class="grid" id="strips" style="margin-top:12px">
+<figure><figcaption class="gold">Original PS1 <small>480i</small></figcaption><canvas width="576" height="160"></canvas></figure>
+<figure><figcaption class="accent">R20 <small>240p</small></figcaption><canvas width="576" height="160"></canvas></figure>
+</div>
+</section>
+<p id="foot">All 3,844 ordered pairs had at least one clear pixel between strokes on every shared row in R20. That result applies to the Main name renderer. The Controller analog section is dimmed. These captures do not test hardware, saved games or disc swaps.</p>
+</main>
+<script>
+'use strict';
+const [scenes,names,sheets,images]=/*BUNDLE*/;
+const $=id=>document.getElementById(id);
+const urls=new Map();
+function picture(id){
+ if(!urls.has(id)){
+  const bytes=Uint8Array.from(atob(images[id].split(',')[1]),s=>s.charCodeAt(0));
+  urls.set(id,URL.createObjectURL(new Blob([bytes],{type:'image/webp'})));
+ }
+ return urls.get(id);
+}
+function crop(canvas,id,x,y,w,h){
+ const src=new Image(),url=picture(id);
+ canvas.dataset.source=url;
+ src.onload=()=>{
+  if(canvas.dataset.source!==url)return;
+  const c=canvas.getContext('2d');
+  c.imageSmoothingEnabled=false;
+  c.drawImage(src,x,y,w,h,0,0,canvas.width,canvas.height);
+ };
+ src.src=url;
+}
+for(const [i,c] of [...$('detail').querySelectorAll('canvas')].entries()){
+ const s=i===0?2:1;
+ crop(c,scenes[0][[1,4,2][i]],137,171*s,87,20*s);
+}
+scenes.forEach(([title],i)=>$('scene').add(new Option(title,i)));
+function view(delta=0){
+ const index=(+$('scene').value+delta+scenes.length)%scenes.length;
+ $('scene').value=index;
+ $('counter').textContent=(index+1)+' / '+scenes.length;
+ const [title,left,two,eight]=scenes[index];
+ $('frames').querySelectorAll('img').forEach((el,i)=>{
+  const url=picture(i?(+$('ram').value?eight:two):left);
+  el.onload=()=>{el.closest('figure').querySelector('small').textContent=el.naturalWidth+' × '+el.naturalHeight+(i?'p':'i')};
+  el.parentNode.href=url;el.src=url;
+  el.alt=(i?'R20':'Original US')+' · '+title;
+ });
+}
+function find(){
+ const p=$('pair').value;
+ let i=names.findIndex(s=>s.includes(p));
+ if(['Mm','My','tt','gj'].includes(p))i=names.findLastIndex(s=>s.includes(p));
+ const ok=i>=0&&p.length===2;
+ $('sample').textContent=ok?names[i]:'Enter two letters or digits';
+ $('strips').style.visibility=ok?'visible':'hidden';
+ if(!ok)return;
+ $('strips').querySelectorAll('canvas').forEach((c,k)=>{
+  const h=k?20:40;
+  crop(c,sheets[k?1+(+$('ram').value):0],i%8*144,Math.floor(i/8)*h,144,h);
+ });
+}
+$('prev').onclick=()=>view(-1);$('next').onclick=()=>view(1);
+$('scene').onchange=()=>view();$('ram').onchange=()=>{view();find()};
+$('aspect').onchange=()=>$('frames').classList.toggle('raw',$('aspect').selectedIndex===1);
+$('search').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('pair').value=b.textContent;find()});
+$('pair').oninput=find;
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select'))return;
+ if(e.key==='ArrowLeft')view(-1);
+ if(e.key==='ArrowRight')view(1);
+});
+view();find();
+</script></html>

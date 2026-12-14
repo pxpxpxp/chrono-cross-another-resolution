@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R20 Continue lettering](../archive/2026-12-02-0888-source/PS1_CARD_R20.md) restores the feet of E, L and 2 in the title card prompts. Both US patches reproduced. Disc 1 menu tests cover all 3,844 letter and digit pairs in Main. Both memory modes retain the [R19 preload](../archive/2026-12-02-0888-source/PS1_PRELOAD_R19.md) timing in the tested runs. Hardware, populated cards and Disc 2 gameplay remain open.
+
 [R18 preflight](../archive/2026-12-02-0888-source/PS1_PREFLIGHT_R18.md) covers live alphabet samples, populated Key Items, gear baselines and the expanded-memory startup delay. The R18 pair is unchanged.
 
 [PS1 Layout R18](../archive/2026-12-02-0888-source/PS1_GEAR_R18.md) restores the original widths and starting positions for Weapon, Armor and Accessories. All 37 Disc 1 heading comparisons improved against the US original. Only the headings changed in 990 paired emulator frames. Both US patches reproduced. Keep R17 as the fallback.

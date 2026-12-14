@@ -1,0 +1,5 @@
+Largest sampled frame mean absolute RGB difference on 8-bit channels 2.539
+Decoded 7140 frames and compared 82 samples across 29 segments.
+Verified both sides of 24 timer transitions in six comparisons.
+1920 x 1080, 60 fps, 119 seconds, AAC stereo, 18 chapter markers.
+fe9dc0fcaca278575d6343a60fe156a99c9fc556a51cf3878f55d689cef86b59 Chrono_Cross_Another_Resolution_v1.5_Highlights.mp4

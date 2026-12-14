@@ -1,0 +1,11 @@
+event,button,step,reference,US_2MB,US_8MB,v15_2MB,v15_8MB
+main,Triangle,100,300,97,97,95,11
+status,X,387,551,93,93,46,66
+kid,R1,579,767,125,125,70,72
+leave_status,Circle,786,908,43,43,39,41
+field,Circle,923,1020,21,21,21,21
+reopen,Triangle,1225,1412,78,78,93,12
+equipment,X,1571,1712,33,33,14,17
+leave_equipment,Circle,1960,2080,33,33,34,34
+field2,Circle,2191,2358,21,21,21,21
+reopen2,Triangle,2375,2552,77,77,91,12

@@ -1,0 +1,11 @@
+cb8e750391f16f32abe20e2a3cad2a677f5b196cb695409908fea6c86dd44511 Chrono_Cross_Another_Resolution_v1.5.zip
+The package reproduced byte for byte.
+Disc 1 original BPS retained 9527d179f3cda5f43c08de138abb8c80301154657ecb1ac91cbd505299d5151a
+Disc 2 original BPS retained a63bd8ab9bcb0474f37cb6e81c546cd0bf7798d2ae48a0803ebd1306282b069d
+Eight unique entries. CRC, manifest, playlist order and both cue targets passed.
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  30c9ef13f26a2ae14c6ebf388a54390263e0a4f9e843577fd17103fe1d503b20
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  5229127b0305aecd6c757dfb35e9c0c5ad4aee3b16c6feb2da4ee5e005c30c8d
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+Checker rejected reversed discs and a damaged patch.

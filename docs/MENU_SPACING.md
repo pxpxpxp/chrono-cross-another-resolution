@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[Another Resolution 1.5](../archive/2026-12-02-0888-source/PS1_V15.md) packages the approved R24 pair unchanged. The private reel covers 18 text details and six real-time comparisons. [Disc 1 timing](../archive/2026-12-02-0888-source/PS1_SPEED15.md) improves for Status and Equipment in both modes. Reopening Main is faster at 8 MB and slower at 2 MB.
+
 [R24 Status numerals](../archive/2026-12-02-0888-source/PS1_FIGURES_R24.md) refines all ten small digits alongside the letter captions. All 100 ordered pairs now have a clear column in the host checks. Disc 1 captures covered both memory modes. All 11 loading traces matched R23 and both US patches reproduced.
 
 [R23 small numeral tops](../archive/2026-12-02-0888-source/PS1_DIGITS_R23.md) restores the upper curves of 0, 2, 3, 6, 8 and 9. The 22 Disc 1 menu snapshots changed only at predicted digit pixels. Both US builds reproduced and all 11 loading traces matched R22. Hardware and Disc 2 gameplay remain open.

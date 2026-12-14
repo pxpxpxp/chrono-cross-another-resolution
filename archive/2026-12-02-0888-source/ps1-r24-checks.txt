@@ -1,0 +1,70 @@
+Index 6185 payload 95551 of 96256 unused units 88
+Index 6189 payload 95551 of 96256 unused units 88
+K1 9527d179f3cda5f43c08de138abb8c80301154657ecb1ac91cbd505299d5151a 30c9ef13f26a2ae14c6ebf388a54390263e0a4f9e843577fd17103fe1d503b20
+Index 6185 payload 95551 of 96256 unused units 88
+Index 6189 payload 95551 of 96256 unused units 88
+K2 a63bd8ab9bcb0474f37cb6e81c546cd0bf7798d2ae48a0803ebd1306282b069d 5229127b0305aecd6c757dfb35e9c0c5ad4aee3b16c6feb2da4ee5e005c30c8d
+280 changed texture samples. All ten figures stay inside the source ink.
+G 1 of 31. Contacts among 100 pairs, R23 50 R24 0 minimum clear columns 1
+G 11 of 31. Contacts among 100 pairs, R23 34 R24 0 minimum clear columns 1
+G 12 of 31. Contacts among 100 pairs, R23 27 R24 0 minimum clear columns 1
+G 14 of 31. Contacts among 100 pairs, R23 26 R24 0 minimum clear columns 1
+G 16 of 31. Contacts among 100 pairs, R23 16 R24 0 minimum clear columns 1
+G 18 of 31. Contacts among 100 pairs, R23 7 R24 0 minimum clear columns 1
+G 20 of 31. Contacts among 100 pairs, R23 4 R24 0 minimum clear columns 1
+US 1 direct, cached and two packed copies checked. Renderer tails unchanged.
+US 2 direct, cached and two packed copies checked. Renderer tails unchanged.
+US status mean G at 16/31 and above, labels 21.909, digits 22.421 pair gaps 0 2 2 1 3 2 2
+R23 status mean G at 16/31 and above, labels 20.627, digits 22.257 pair gaps 0 2 2 1 3 2 2
+R24 status mean G at 16/31 and above, labels 20.627, digits 20.716 pair gaps 1 3 2 3 4 3 2
+R24-8 status mean G at 16/31 and above, labels 20.627, digits 20.716 pair gaps 1 3 2 3 4 3 2
+US kid mean G at 16/31 and above, labels 21.909, digits 22.402 pair gaps 0 2 2 2 2 2 3
+R23 kid mean G at 16/31 and above, labels 20.627, digits 22.171 pair gaps 0 2 2 2 2 2 3
+R24 kid mean G at 16/31 and above, labels 20.627, digits 20.764 pair gaps 1 3 2 3 2 2 3
+R24-8 kid mean G at 16/31 and above, labels 20.627, digits 20.764 pair gaps 1 3 2 3 2 2 3
+22 snapshots, 4470 digit draws, 330 final digits, 7918 changed pixels, 996 uncovered pixels, zero unexplained differences.
+Per mode, four continuous Items returns and reopen, paragraph pixels matched on every visit.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+2 MiB, 11 screens checked against stock, 912 registered origins, six Status returns and reopen.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+8 MiB, 11 screens checked against stock, 912 registered origins, six Status returns and reopen.
+11280 card glyph placements and all 11 timing and read traces passed.
+slot 0
+main 130686
+serge 69549
+armor 68541
+kid 68196
+equip 77640
+elements 131007
+allocate 0
+action 0
+ein 0
+book 0
+custom 0
+window 0
+pad 0
+fight 0
+memory 0
+1920 frame pairs, 545619 changed pixels, 68853 uncovered pixels, zero unexplained differences.
+22560 digit instances. Samples per digit 0 through 9 5067 7860 2340 1260 1489 447 1410 930 1034 723
+360 frames. 54 decoded regions, maximum mean RGB error 2.676/255.
+a3fa959f0972e5268fc6c24858f2d29c454697095a52dbdaa4f9e8df0a6cfe36 Chrono_Cross_PS1_Layout_240p_R24_Both_Discs.zip
+a3fa959f0972e5268fc6c24858f2d29c454697095a52dbdaa4f9e8df0a6cfe36 Chrono_Cross_PS1_Layout_240p_R24_Both_Discs.zip
+Chrono_Cross_PS1_Layout_240p_R24.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R24_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R24_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R24_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R24_Disc2.cue: OK
+README.txt: OK
+verify_r24.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  30c9ef13f26a2ae14c6ebf388a54390263e0a4f9e843577fd17103fe1d503b20
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  5229127b0305aecd6c757dfb35e9c0c5ad4aee3b16c6feb2da4ee5e005c30c8d
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

@@ -1,0 +1,53 @@
+US 1 73 sectors including repacks, 1288 bytes spare per staged copy
+K1 cfa9cd700bfbdd20bbcbde36f05fe653ccc3f199e3a31b96ecb9a17f08e0708c cc55633fba5872fdb7ee52705b19179a4dff9be8d0f4a202a9ef3c426b898c9e
+US 2 73 sectors including repacks, 1288 bytes spare per staged copy
+K2 a3f5595646949a9d65f148e91ee0e725e655b017e3f4dc7ff390a4f430412271 e04ad20af6845eb82f2c3a982a759616c287d6d0baba8bd0ac70e21bc1108996
+Equipment {'cells': 7004, 'lines': 405, 'pairs': 6599} no text cell intersects a panel edge or button
+Items {'cells': 4005, 'lines': 181, 'pairs': 3824, 'narrow': 5} no text cell intersects a panel edge or button
+Both disc pairs agree. Changed rows [('Items', 6, 1), ('Items', 6, 2), ('Items', 6, 3), ('Items', 51, 1)]
+R21/R22 per mode, 85 unchanged frames, 2 changed only within the selected text.
+57 Key Items selections including dummy 64, and Equipment 251 per boot.
+160 description lines per RAM size. Stock starts 140 leading t adjustments 20
+A1 adjacent pairs, touches, list-rule crossings 11553 230 389
+R2 adjacent pairs, touches, list-rule crossings 11553 0 389
+R8 adjacent pairs, touches, list-rule crossings 11553 0 389
+Main, 16 temporary names per boot, all letters and digits. RGB565 exact.
+A1 7550 ink pixels, 8 of 80 pairs touch
+R2 4227 ink pixels, 0 of 80 pairs touch
+R8 4227 ink pixels, 0 of 80 pairs touch
+A1 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 0 122012 1762 106
+R2 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 60 68473 1762 0
+R8 cells, single-pass 240p, exact ink, adjacent pairs, touching 1940 60 68473 1762 0
+Main, 778 names per boot, 4668 positions per boot.
+Exact visible ink pixels per run, stock and R19 347033 196937
+Shared-row blank columns over unique directed pairs
+480i [(0, 42), (1, 3125), (2, 447), (3, 163), (4, 62), (5, 4), (6, 1)]
+240p both modes [(1, 3215), (2, 414), (3, 150), (4, 60), (5, 4), (6, 1)]
+Name, panel and pair measurements match the archived R18/R19 tables.
+Per mode, four continuous Items returns and reopen, paragraph pixels matched on every visit.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+2 MiB, 11 screens matched R21, 912 registered origins, six Status returns and reopen.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+8 MiB, 11 screens matched R21, 912 registered origins, six Status returns and reopen.
+11280 card glyph placements and all 11 timing and read traces passed.
+Chrono_Cross_PS1_Layout_240p_R22.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R22_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R22_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R22_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R22_Disc2.cue: OK
+README.txt: OK
+verify_r22.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  cc55633fba5872fdb7ee52705b19179a4dff9be8d0f4a202a9ef3c426b898c9e
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  e04ad20af6845eb82f2c3a982a759616c287d6d0baba8bd0ac70e21bc1108996
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+Matched all 480 Key Items crops in reel to separate description captures.
+15 chapters, 1800 frames. 120 region checks, worst mean RGB error 2.729/255.
+fd2b77ebbd82d3d2c5c3d441ac087fb9e9f5acb960df8befc4897829f5b28f48  Chrono_Cross_PS1_Layout_240p_R22_Both_Discs.zip

@@ -1,0 +1,29 @@
+US 1 801 changed bytes including parity at 144 and 146
+K1 b3ab1744fd68c6909ef65b74fe5220c8723aecc9492c4d867970222d0fae9cd3 adbe65422f5002cd014893e8c63be59df778d068ed929076daead2b90265ab39
+US 2 801 changed bytes including parity at 144 and 146
+K2 0ba4e9c5a24849630a2136d9854a6e10f82c40427523b139fe29424c9db4fb4a 7ce745e189337d7d53be956d19fb9c52d1b7625fdf0e71b20558b9b2dde612b0
+36e11934977945f19b79e293776913bd99801533ece221db2e1b7cd2bd986f17 Chrono_Cross_PS1_Layout_240p_R19_Both_Discs.zip
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  adbe65422f5002cd014893e8c63be59df778d068ed929076daead2b90265ab39
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  7ce745e189337d7d53be956d19fb9c52d1b7625fdf0e71b20558b9b2dde612b0
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+2 MiB R18 and R19 field opens 95 93
+8 MiB R18 and R19 field opens 11 12
+16 cold boots, including two invalidated prefix tests. Both 2 MiB read logs unchanged.
+US 1 and 2 / 2 and experimental 8 MiB. Title strips, both slots, both empty prompts.
+59/35 glyphs with original X and UV, halved Y edges, 3 blank columns before dots.
+2 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+2 MiB status 1103 white runs to zero. Fully black frames 0 in both.
+2 MiB equip 1099 white runs to zero. Fully black frames 1 in both.
+2 MiB use 995 white runs to zero. Fully black frames 2 in both.
+2 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+2 MiB six visits, field returns and reopen. 8926925 draws, zero white runs.
+8 MiB name grid. 106 source cells, 212 draws, 62 lit keys in all 15 frames. Minimum bright pixels 9 M/m 28 23
+8 MiB status 1106 white runs to zero. Fully black frames 0 in both.
+8 MiB equip 1102 white runs to zero. Fully black frames 1 in both.
+8 MiB use 990 white runs to zero. Fully black frames 2 in both.
+8 MiB allocate 0 white runs to zero. Fully black frames 4 in both.
+8 MiB six visits, field returns and reopen. 9408581 draws, zero white runs.
+11 Disc 1 views at 2 MiB. R18 and R19 raw stills identical.
+Expanded card stills match R18 outside the animated cursor.

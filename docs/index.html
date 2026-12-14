@@ -91,7 +91,23 @@
 <tr><th scope="row">Open Equipment</th><td>33 frames</td><td>7 frames</td></tr>
 <tr><th scope="row">Return to field</th><td>21 frames</td><td>9 frames</td></tr>
 </tbody></table></div>
-<p>R48’s mixed-use emulator tests completed 3,328 menu opens, 4,544 selections, and 64 room transitions without a crash. First opens after traveling still reached 94 frames. These figures describe the routes tested, not the whole game.</p>
+<p class="hint">See <a href="#testing">beta testing</a> for the stress runs, cross-emulator coverage, and hardware checklist.</p>
+</div>
+</section>
+
+<section id="testing" class="section" aria-labelledby="testing-title">
+<p class="eyebrow">BETA TESTING</p>
+<h2 id="testing-title">Testing beyond a single emulator</h2>
+<p class="intro">Validation is ongoing across multiple PS1 emulators, with original PlayStation hardware and the MiSTer PSX core as separate targets. Emulator results do not count as hardware passes.</p>
+<div class="why-layout">
+<article class="why-panel-copy">
+<h3>Emulator checks completed</h3>
+<p>Disc 1 checks covered PCSX-ReARMed, Beetle PSX, and a legacy DuckStation libretro core. R48’s stress runs recorded <strong>3,328 menu opens, 4,544 selections, and 64 room transitions</strong> without a crash. All 174 held-X cases passed. The first menu after entering a new area still took up to 94 frames in the routes tested.</p>
+</article>
+<article class="why-panel-copy">
+<h3>Original PS1 and MiSTer: not yet verified</h3>
+<p>The hardware checklist covers standard 2 MB play, fast menu reopens, returning to field control, save/load, and disc swaps. It also checks whether the picture stays locked through menu transitions on CRT and scaler setups. Disc 2 gameplay still needs validation.</p>
+</article>
 </div>
 </section>
 

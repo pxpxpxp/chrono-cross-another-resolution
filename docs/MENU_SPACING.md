@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R23 small numeral tops](../archive/2026-12-02-0888-source/PS1_DIGITS_R23.md) restores the upper curves of 0, 2, 3, 6, 8 and 9. The 22 Disc 1 menu snapshots changed only at predicted digit pixels. Both US builds reproduced and all 11 loading traces matched R22. Hardware and Disc 2 gameplay remain open.
+
 [R22 Key Items indentation](../archive/2026-12-02-0888-source/PS1_INDENT_R22.md) restores the PS1 left edges of Einlanzer and the Medical Book heading. All 586 indexed lines cleared the host panel checks. Disc 1 emulator tests covered four consecutive Items returns in each memory mode. Both US patches reproduced and R21 loading traces matched.
 
 [R21 SLOT baseline](../archive/2026-12-02-0888-source/PS1_CARD_R21.md) aligns the bright strokes of S, O, C and U with the other title card letters. Both discs and both emulator memory modes passed. All 11 loading traces and 22 in-game frames matched R20.

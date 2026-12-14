@@ -1,0 +1,67 @@
+Index 6185 payload 95527 of 96256 unused units 91
+Index 6189 payload 95527 of 96256 unused units 91
+K1 9ff5a4b2eb21becb4eb32287db7355d2e8d21ac0bb5e4ebef28b58907c4c6895 dc0e2618aa755daa40ddc7afc7a7758e933738e8a523a3eef80e9ff292999ed6
+Index 6185 payload 95527 of 96256 unused units 91
+Index 6189 payload 95527 of 96256 unused units 91
+K2 cd8978f4a1efa23d98370310d70fc231ae132269f0a1ae3291d0e387b1ffdd6a e34d3bed1ec93b5c844a1ee33696ef552afabf41eea2f64aec24889ca247005c
+11 top texels changed. Continuous bright tops at G >= 20/31 for all ten digits.
+G 1 of 31, adjacent pairs 00 to 99, contacts before and after 50 50
+G 12 of 31, adjacent pairs 00 to 99, contacts before and after 27 27
+G 14 of 31, adjacent pairs 00 to 99, contacts before and after 26 26
+G 16 of 31, adjacent pairs 00 to 99, contacts before and after 16 16
+G 18 of 31, adjacent pairs 00 to 99, contacts before and after 7 7
+G 20 of 31, adjacent pairs 00 to 99, contacts before and after 4 4
+US 1 direct, cache, two packed copies and renderer tails checked.
+US 2 direct, cache, two packed copies and renderer tails checked.
+22 snapshots, 4470 digit draws, 330 final digits, 252 predicted top-row pixels, zero other differences.
+Per mode, four continuous Items returns and reopen, paragraph pixels matched on every visit.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+2 MiB, 11 screens checked against stock, 912 registered origins, six Status returns and reopen.
+party Serge HP blank columns at slash and before INNATE 6 7 9
+status Serge HP blank columns at slash and before INNATE 6 7 9
+gear Serge HP blank columns at slash and before INNATE 6 7 9
+elements Serge HP blank columns at slash and before INNATE 6 7 9
+8 MiB, 11 screens checked against stock, 912 registered origins, six Status returns and reopen.
+11280 card glyph placements and all 11 timing and read traces passed.
+status Serge HP blank columns at slash and before INNATE 6 7 9
+A1 M.RES. gaps on shared rows 5 4 clear rows below stamina 2
+G2 M.RES. gaps on shared rows 4 5 clear rows below stamina 1
+G8 M.RES. gaps on shared rows 4 5 clear rows below stamina 1
+A1 INNATE gaps [1] contacts 0 of 9
+G2 INNATE gaps [0] contacts 9 of 9
+G8 INNATE gaps [0] contacts 9 of 9
+slot 0
+main 4326
+serge 2502
+armor 2421
+kid 1806
+equip 3240
+elements 4306
+allocate 0
+action 0
+ein 0
+book 0
+custom 0
+window 0
+pad 0
+fight 0
+memory 0
+1920 frame pairs, 18601 changed pixels. All matched digit tops.
+15 chapters, 1800 frames. 120 region checks, worst mean RGB error 2.729/255.
+aaa128b13eb0c7cffefa989e2312dbebf6d38839e56885667b15b3b88a253ff8 Chrono_Cross_PS1_Layout_240p_R23_Both_Discs.zip
+aaa128b13eb0c7cffefa989e2312dbebf6d38839e56885667b15b3b88a253ff8 Chrono_Cross_PS1_Layout_240p_R23_Both_Discs.zip
+Chrono_Cross_PS1_Layout_240p_R23.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R23_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R23_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R23_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R23_Disc2.cue: OK
+README.txt: OK
+verify_r23.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  dc0e2618aa755daa40ddc7afc7a7758e933738e8a523a3eef80e9ff292999ed6
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  e34d3bed1ec93b5c844a1ee33696ef552afabf41eea2f64aec24889ca247005c
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

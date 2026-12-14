@@ -1,8 +1,23 @@
 # Chrono Cross: Another Resolution
 
-Chrono Cross: Another Resolution redraws the PlayStation game’s interlaced menus in 240p for steadier CRT text and fewer display-mode changes on scalers. This repository also preserves development checkpoints and validation notes. **This repository is not a release.** Experimental Test206 was delivered separately with explicit limitations; final visual parity and whole-game/hardware validation remain open. No game, disc, BIOS, save, RAM, texture, or extracted font data is included. MiSTer Main is not modified.
+**Another Resolution redraws Chrono Cross’s interlaced PlayStation menus in native 240p.** That reduces text shimmer on a PVM and avoids the display resync some scalers need on the converted menu paths. The patch also improves menu text spacing and makes many repeat menu loads faster. Display resync and in-game loading are separate improvements.
 
-[Watch the .888 Beta showcase and see what changes in 240p](https://pxpxpxp.github.io/chrono-cross-another-resolution/).
+## Latest public build: 1.5 R48 Beta
+
+[Download R48 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r48.zip) · [Watch stock PS1 vs. R48 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
+
+The ZIP contains a BPS patch and CUE for each disc, plus an M3U playlist. R48 improves repeat menu opens and reuses more artwork after certain menu and room transitions. In matched Fort Dragonia emulator captures, all three Party portraits appeared in **8 frames instead of 123**, and Equipment opened in **7 instead of 33**. First opens after traveling can still take longer.
+
+**Beta scope:** Disc 1 gameplay was tested in software emulation. Disc 2 gameplay, MiSTer, and original PlayStation hardware are not verified. The comparisons do not establish that every 480i switch is gone.
+
+## Install
+
+1. Back up your memory card. Start with clean U.S. single-track MODE2/2352 BINs: Disc 1 CRC32 `A07898CC`; Disc 2 CRC32 `C7F6AB73`.
+2. Apply each BPS to its matching clean disc. Do not stack patches. Name each output BIN exactly as specified in its included CUE.
+3. Boot the CUE or the included M3U at standard 2 MB. Load your in-game save rather than an old emulator save state.
+
+<details>
+<summary>Development archive and rebuild notes</summary>
 
 ## Where to resume
 
@@ -28,6 +43,8 @@ This is a resumable research-source backup, **not yet a clean standalone build**
 
 Read `docs/RESUME.md` before building. Do not run historical scripts indiscriminately: many are superseded experiments. Keep original media and saves read-only; use disposable copies. Validate the exact revision and output hashes before any test patch. Never weaken ownership, bounds, storage, EDC/ECC, or wrong-source guards to force a build.
 
-## Attribution and scope
+</details>
 
-See `THIRD_PARTY_NOTICES.md`. Original Chrono Cross game data and artwork remain the property of their respective owners and are absent here. Upstream project authorship is preserved. No upstream pull request, release, ROM image, or hardware-tested claim is implied.
+## Attribution
+
+This is an unofficial fan project. See [third-party notices](THIRD_PARTY_NOTICES.md) for credits.

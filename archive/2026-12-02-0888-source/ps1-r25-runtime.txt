@@ -1,0 +1,12 @@
+2 MiB, 50 title samples, 53635 other matched menu primitives, 912 US glyph origins, zero off-title differences.
+8 MiB, 50 title samples, 53695 other matched menu primitives, 912 US glyph origins, zero off-title differences.
+2 MiB, six Status returns plus reopen, 13 stable menu headings and unchanged field snapshots.
+2 MiB, differing idle poses matched to independent 1.5 race steps {'H2gear1.ppm': 790}
+8 MiB, six Status returns plus reopen, 13 stable menu headings and unchanged field snapshots.
+8 MiB, differing idle poses matched to independent 1.5 race steps {'H8gear5.ppm': 792}
+C2 1884540 stereo samples, 920833 changed channel samples, no clipping, correlation 0.999699, RMS delta +0.000022 dB.
+C2 2564 steps, 10 matched arrivals, same per-step audio sample counts.
+C2 steady steps for Status, Elements, Equipment 890 28 317 plus 3 dark and 24 fade steps, zero unexplained pixels.
+C8 1884540 stereo samples, 938331 changed channel samples, no clipping, correlation 0.998280, RMS delta -0.000164 dB.
+C8 2564 steps, 10 matched arrivals, same per-step audio sample counts.
+C8 steady steps for Status, Elements, Equipment 1134 28 320 plus 3 dark and 24 fade steps, zero unexplained pixels.

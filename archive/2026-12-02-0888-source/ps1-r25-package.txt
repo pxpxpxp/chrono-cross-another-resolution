@@ -1,0 +1,11 @@
+c3719cc602314a3f950f631622ee1f64d904c4e25cb8c4be7649977c684c758b Chrono_Cross_1.5_Heading_Test.zip
+The package reproduced byte for byte.
+Disc 1 Heading Test BPS 2ded2e91fd057cdc442030e1494969c38a6e0d9cd7992f52b74ec9c5046fa757
+Disc 2 Heading Test BPS e382bf2233998b1dccb97b35a94dbb6e42d2036dd89f479d53d07c314595ece6
+Eight unique entries. CRC, manifest, playlist order and both cue targets passed.
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  b939e92f8bdbac00ef666b1c9d1d31d105b98a9441fbba8d94c6d4de6d261129
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  4e5ea45f9c80989f6a1c8bf69f63f28507b584dad9454fc072c0695f5ebda9fa
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.
+Checker rejected reversed discs and a damaged patch.

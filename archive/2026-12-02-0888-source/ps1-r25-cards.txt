@@ -1,0 +1,2 @@
+20 title and empty-card snapshots identical to 1.5, 11280 mapped US glyph placements.
+Both US discs at 2 and 8 MiB in PCSX-ReARMed. No populated cards or swaps.

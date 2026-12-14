@@ -1,0 +1,12 @@
+5 Current Party Member 123 columns 18 glyphs, full rule and clear letter gaps
+41 Member's Condition 109 columns 17 glyphs, full rule and clear letter gaps
+42 Allocate / Use Elements 133 columns 20 glyphs, full rule and clear letter gaps
+43 Change Equipment 103 columns 15 glyphs, full rule and clear letter gaps
+44 Key Items 53 columns 8 glyphs, full rule and clear letter gaps
+45 Configuration 79 columns 13 glyphs, full rule and clear letter gaps
+46 MEMORY CARD Operations 147 columns 20 glyphs, full rule and clear letter gaps
+Allowed texels 7443 modified texels 5265
+540 renderer checks, all ten pieces, nine modes, three gains, sprite and quad
+378 other WIND cases unchanged
+US Disc 1 resources verified in resident, cache and both compressed copies
+US Disc 2 resources verified in resident, cache and both compressed copies

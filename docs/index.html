@@ -9,17 +9,16 @@
 <script src="title-motion.js" defer></script>
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
-.why-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start;gap:clamp(1.5rem,4vw,3rem);margin-top:1.5rem}
-.why-copy{display:grid;gap:1.25rem;max-width:62ch}
-.why-copy h3{margin:0 0 .4rem;font-size:1.05rem}
-.why-copy p{margin:0;line-height:1.65}
-.why-characters{margin:0;min-width:0}
-.why-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
-.why-cards figure{margin:0;overflow:hidden;border:1px solid #50606a;border-radius:10px;background:#171c21}
-.why-cards img{display:block;width:100%;height:auto}
-.why-cards figcaption{padding:.65rem .75rem;font-weight:700}
-.why-characters>p{margin:.8rem 0 0;line-height:1.5}
-@media(max-width:760px){.why-layout{grid-template-columns:minmax(0,1fr)}.why-characters{max-width:520px}}
+.why-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2.5vw,1.6rem);margin-top:1.55rem}
+.why-panel{display:grid;grid-template-columns:clamp(80px,27%,155px) minmax(0,1fr);align-items:stretch;min-width:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.why-panel figure{margin:0;position:relative;min-height:150px;overflow:hidden;border-right:1px solid var(--line);background:#342417}
+.why-panel figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;border:0;border-radius:0}
+.why-panel figcaption{position:absolute;bottom:0;inset-inline:0;padding:.45rem .55rem;background:linear-gradient(transparent,#15100e 45%);color:#fff0cf;font-weight:700;line-height:1.4}
+.why-panel-copy{padding:clamp(.8rem,2vw,1.4rem)}
+.why-panel h3,.why-note h3{margin:0 0 .4rem;font-size:1.05rem}
+.why-panel p,.why-note p{margin:0;line-height:1.62}
+.why-note{grid-column:1/-1;padding:.2rem .15rem 0;max-width:72ch}
+@media(max-width:760px){.why-layout{grid-template-columns:minmax(0,1fr)}.why-panel figure{min-height:136px}}
 </style>
 </head>
 <body>
@@ -44,18 +43,15 @@
 <p class="eyebrow">WHY 240p</p>
 <h2 id="video-mode-title">One signal, from the field to the menu.</h2>
 <div class="why-layout">
-<div class="why-copy">
-<div><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
-<div><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p. It’s a change to the game, not a filter.</p></div>
-<div><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
-</div>
-<aside class="why-characters" aria-label="Characters from the R48 Status menu">
-<div class="why-cards">
-<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge holding his double-bladed swallow in the Chrono Cross Status menu" loading="lazy"><figcaption>Serge</figcaption></figure>
-<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid holding a dagger in the Chrono Cross Status menu" loading="lazy"><figcaption>Kid</figcaption></figure>
-</div>
-<p class="hint">Character close-ups from the R48 240p Status menu, captured in emulation.</p>
-</aside>
+<article class="why-panel">
+<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the R48 Status menu" loading="lazy"><figcaption>Serge</figcaption></figure>
+<div class="why-panel-copy"><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
+</article>
+<article class="why-panel">
+<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the R48 Status menu" loading="lazy"><figcaption>Kid</figcaption></figure>
+<div class="why-panel-copy"><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p so the field and menu use the same signal. It’s a change to the game, not a scaler filter.</p></div>
+</article>
+<div class="why-note"><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
 </div>
 </section>
 <section id="showcase" class="section">
@@ -67,20 +63,26 @@
 <section id="compare" class="section">
 <p class="eyebrow">STOCK PS1 VS. ANOTHER RESOLUTION</p>
 <h2>Same menus. Different output.</h2>
-<p class="intro">These earlier .888 Beta stills show how the stock 480i menus compare with the patched 240p layouts at standard 2 MB. Watch the reel above for the current R48 build.</p>
+<p class="intro">Disc 1 captures from the same sessions as the R48 showcase. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
 <div class="compare-row">
 <h3>Party menu</h3>
 <div class="compare-grid">
-<figure><img src="party-stock.webp" width="640" height="480" alt="Stock PlayStation Party menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
-<figure><img src="party-k2.webp" width="640" height="480" alt="Patched Party menu in native 240p at standard 2 MB" loading="lazy"><figcaption><strong>Patched · MiSTer PS1 target</strong><span>2 MB · 240p</span></figcaption></figure>
+<figure><img src="r48-party-stock.webp" width="640" height="480" alt="Stock PS1 Party menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
+<figure><img src="r48-party-r48.webp" width="640" height="480" alt="Another Resolution R48 Party menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
+</div></div>
+<div class="compare-row">
+<h3>Status menu</h3>
+<div class="compare-grid">
+<figure><img src="r48-status-stock.webp" width="640" height="480" alt="Stock PS1 Status menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
+<figure><img src="r48-status-r48.webp" width="640" height="480" alt="Another Resolution R48 Status menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
 </div></div>
 <div class="compare-row">
 <h3>Equipment menu</h3>
 <div class="compare-grid">
-<figure><img src="equipment-stock.webp" width="640" height="480" alt="Stock PlayStation Equipment menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
-<figure><img src="equipment-k2.webp" width="640" height="480" alt="Patched Equipment menu in native 240p at standard 2 MB" loading="lazy"><figcaption><strong>Patched · MiSTer PS1 target</strong><span>2 MB · 240p</span></figcaption></figure>
+<figure><img src="r48-equipment-stock.webp" width="640" height="480" alt="Stock PS1 Equipment menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
+<figure><img src="r48-equipment-r48.webp" width="640" height="480" alt="Another Resolution R48 Equipment menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
 </div></div>
-<p class="hint">Video-register checks confirmed stock Equipment in 480i and the patched Equipment capture in progressive mode. Stills show layout and framing; they can’t reproduce interlace shimmer over time.</p>
+<p class="hint">Stills can’t show interlace shimmer or how quickly a scaler locks onto a signal.</p>
 <div class="timings">
 <h3>Menu loads in the R48 beta</h3>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R48 menu load measurements">

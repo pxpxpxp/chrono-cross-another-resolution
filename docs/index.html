@@ -8,6 +8,19 @@
 <link rel="stylesheet" href="style.css">
 <script src="title-motion.js" defer></script>
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
+<style>
+.why-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start;gap:clamp(1.5rem,4vw,3rem);margin-top:1.5rem}
+.why-copy{display:grid;gap:1.25rem;max-width:62ch}
+.why-copy h3{margin:0 0 .4rem;font-size:1.05rem}
+.why-copy p{margin:0;line-height:1.65}
+.why-characters{margin:0;min-width:0}
+.why-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.why-cards figure{margin:0;overflow:hidden;border:1px solid #50606a;border-radius:10px;background:#171c21}
+.why-cards img{display:block;width:100%;height:auto}
+.why-cards figcaption{padding:.65rem .75rem;font-weight:700}
+.why-characters>p{margin:.8rem 0 0;line-height:1.5}
+@media(max-width:760px){.why-layout{grid-template-columns:minmax(0,1fr)}.why-characters{max-width:520px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,10 +43,19 @@
 <section id="video-mode" class="section" aria-labelledby="video-mode-title">
 <p class="eyebrow">WHY 240p</p>
 <h2 id="video-mode-title">One signal, from the field to the menu.</h2>
-<div class="timings">
-<p><strong>What stock does.</strong> The original PlayStation game draws the field in 240p and switches to 480i for menus such as Party and Equipment. In 480i, each refresh draws one of two alternating fields. Thin text can shimmer on a PVM, and a scaler may briefly blank while it locks onto the new signal.</p>
-<p><strong>What Another Resolution changes.</strong> The patch changes the game’s video mode on the converted menu paths and lays out the menus for a native 240p frame. It isn’t a deinterlacing filter or a scaler setting. At Opassa Beach, the layout keeps the bottom commands and clock visible rather than just cropping the old frame. Returning to a 240p field no longer requires the reverse 480i-to-240p switch on those paths.</p>
-<p><strong>What the tests cover.</strong> Earlier video-register checks confirmed progressive output on the patched Party and Equipment screens. This is not a complete audit of both discs or of every scaler.</p>
+<div class="why-layout">
+<div class="why-copy">
+<div><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
+<div><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p. It keeps more than the picture: even the commands and clock at the bottom of the Opassa Beach menu stay visible. It’s a change to the game, not a filter.</p></div>
+<div><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
+</div>
+<aside class="why-characters" aria-label="Characters from the R48 Status menu">
+<div class="why-cards">
+<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge holding his double-bladed swallow in the Chrono Cross Status menu" loading="lazy"><figcaption>Serge</figcaption></figure>
+<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid holding a dagger in the Chrono Cross Status menu" loading="lazy"><figcaption>Kid</figcaption></figure>
+</div>
+<p class="hint">Character close-ups from the R48 240p Status menu, captured in emulation.</p>
+</aside>
 </div>
 </section>
 <section id="showcase" class="section">

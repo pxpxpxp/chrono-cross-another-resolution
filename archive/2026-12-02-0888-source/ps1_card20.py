@@ -35,6 +35,12 @@ def build(source, patch, d):
     check_sectors(source)
     main,font,header,code = modules(patch)
     updated,changes = update(code)
+    return install(source,patch,d,(main,font,header,code),updated,changes)
+
+
+def install(source,patch,d,parts,updated,changes):
+    """Write and verify both overlay copies and their two packed mirrors."""
+    main,font,header,code = parts
     prior = Target(source,patch)
     sectors = Sectors(prior)
     for start in (939,5120):

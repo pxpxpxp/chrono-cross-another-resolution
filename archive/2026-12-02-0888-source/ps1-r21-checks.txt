@@ -1,0 +1,23 @@
+US 1 13 sectors including repacks, 1304 bytes spare per staged copy
+K1 763b16e87aeb98edcf95dc47a87a74fe4f64b893e3439d0e8700abed9a3cefcc 8ce3893b3324444874f3ff3bc5c3a2b3a078ec927131d7d8e9759784ae801cdf
+US 2 13 sectors including repacks, 1304 bytes spare per staged copy
+K2 436b5c82b924488cc0abcfa3829d275890c154f8a3c282b657af29a86f7f51ba cfdf5ab825fc83a26ca9d2089b45e46c90dc4c2ac6cada803a1ddfac0635239b
+16 views x 15 command samples, 11280 placements
+16 SLOT labels in final RGB565 frames, 32 low letters in R20 and zero in R21
+Only S/O/C/U cells differ. Every tested capital and digit spans bright rows 0 to 6.
+All 11 R20 clock and sector logs match, including both incomplete-prefix runs.
+2 MiB Disc 1, 11 frames identical to R20, six Status returns and reopen, 8926925 draws, zero white runs
+8 MiB Disc 1, 11 frames identical to R20, six Status returns and reopen, 9408581 draws, zero white runs
+1b6c667b55cfe8a63d7d51963fc4a5f86065fa5bc7bd541cf893f7943513fc4b Chrono_Cross_PS1_Layout_240p_R21_Both_Discs.zip
+Chrono_Cross_PS1_Layout_240p_R21.m3u: OK
+Chrono_Cross_PS1_Layout_240p_R21_Disc1.bps: OK
+Chrono_Cross_PS1_Layout_240p_R21_Disc1.cue: OK
+Chrono_Cross_PS1_Layout_240p_R21_Disc2.bps: OK
+Chrono_Cross_PS1_Layout_240p_R21_Disc2.cue: OK
+README.txt: OK
+verify_r21.py: OK
+Disc 1 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 1 SHA-256  8ce3893b3324444874f3ff3bc5c3a2b3a078ec927131d7d8e9759784ae801cdf
+Disc 2 passed clean and patch hashes, sector checks and full output CRC.
+Expected patched Disc 2 SHA-256  cfdf5ab825fc83a26ca9d2089b45e46c90dc4c2ac6cada803a1ddfac0635239b
+Inputs checked. Apply each patch directly to its corresponding clean US BIN.

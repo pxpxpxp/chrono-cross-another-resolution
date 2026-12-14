@@ -1,5 +1,7 @@
 # Menu spacing audit
 
+[R21 SLOT baseline](../archive/2026-12-02-0888-source/PS1_CARD_R21.md) aligns the bright strokes of S, O, C and U with the other title card letters. Both discs and both emulator memory modes passed. All 11 loading traces and 22 in-game frames matched R20.
+
 [R20 Continue lettering](../archive/2026-12-02-0888-source/PS1_CARD_R20.md) restores the feet of E, L and 2 in the title card prompts. Both US patches reproduced. Disc 1 menu tests cover all 3,844 letter and digit pairs in Main. Both memory modes retain the [R19 preload](../archive/2026-12-02-0888-source/PS1_PRELOAD_R19.md) timing in the tested runs. Hardware, populated cards and Disc 2 gameplay remain open.
 
 [R18 preflight](../archive/2026-12-02-0888-source/PS1_PREFLIGHT_R18.md) covers live alphabet samples, populated Key Items, gear baselines and the expanded-memory startup delay. The R18 pair is unchanged.

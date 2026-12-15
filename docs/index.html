@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Chrono Cross: Another Resolution R49 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
-<title>Chrono Cross: Another Resolution 1.5 R49 Beta</title>
+<meta name="description" content="Chrono Cross: Another Resolution R50 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
+<title>Chrono Cross: Another Resolution 1.5 R50 Beta</title>
 <link rel="stylesheet" href="style.css?v=49">
 <script src="title-motion.js?v=49" defer></script>
 <script src="comparison.js" defer></script>
@@ -45,7 +45,7 @@
 </h1>
 </section>
 <section class="hero" aria-label="About the 240p patch">
-<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">Version 1.5 · R49</h2><span class="beta">BETA</span><p class="lead">The goal is to remove every 480i mode from Chrono Cross. The patch redraws the game’s interlaced menus in native 240p so the picture stays progressive when you step out of the field and into a menu.</p><p class="lead purpose">On a PVM, alternating 480i fields can make thin lettering shimmer. Keeping both gameplay and menus in 240p also aims to cut the extra delay or black screen a scaler can add when it switches from 240p to 480i entering a menu. That scaler delay is separate from the game's own menu load time. The captures below show the game’s native video modes on the same screens.</p><div class="hero-actions"><a class="button" href="#builds">Download patches</a><a class="button outline" href="#showcase">Watch the showcase</a></div></div>
+<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">Version 1.5 · R50</h2><span class="beta">BETA</span><p class="lead">The goal is to remove every 480i mode from Chrono Cross. The patch redraws the game’s interlaced menus in native 240p so the picture stays progressive when you step out of the field and into a menu.</p><p class="lead purpose">On a PVM, alternating 480i fields can make thin lettering shimmer. Keeping both gameplay and menus in 240p also aims to cut the extra delay or black screen a scaler can add when it switches from 240p to 480i entering a menu. That scaler delay is separate from the game's own menu load time. The captures below show the game’s native video modes on the same screens.</p><div class="hero-actions"><a class="button" href="#builds">Download patches</a><a class="button outline" href="#showcase">Watch the showcase</a></div></div>
 <div class="signal" aria-label="Menu video changes from interlaced 480i to progressive 240p"><span>STOCK MENU</span><b>480i</b><i aria-hidden="true"></i><span>ANOTHER RESOLUTION</span><b>240p</b><p>240p draws the whole menu on each refresh instead of alternating fields, so fine text holds steadier on a PVM.</p></div>
 </section>
 <section id="video-mode" class="section" aria-labelledby="video-mode-title">
@@ -68,30 +68,30 @@
 </section>
 <section id="showcase" class="section">
 <p class="eyebrow">GAMEPLAY REEL</p><h2>See the difference in motion.</h2>
-<p class="intro">Stock PS1 vs. Another Resolution 1.5 R49 at standard 2 MB. These 34 seconds show stock PS1 on top and R49 below. Both Disc 1 runs used identical inputs in PCSX-ReARMed. The game chose a different third party member on each boot.</p>
+<p class="intro">Stock PS1 vs. Another Resolution 1.5 R50 at standard 2 MB. Watch Status exit in 6 frames instead of 80 and the menu reopen in 7 instead of 107. Stock PS1 is on top and R50 below. Both Disc 1 runs used identical inputs in PCSX-ReARMed. The game chose a different third party member on each boot.</p>
 <div class="reel-layout">
 <div>
 <div class="showcase-video">
-<video width="720" height="1280" controls playsinline preload="metadata" poster="r49-poster.webp" aria-label="Stock PlayStation versus Another Resolution R49 at 2 MB">
-  <source src="ps1-vs-r49.mp4" type="video/mp4">
-  <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r49.vtt" default>
-  <a href="ps1-vs-r49.mp4">Open the showcase video</a>
+<video width="720" height="1280" controls playsinline preload="metadata" poster="r50-poster.webp" aria-label="Stock PlayStation versus Another Resolution R50 at 2 MB">
+  <source src="ps1-vs-r50.mp4" type="video/mp4">
+  <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r50.vtt" default>
+  <a href="ps1-vs-r50.mp4">Open the showcase video</a>
 </video>
 </div>
-<p class="hint reel-note"><a href="ps1-vs-r49.mp4">Open the MP4 directly</a> (5.5 MB)</p>
+<p class="hint reel-note"><a href="ps1-vs-r50.mp4">Open the MP4 directly</a> (5.7 MB)</p>
 </div>
 <div class="timings">
-<h3>Menu loads in the R49 beta</h3>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R49 menu load measurements">
+<h3>Menu loads in the R50 beta</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R50 menu load measurements">
 <table><caption>Fort Dragonia · Disc 1 · PCSX-ReARMed<br>Choose a menu action to play that clip.</caption>
-<thead><tr><th scope="col">Frames from input</th><th scope="col">Stock PS1</th><th scope="col">R49 · 2 MB</th></tr></thead><tbody>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=0.000">Open Party</a></th><td>126</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=4.783">Open Status</a></th><td>95</td><td>9</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=7.983">Switch to Kid</a></th><td>127</td><td>9</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=11.433">Exit Status</a></th><td>80</td><td>47</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=15.883">Reopen after Status</a></th><td>107</td><td>14</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=19.833">Quick reopen</a></th><td>108</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=23.833">Reopen after 40 frames</a></th><td>106</td><td>8</td></tr>
+<thead><tr><th scope="col">Frames from input</th><th scope="col">Stock PS1</th><th scope="col">R50 · 2 MB</th></tr></thead><tbody>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=0.000">Open Party</a></th><td>126</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=4.783">Open Status</a></th><td>95</td><td>10</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=7.983">Switch to Kid</a></th><td>127</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=11.433">Exit Status</a></th><td>80</td><td>6</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=15.883">Reopen after Status</a></th><td>107</td><td>7</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=19.833">Quick reopen</a></th><td>108</td><td>7</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r50.mp4#t=23.833">Reopen after 40 frames</a></th><td>106</td><td>7</td></tr>
 </tbody></table></div>
 <p class="hint">Party times end when all three portraits appear. Status times end when the profile text appears. The first open in a new area can take longer.</p>
 <p class="hint">See <a href="#testing">beta testing</a> for the stress runs, cross-emulator coverage, and hardware checklist.</p>
@@ -101,7 +101,7 @@
 <section id="compare" class="section">
 <p class="eyebrow">STOCK PS1 VS. ANOTHER RESOLUTION</p>
 <h2>Same menus. Different output.</h2>
-<p class="intro">These earlier R48 stills illustrate the menu layout retained in R49. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
+<p class="intro">These earlier R48 stills illustrate the menu layout retained in R50. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
 <div class="compare-row">
 <h3>Party menu</h3>
 <div class="compare-grid">
@@ -125,12 +125,12 @@
 
 <section id="testing" class="section" aria-labelledby="testing-title">
 <p class="eyebrow">BETA TESTING</p>
-<h2 id="testing-title">How R49 performed in Fort Dragonia</h2>
-<p class="intro">R49 skips a repeat disc read when a party portrait can be reused. Across 512 matched openings in PCSX-ReARMed, the median dropped from 20 frames on R48 to 15 on R49. After Status it dropped from 26 to 11. After canceling the character picker it rose from 20 to 21.</p>
+<h2 id="testing-title">How R50 performed in Fort Dragonia</h2>
+<p class="intro">R50 keeps the three portraits available while you view Status. In 20 consecutive cycles on Disc 1 in PCSX-ReARMed, returning to Party took 6–8 frames. Reopening from the field took 7–9 frames.</p>
 <div class="why-layout">
 <article class="why-panel-copy">
 <h3>Disc 1 stress test</h3>
-<p>Eight 2 MB sessions completed <strong>2,048 menu openings</strong>. Each checked the portrait area and return to field resolution. The 512 matched openings are part of this total. R49 still needs room transition tests and checks in DuckStation and Beetle PSX.</p>
+<p>We alternated between viewing one profile and switching characters with R1. We pressed Triangle 16 or 30 frames after closing Party. All three portraits matched the reference image each time. Other menus and first visits to new areas can take longer. DuckStation and Beetle PSX checks are still pending.</p>
 </article>
 <article class="why-panel-copy">
 <h3>Original PS1 and MiSTer: not yet verified</h3>
@@ -140,16 +140,16 @@
 </section>
 
 <section id="builds" class="section">
-<p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R49 <span class="beta">BETA</span></h2>
+<p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R50 <span class="beta">BETA</span></h2>
 <aside class="beta-note"><strong>This project is in beta.</strong> Save a backup of your memory card before playing. The scenes and routes shown here were checked in emulation.</aside>
 <article class="featured" style="grid-template-columns:1fr">
-<div><p>R49 speeds up repeat opens after Status and character switches. This download contains matching BPS patches and CUE files for both U.S. discs.</p>
-<p><a class="button" href="another-resolution-1.5-r49.zip" download>Download R49 beta · both discs</a></p>
-<p class="hint">Both patches passed full output checks. Disc 2 matched R48 through the boot and title test. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
+<div><p>R50 speeds up leaving Status and reopening Party after a character switch. This download contains matching BPS patches and CUE files for both U.S. discs.</p>
+<p><a class="button" href="another-resolution-1.5-r50.zip" download>Download R50 beta · both discs</a></p>
+<p class="hint">Both patches passed full output checks. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
 </article>
 </section>
 <section id="install" class="section"><p class="eyebrow">PATCH &amp; PLAY</p><h2>Use your own U.S. discs</h2>
-<div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R49 directly to the clean BINs. Do not stack patches.</li><li>Name the output files to match the included <code>.cue</code> files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
+<div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R50 directly to the clean BINs. Do not stack patches.</li><li>Name the outputs <code>R50-D1.bin</code> and <code>R50-D2.bin</code> and keep them beside the included CUE files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
 <aside><h3>Clean U.S. BIN checks</h3><p>Single-track MODE2/2352. Match the CRC32 before applying a standalone BPS.</p><dl><dt>Disc 1</dt><dd><code>A07898CC</code></dd><dt>Disc 2</dt><dd><code>C7F6AB73</code></dd></dl><p>Use the checksums to identify the correct source discs before patching.</p></aside></div>
 </section>
 </main>

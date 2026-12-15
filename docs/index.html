@@ -6,9 +6,9 @@
 <meta name="description" content="Chrono Cross: Another Resolution R50 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
 <title>Chrono Cross: Another Resolution 1.5 R50 Beta</title>
 <link rel="stylesheet" href="style.css?v=49">
-<script src="title-motion.js?v=49" defer></script>
+<script src="r50-title.js" defer></script>
 <script src="comparison.js" defer></script>
-<style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
+<style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.title-prompt{background:linear-gradient(transparent 66%,#041729 68%,#041729 78%,transparent 80%)}.compare-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.compare-grid a,.compare-grid img{display:block;width:100%;height:auto}@media(max-width:800px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
 .why-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2.5vw,1.6rem);margin-top:1.55rem}
 #video-mode .why-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,1.6vw,1.25rem)}
@@ -33,12 +33,12 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Compare</a><a href="#builds">Build</a><a href="#install">Install</a></nav></header>
+<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Screenshots</a><a href="#builds">Build</a><a href="#install">Install</a></nav></header>
 <main class="wrap" id="main">
 <section class="title-screen" aria-labelledby="project-title">
 <h1 id="project-title">
   <span class="title-frame">
-    <img class="title-capture" src="chrono-cross-title.webp" width="320" height="240" fetchpriority="high" alt="Chrono Cross">
+    <img class="title-capture" src="r50-title.webp" width="320" height="240" fetchpriority="high" alt="Chrono Cross">
     <canvas id="title-motion" width="320" height="240" aria-hidden="true" hidden></canvas>
     <img class="title-lettering title-prompt" src="another-resolution-title-glyphs.webp?v=09a44b3421" width="320" height="240" alt="Another Resolution">
   </span>
@@ -53,15 +53,15 @@
 <h2 id="video-mode-title">One signal, from the field to the menu.</h2>
 <div class="why-layout">
 <article class="why-panel">
-<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the Status menu" loading="lazy"></figure>
+<figure><img src="r50-serge.webp" width="180" height="280" alt="Serge from the Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
 </article>
 <article class="why-panel">
-<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the Status menu" loading="lazy"></figure>
+<figure><img src="r50-kid.webp" width="180" height="280" alt="Kid from the Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p so the field and menu use the same signal. It’s a change to the game, not a scaler filter.</p></div>
 </article>
 <article class="why-panel">
-<figure><img src="status-guile.webp" width="186" height="330" alt="Guile from the Status menu" loading="lazy"></figure>
+<figure><img src="r50-irenes.webp" width="180" height="304" alt="Irenes from the Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
 </article>
 </div>
@@ -72,7 +72,7 @@
 <div class="reel-layout">
 <div>
 <div class="showcase-video">
-<video width="720" height="1280" controls playsinline preload="metadata" poster="r50-poster.webp" aria-label="Stock PlayStation versus Another Resolution R50 at 2 MB">
+<video width="720" height="1280" controls playsinline preload="metadata" poster="r50-preview.webp" aria-label="Stock PlayStation versus Another Resolution R50 at 2 MB">
   <source src="ps1-vs-r50.mp4" type="video/mp4">
   <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r50.vtt" default>
   <a href="ps1-vs-r50.mp4">Open the showcase video</a>
@@ -99,30 +99,14 @@
 </div>
 </section>
 <section id="compare" class="section">
-<p class="eyebrow">STOCK PS1 VS. ANOTHER RESOLUTION</p>
-<h2>Same menus. Different output.</h2>
-<p class="intro">These earlier R48 stills illustrate the menu layout retained in R50. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
-<div class="compare-row">
-<h3>Party menu</h3>
+<p class="eyebrow">R50 · 2 MB · 240p</p>
+<h2>Inside the R50 menus</h2>
+<p class="intro">These screenshots come from U.S. Disc 1 at Fort Dragonia in PCSX-ReARMed. Select a screen to see it at full size.</p>
 <div class="compare-grid">
-<figure><img src="r48-party-stock.webp" width="640" height="480" alt="Stock PS1 Party menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
-<figure><img src="r48-party-r48.webp" width="640" height="480" alt="Another Resolution R48 Party menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
-</div></div>
-<div class="compare-row">
-<h3>Status menu</h3>
-<div class="compare-grid">
-<figure><img src="r48-status-stock.webp" width="640" height="480" alt="Stock PS1 Status menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
-<figure><img src="r48-status-r48.webp" width="640" height="480" alt="Another Resolution R48 Status menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
-</div></div>
-<div class="compare-row">
-<h3>Equipment menu</h3>
-<div class="compare-grid">
-<figure><img src="r48-equipment-stock.webp" width="640" height="480" alt="Stock PS1 Equipment menu in 480i" loading="lazy"><figcaption><strong>Stock PS1</strong><span>2 MB · 480i</span></figcaption></figure>
-<figure><img src="r48-equipment-r48.webp" width="640" height="480" alt="Another Resolution R48 Equipment menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
-</div></div>
-<p class="hint">Stills can’t show interlace shimmer or how quickly a scaler locks onto a signal.</p>
-</section>
-
+<figure><a href="r50-party.webp"><img src="r50-party.webp" width="640" height="480" alt="R50 party with Serge, Kid and Irenes" loading="lazy"></a><figcaption><strong>Party</strong></figcaption></figure>
+<figure><a href="r50-status.webp"><img src="r50-status.webp" width="640" height="480" alt="Serge’s R50 profile and stats" loading="lazy"></a><figcaption><strong>Status</strong></figcaption></figure>
+<figure><a href="r50-equipment.webp"><img src="r50-equipment.webp" width="640" height="480" alt="R50 equipment screen showing Serge’s Silver Swallow" loading="lazy"></a><figcaption><strong>Equipment</strong></figcaption></figure>
+</div></section>
 <section id="testing" class="section" aria-labelledby="testing-title">
 <p class="eyebrow">BETA TESTING</p>
 <h2 id="testing-title">How R50 performed in Fort Dragonia</h2>

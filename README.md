@@ -4,7 +4,7 @@
 
 ## Latest public build: 1.5 R48 Beta
 
-[Download R48 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r48.zip) · [Watch stock PS1 vs. R48 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
+[Download R48 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r48.zip) · [Watch stock PS1 vs. R48 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Direct MP4](https://pxpxpxp.github.io/chrono-cross-another-resolution/ps1-vs-r48.mp4?v=b6ab9b87) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
 
 The ZIP contains a BPS patch and CUE for each disc, plus an M3U playlist. R48 improves repeat menu opens and reuses more artwork after certain menu and room transitions. In matched Fort Dragonia emulator captures, all three Party portraits appeared in **8 frames instead of 123**, and Equipment opened in **7 instead of 33**. First opens after traveling can still take longer.
 

@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Chrono Cross: Another Resolution R48 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
 <title>Chrono Cross: Another Resolution 1.5 R48 Beta</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=48-reel">
 <script src="title-motion.js" defer></script>
+<script src="comparison.js" defer></script>
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
 .why-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2.5vw,1.6rem);margin-top:1.55rem}
@@ -56,9 +57,38 @@
 </section>
 <section id="showcase" class="section">
 <p class="eyebrow">GAMEPLAY REEL</p><h2>See the difference in motion.</h2>
-<p class="intro">Stock PS1 vs. Another Resolution 1.5 R48 at standard 2 MB. The 51-second comparison uses Disc 1 footage from software emulation, not an original console or MiSTer recording.</p>
-<div class="showcase-video"><video width="720" height="1280" controls playsinline preload="metadata" poster="r48-poster.webp" aria-label="Stock PlayStation versus Another Resolution R48 at 2 MB"><source src="ps1-vs-r48.mp4" type="video/mp4"><a href="ps1-vs-r48.mp4">Open the showcase video</a></video></div>
-<p class="hint reel-note"><a href="ps1-vs-r48.mp4">Open the MP4 directly</a></p>
+<p class="intro">Stock PS1 vs. Another Resolution 1.5 R48 at standard 2 MB. The 51-second comparison uses Disc 1 footage captured in PCSX-ReARMed. Stock PS1 appears on top and R48 below.</p>
+<div class="reel-layout">
+<div>
+<div class="showcase-video">
+<video width="720" height="1280" controls playsinline preload="metadata" poster="r48-poster.webp" aria-label="Stock PlayStation versus Another Resolution R48 at 2 MB">
+  <source src="ps1-vs-r48.mp4?v=b6ab9b87" type="video/mp4">
+  <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r48.vtt" default>
+  <a href="ps1-vs-r48.mp4?v=b6ab9b87">Open the showcase video</a>
+</video>
+</div>
+<p class="hint reel-note"><a href="ps1-vs-r48.mp4?v=b6ab9b87">Open the MP4 directly</a> · <a href="ps1-vs-r48-small.mp4">Smaller MP4 (6 MB)</a></p>
+</div>
+<div class="timings">
+<h3>Menu loads in the R48 beta</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R48 menu load measurements">
+<table><caption>Fort Dragonia · Disc 1 · PCSX-ReARMed<br>Choose a menu action to play that clip.</caption>
+<thead><tr><th scope="col">Frames from input</th><th scope="col">Stock PS1</th><th scope="col">R48 · 2 MB</th></tr></thead><tbody>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=0.000">Quick reopen</a></th><td>102</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=3.584">All three Party portraits</a></th><td>123</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=7.334">Open Status</a></th><td>93</td><td>9</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=10.817">Switch to Kid</a></th><td>125</td><td>9</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=14.484">Exit Status</a></th><td>43</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=17.400">Return to field</a></th><td>21</td><td>9</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=20.117">Reopen after Status</a></th><td>104</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=23.567">Open Equipment</a></th><td>33</td><td>7</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=26.467">Exit Equipment</a></th><td>33</td><td>6</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=31.650">Reopen after Equipment</a></th><td>103</td><td>8</td></tr>
+</tbody></table></div>
+<p class="hint">For the quick reopen, Triangle was pressed 30 frames after closing the menu. The first open in a new area can take longer.</p>
+<p class="hint">See <a href="#testing">beta testing</a> for the stress runs, cross-emulator coverage, and hardware checklist.</p>
+</div>
+</div>
 </section>
 <section id="compare" class="section">
 <p class="eyebrow">STOCK PS1 VS. ANOTHER RESOLUTION</p>
@@ -83,16 +113,6 @@
 <figure><img src="r48-equipment-r48.webp" width="640" height="480" alt="Another Resolution R48 Equipment menu in native 240p" loading="lazy"><figcaption><strong>Another Resolution R48</strong><span>2 MB · 240p</span></figcaption></figure>
 </div></div>
 <p class="hint">Stills can’t show interlace shimmer or how quickly a scaler locks onto a signal.</p>
-<div class="timings">
-<h3>Menu loads in the R48 beta</h3>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R48 menu load measurements">
-<table><caption>Fort Dragonia · matched Disc 1 PCSX-ReARMed captures</caption><thead><tr><th scope="col">Measurement</th><th scope="col">Stock PS1</th><th scope="col">R48 · 2 MB</th></tr></thead><tbody>
-<tr><th scope="row">All three Party portraits</th><td>123 frames</td><td>8 frames</td></tr>
-<tr><th scope="row">Open Equipment</th><td>33 frames</td><td>7 frames</td></tr>
-<tr><th scope="row">Return to field</th><td>21 frames</td><td>9 frames</td></tr>
-</tbody></table></div>
-<p class="hint">See <a href="#testing">beta testing</a> for the stress runs, cross-emulator coverage, and hardware checklist.</p>
-</div>
 </section>
 
 <section id="testing" class="section" aria-labelledby="testing-title">

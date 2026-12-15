@@ -2,11 +2,13 @@
 
 **Another Resolution redraws Chrono Cross’s interlaced PlayStation menus in native 240p.** That reduces text shimmer on a PVM and avoids the display resync some scalers need on the converted menu paths. The patch also improves menu text spacing and makes many repeat menu loads faster. Display resync and in-game loading are separate improvements.
 
-## Latest public build: 1.5 R48 Beta
+## Latest public build: 1.5 R49 Beta
 
-[Download R48 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r48.zip) · [Watch stock PS1 vs. R48 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Direct MP4](https://pxpxpxp.github.io/chrono-cross-another-resolution/ps1-vs-r48.mp4?v=b6ab9b87) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
+[Download R49 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r49.zip) · [Watch stock PS1 vs. R49 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Direct MP4](https://pxpxpxp.github.io/chrono-cross-another-resolution/ps1-vs-r49.mp4) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
 
-The ZIP contains a BPS patch and CUE for each disc, plus an M3U playlist. R48 improves repeat menu opens and reuses more artwork after certain menu and room transitions. In matched Fort Dragonia emulator captures, all three Party portraits appeared in **8 frames instead of 123**, and Equipment opened in **7 instead of 33**. First opens after traveling can still take longer.
+The ZIP contains a BPS patch and CUE for each U.S. disc, an M3U playlist, verification tools and test data. R49 reuses a party portrait to avoid a repeat read. In the video, all three portraits appeared in **8 frames on R49 and 126 on stock PS1**. The two runs used identical inputs and had different third party members.
+
+In 512 matched Disc 1 openings on PCSX-ReARMed, the median fell from 20 frames on R48 to 15 on R49. Reopening after Status improved from 26 to 11 frames. Canceling the character picker cost one extra frame at the median. The comparison is part of 2,048 completed R49 openings in Fort Dragonia.
 
 **Beta scope:** Disc 1 gameplay was tested in software emulation. Disc 2 gameplay, MiSTer, and original PlayStation hardware are not verified. The comparisons do not establish that every 480i switch is gone.
 

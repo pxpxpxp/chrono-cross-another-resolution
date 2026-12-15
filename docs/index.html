@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Chrono Cross: Another Resolution R48 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
-<title>Chrono Cross: Another Resolution 1.5 R48 Beta</title>
-<link rel="stylesheet" href="style.css?v=48-reel">
-<script src="title-motion.js" defer></script>
+<meta name="description" content="Chrono Cross: Another Resolution R49 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
+<title>Chrono Cross: Another Resolution 1.5 R49 Beta</title>
+<link rel="stylesheet" href="style.css?v=49">
+<script src="title-motion.js?v=49" defer></script>
 <script src="comparison.js" defer></script>
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
@@ -43,10 +43,9 @@
     <img class="title-lettering title-prompt" src="another-resolution-title-glyphs.webp?v=09a44b3421" width="320" height="240" alt="Another Resolution">
   </span>
 </h1>
-<button class="motion-toggle" id="motion-toggle" aria-controls="title-motion" hidden type="button">Pause title animation</button>
 </section>
 <section class="hero" aria-label="About the 240p patch">
-<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">Version 1.5 · R48</h2><span class="beta">BETA</span><p class="lead">The goal is to remove every 480i mode from Chrono Cross. The patch redraws the game’s interlaced menus in native 240p so the picture stays progressive when you step out of the field and into a menu.</p><p class="lead purpose">On a PVM, alternating 480i fields can make thin lettering shimmer. Keeping both gameplay and menus in 240p also aims to cut the extra delay or black screen a scaler can add when it switches from 240p to 480i entering a menu. That scaler delay is separate from the game's own menu load time. The captures below show the game’s native video modes on the same screens.</p><div class="hero-actions"><a class="button" href="#builds">Download patches</a><a class="button outline" href="#showcase">Watch the showcase</a></div></div>
+<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">Version 1.5 · R49</h2><span class="beta">BETA</span><p class="lead">The goal is to remove every 480i mode from Chrono Cross. The patch redraws the game’s interlaced menus in native 240p so the picture stays progressive when you step out of the field and into a menu.</p><p class="lead purpose">On a PVM, alternating 480i fields can make thin lettering shimmer. Keeping both gameplay and menus in 240p also aims to cut the extra delay or black screen a scaler can add when it switches from 240p to 480i entering a menu. That scaler delay is separate from the game's own menu load time. The captures below show the game’s native video modes on the same screens.</p><div class="hero-actions"><a class="button" href="#builds">Download patches</a><a class="button outline" href="#showcase">Watch the showcase</a></div></div>
 <div class="signal" aria-label="Menu video changes from interlaced 480i to progressive 240p"><span>STOCK MENU</span><b>480i</b><i aria-hidden="true"></i><span>ANOTHER RESOLUTION</span><b>240p</b><p>240p draws the whole menu on each refresh instead of alternating fields, so fine text holds steadier on a PVM.</p></div>
 </section>
 <section id="video-mode" class="section" aria-labelledby="video-mode-title">
@@ -54,11 +53,11 @@
 <h2 id="video-mode-title">One signal, from the field to the menu.</h2>
 <div class="why-layout">
 <article class="why-panel">
-<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the R48 Status menu" loading="lazy"></figure>
+<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
 </article>
 <article class="why-panel">
-<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the R48 Status menu" loading="lazy"></figure>
+<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p so the field and menu use the same signal. It’s a change to the game, not a scaler filter.</p></div>
 </article>
 <article class="why-panel">
@@ -69,35 +68,32 @@
 </section>
 <section id="showcase" class="section">
 <p class="eyebrow">GAMEPLAY REEL</p><h2>See the difference in motion.</h2>
-<p class="intro">Stock PS1 vs. Another Resolution 1.5 R48 at standard 2 MB. The 51-second comparison uses Disc 1 footage captured in PCSX-ReARMed. Stock PS1 appears on top and R48 below.</p>
+<p class="intro">Stock PS1 vs. Another Resolution 1.5 R49 at standard 2 MB. These 34 seconds show stock PS1 on top and R49 below. Both Disc 1 runs used identical inputs in PCSX-ReARMed. The game chose a different third party member on each boot.</p>
 <div class="reel-layout">
 <div>
 <div class="showcase-video">
-<video width="720" height="1280" controls playsinline preload="metadata" poster="r48-poster.webp" aria-label="Stock PlayStation versus Another Resolution R48 at 2 MB">
-  <source src="ps1-vs-r48.mp4?v=b6ab9b87" type="video/mp4">
-  <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r48.vtt" default>
-  <a href="ps1-vs-r48.mp4?v=b6ab9b87">Open the showcase video</a>
+<video width="720" height="1280" controls playsinline preload="metadata" poster="r49-poster.webp" aria-label="Stock PlayStation versus Another Resolution R49 at 2 MB">
+  <source src="ps1-vs-r49.mp4" type="video/mp4">
+  <track kind="chapters" srclang="en" label="Menu actions" src="ps1-vs-r49.vtt" default>
+  <a href="ps1-vs-r49.mp4">Open the showcase video</a>
 </video>
 </div>
-<p class="hint reel-note"><a href="ps1-vs-r48.mp4?v=b6ab9b87">Open the MP4 directly</a> · <a href="ps1-vs-r48-small.mp4">Smaller MP4 (6 MB)</a></p>
+<p class="hint reel-note"><a href="ps1-vs-r49.mp4">Open the MP4 directly</a> (5.5 MB)</p>
 </div>
 <div class="timings">
-<h3>Menu loads in the R48 beta</h3>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R48 menu load measurements">
+<h3>Menu loads in the R49 beta</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Stock versus R49 menu load measurements">
 <table><caption>Fort Dragonia · Disc 1 · PCSX-ReARMed<br>Choose a menu action to play that clip.</caption>
-<thead><tr><th scope="col">Frames from input</th><th scope="col">Stock PS1</th><th scope="col">R48 · 2 MB</th></tr></thead><tbody>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=0.000">Quick reopen</a></th><td>102</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=3.584">All three Party portraits</a></th><td>123</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=7.334">Open Status</a></th><td>93</td><td>9</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=10.817">Switch to Kid</a></th><td>125</td><td>9</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=14.484">Exit Status</a></th><td>43</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=17.400">Return to field</a></th><td>21</td><td>9</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=20.117">Reopen after Status</a></th><td>104</td><td>8</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=23.567">Open Equipment</a></th><td>33</td><td>7</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=26.467">Exit Equipment</a></th><td>33</td><td>6</td></tr>
-<tr><th scope="row"><a href="ps1-vs-r48.mp4?v=b6ab9b87#t=31.650">Reopen after Equipment</a></th><td>103</td><td>8</td></tr>
+<thead><tr><th scope="col">Frames from input</th><th scope="col">Stock PS1</th><th scope="col">R49 · 2 MB</th></tr></thead><tbody>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=0.000">Open Party</a></th><td>126</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=4.783">Open Status</a></th><td>95</td><td>9</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=7.983">Switch to Kid</a></th><td>127</td><td>9</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=11.433">Exit Status</a></th><td>80</td><td>47</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=15.883">Reopen after Status</a></th><td>107</td><td>14</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=19.833">Quick reopen</a></th><td>108</td><td>8</td></tr>
+<tr><th scope="row"><a href="ps1-vs-r49.mp4#t=23.833">Reopen after 40 frames</a></th><td>106</td><td>8</td></tr>
 </tbody></table></div>
-<p class="hint">For the quick reopen, Triangle was pressed 30 frames after closing the menu. The first open in a new area can take longer.</p>
+<p class="hint">Party times end when all three portraits appear. Status times end when the profile text appears. The first open in a new area can take longer.</p>
 <p class="hint">See <a href="#testing">beta testing</a> for the stress runs, cross-emulator coverage, and hardware checklist.</p>
 </div>
 </div>
@@ -105,7 +101,7 @@
 <section id="compare" class="section">
 <p class="eyebrow">STOCK PS1 VS. ANOTHER RESOLUTION</p>
 <h2>Same menus. Different output.</h2>
-<p class="intro">Disc 1 captures from the same sessions as the R48 showcase. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
+<p class="intro">These earlier R48 stills illustrate the menu layout retained in R49. Both sides run at standard 2 MB in PCSX-ReARMed. Party members and inventory can differ; these stills show menu layout and text, not a hardware comparison.</p>
 <div class="compare-row">
 <h3>Party menu</h3>
 <div class="compare-grid">
@@ -129,12 +125,12 @@
 
 <section id="testing" class="section" aria-labelledby="testing-title">
 <p class="eyebrow">BETA TESTING</p>
-<h2 id="testing-title">Testing beyond a single emulator</h2>
-<p class="intro">Validation is ongoing across multiple PS1 emulators, with original PlayStation hardware and the MiSTer PSX core as separate targets. Emulator results do not count as hardware passes.</p>
+<h2 id="testing-title">How R49 performed in Fort Dragonia</h2>
+<p class="intro">R49 skips a repeat disc read when a party portrait can be reused. Across 512 matched openings in PCSX-ReARMed, the median dropped from 20 frames on R48 to 15 on R49. After Status it dropped from 26 to 11. After canceling the character picker it rose from 20 to 21.</p>
 <div class="why-layout">
 <article class="why-panel-copy">
-<h3>Emulator checks completed</h3>
-<p>Disc 1 checks covered PCSX-ReARMed, Beetle PSX, and a legacy DuckStation libretro core. R48’s stress runs recorded <strong>3,328 menu opens, 4,544 selections, and 64 room transitions</strong> without a crash. All 174 held-X cases passed. The first menu after entering a new area still took up to 94 frames in the routes tested.</p>
+<h3>Disc 1 stress test</h3>
+<p>Eight 2 MB sessions completed <strong>2,048 menu openings</strong>. Each checked the portrait area and return to field resolution. The 512 matched openings are part of this total. R49 still needs room transition tests and checks in DuckStation and Beetle PSX.</p>
 </article>
 <article class="why-panel-copy">
 <h3>Original PS1 and MiSTer: not yet verified</h3>
@@ -144,16 +140,16 @@
 </section>
 
 <section id="builds" class="section">
-<p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R48 <span class="beta">BETA</span></h2>
+<p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R49 <span class="beta">BETA</span></h2>
 <aside class="beta-note"><strong>This project is in beta.</strong> Save a backup of your memory card before playing. The scenes and routes shown here were checked in emulation.</aside>
 <article class="featured" style="grid-template-columns:1fr">
-<div><p>R48 improves repeat menu loads while retaining the 240p layouts. This download contains matching BPS patches and CUE files for both U.S. discs.</p>
-<p><a class="button" href="another-resolution-1.5-r48.zip" download>Download R48 beta · both discs</a></p>
-<p class="hint">Gameplay testing covered Disc 1 in emulation. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
+<div><p>R49 speeds up repeat opens after Status and character switches. This download contains matching BPS patches and CUE files for both U.S. discs.</p>
+<p><a class="button" href="another-resolution-1.5-r49.zip" download>Download R49 beta · both discs</a></p>
+<p class="hint">Both patches passed full output checks. Disc 2 matched R48 through the boot and title test. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
 </article>
 </section>
 <section id="install" class="section"><p class="eyebrow">PATCH &amp; PLAY</p><h2>Use your own U.S. discs</h2>
-<div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R48 directly to the clean BINs. Do not stack patches.</li><li>Name the output files to match the included <code>.cue</code> files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
+<div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R49 directly to the clean BINs. Do not stack patches.</li><li>Name the output files to match the included <code>.cue</code> files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
 <aside><h3>Clean U.S. BIN checks</h3><p>Single-track MODE2/2352. Match the CRC32 before applying a standalone BPS.</p><dl><dt>Disc 1</dt><dd><code>A07898CC</code></dd><dt>Disc 2</dt><dd><code>C7F6AB73</code></dd></dl><p>Use the checksums to identify the correct source discs before patching.</p></aside></div>
 </section>
 </main>

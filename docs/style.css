@@ -11,9 +11,6 @@
 .title-frame{display:block;position:relative;width:min(100%,640px);margin-inline:auto;border:1px solid #426b85;box-shadow:0 18px 44px #030a1880}
 .title-frame .title-capture{width:100%;margin:0;border:0;box-shadow:none}
 #title-motion{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
-.motion-toggle{margin-top:.9rem;font:inherit;font-size:.88rem;color:var(--muted);background:#0c192d;border:1px solid var(--line);border-radius:.24rem;padding:.22rem .65rem;cursor:pointer}
-.motion-toggle:hover{color:var(--ice);border-color:var(--teal)}
-.motion-toggle:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .title-prompt{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;image-rendering:pixelated;filter:none}
 
 .reel-layout{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start;gap:clamp(1rem,3vw,2.5rem)}

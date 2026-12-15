@@ -1,14 +1,12 @@
 (() => {
   "use strict";
   const canvas = document.getElementById("title-motion");
-  const button = document.getElementById("motion-toggle");
   const ctx = canvas.getContext("2d", {alpha:false});
   if (!ctx) return;
   const preference = matchMedia("(prefers-reduced-motion: reduce)");
   const interval = 1000 / 15;
   let atlas = [], count = 0, loading = false, visible = false;
   let paused = preference.matches, frame = 0, next = null, request = 0;
-  const showLabel = () => { button.textContent = paused ? "Play title animation" : "Pause title animation"; };
   const draw = () => {
     const tile = frame % 36;
     ctx.drawImage(atlas[Math.floor(frame / 36)], (tile % 6) * 320, Math.floor(tile / 6) * 240,
@@ -46,7 +44,7 @@
       count = config.frames;
       sync();
     } catch {
-      button.hidden = true; // Keep the original, static title image if media fails.
+      canvas.hidden = true; // Keep the original, static title image if media fails.
     }
   }
   function sync() {
@@ -59,11 +57,8 @@
     if (!atlas.length) { load(); return; }
     if (!request) request = requestAnimationFrame(tick);
   }
-  button.addEventListener("click", () => { paused = !paused; showLabel(); sync(); });
-  preference.addEventListener("change", () => { paused = preference.matches; if (paused) canvas.hidden = true; showLabel(); sync(); });
+  preference.addEventListener("change", () => { paused = preference.matches; if (paused) canvas.hidden = true; sync(); });
   document.addEventListener("visibilitychange", sync);
-  showLabel();
-  button.hidden = false;
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(canvas.parentElement);
   } else { visible = true; sync(); }

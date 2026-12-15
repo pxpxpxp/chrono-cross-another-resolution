@@ -11,15 +11,24 @@
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:440px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
 .why-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2.5vw,1.6rem);margin-top:1.55rem}
-.why-panel{display:grid;grid-template-columns:clamp(80px,27%,155px) minmax(0,1fr);align-items:stretch;min-width:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px}
-.why-panel figure{margin:0;position:relative;min-height:150px;overflow:hidden;border-right:1px solid var(--line);background:#342417}
+#video-mode .why-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,1.6vw,1.25rem)}
+.why-panel{display:grid;grid-template-columns:32% minmax(0,1fr);align-items:stretch;min-width:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.why-panel figure{margin:0;position:relative;min-height:198px;overflow:hidden;border-right:1px solid var(--line);background:#342417}
 .why-panel figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;border:0;border-radius:0}
-.why-panel figcaption{position:absolute;bottom:0;inset-inline:0;padding:.45rem .55rem;background:linear-gradient(transparent,#15100e 45%);color:#fff0cf;font-weight:700;line-height:1.4}
+.why-panel:first-child img{object-position:45% 50%}
 .why-panel-copy{padding:clamp(.8rem,2vw,1.4rem)}
-.why-panel h3,.why-note h3{margin:0 0 .4rem;font-size:1.05rem}
-.why-panel p,.why-note p{margin:0;line-height:1.62}
-.why-note{grid-column:1/-1;padding:.2rem .15rem 0;max-width:72ch}
-@media(max-width:760px){.why-layout{grid-template-columns:minmax(0,1fr)}.why-panel figure{min-height:136px}}
+.why-panel .why-panel-copy{padding:1rem;align-self:center}
+.why-panel h3{margin:0 0 .5rem;font-size:1.05rem}
+.why-panel p{margin:0;line-height:1.55}
+@media(max-width:1040px){
+  #video-mode .why-layout{grid-template-columns:minmax(0,1fr)}
+  .why-panel{grid-template-columns:clamp(90px,27%,110px) minmax(0,1fr)}
+}
+@media(max-width:760px){.why-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:399px){
+  .why-panel .why-panel-copy{padding:.75rem}
+  .why-panel p{font-size:.94rem;line-height:1.48}
+}
 </style>
 </head>
 <body>
@@ -45,14 +54,17 @@
 <h2 id="video-mode-title">One signal, from the field to the menu.</h2>
 <div class="why-layout">
 <article class="why-panel">
-<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the R48 Status menu" loading="lazy"><figcaption>Serge</figcaption></figure>
+<figure><img src="r48-serge.webp" width="330" height="296" alt="Serge from the R48 Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>Why stock menus shimmer</h3><p>Chrono Cross draws the field in 240p, then switches to 480i for menus such as Party and Equipment. Thin text can shimmer on a CRT, and some scalers briefly blank while they lock onto the new signal.</p></div>
 </article>
 <article class="why-panel">
-<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the R48 Status menu" loading="lazy"><figcaption>Kid</figcaption></figure>
+<figure><img src="r48-kid.webp" width="330" height="296" alt="Kid from the R48 Status menu" loading="lazy"></figure>
 <div class="why-panel-copy"><h3>What the patch changes</h3><p>Another Resolution redraws the converted menus in native 240p so the field and menu use the same signal. It’s a change to the game, not a scaler filter.</p></div>
 </article>
-<div class="why-note"><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
+<article class="why-panel">
+<figure><img src="status-guile.webp" width="186" height="330" alt="Guile from the Status menu" loading="lazy"></figure>
+<div class="why-panel-copy"><h3>What we’ve checked</h3><p>Video-register checks confirmed progressive output on the patched Party and Equipment screens. That’s not a complete audit of both discs or every scaler. Signal changes and the game’s own loading time are separate.</p></div>
+</article>
 </div>
 </section>
 <section id="showcase" class="section">

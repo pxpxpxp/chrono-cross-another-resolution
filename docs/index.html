@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Chrono Cross: Another Resolution R50 Beta. Native 240p menus, faster repeat loads, and patches for both U.S. PlayStation discs.">
-<title>Chrono Cross: Another Resolution 1.5 R50 Beta</title>
+<meta name="description" content="Download Another Resolution R51 D42a for Chrono Cross. Try the six-pixel Party menu on a 2 MB PlayStation setup with patches for both U.S. discs.">
+<title>Chrono Cross: Another Resolution · R51 D42a</title>
 <link rel="stylesheet" href="style.css?v=49">
 <script src="r50-title.js" defer></script>
 <script src="comparison.js" defer></script>
+<script src="r51-d42a.js" defer></script>
 <style>.showcase-video video {display:block;width:100%;max-width:420px;height:auto;aspect-ratio:9/16;margin-inline:auto}.title-prompt{background:linear-gradient(transparent 66%,#041729 68%,#041729 78%,transparent 80%)}.compare-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.compare-grid a,.compare-grid img{display:block;width:100%;height:auto}@media(max-width:800px){.compare-grid{grid-template-columns:1fr}}</style>
 <style>
 .why-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2.5vw,1.6rem);margin-top:1.55rem}
@@ -30,10 +31,27 @@
   .why-panel p{font-size:.94rem;line-height:1.48}
 }
 </style>
+<style>
+#builds .featured{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.25rem)}
+#builds h3{font:500 clamp(1.65rem,3.1vw,2.45rem)/1.15 Georgia,serif;margin:.4rem 0}
+#builds .featured .hint{font-size:.92rem;margin:.6rem 0 0}
+#builds .featured img{image-rendering:pixelated}
+#builds .featured figcaption{margin-top:.5rem}
+#builds .button{text-align:center;line-height:1.35}
+#manual-d42a{margin-top:1rem;overflow-wrap:anywhere;font-size:.9rem}#manual-d42a summary{color:var(--teal);cursor:pointer}#get-d42a[aria-busy]{cursor:progress;opacity:.8}
+#builds .previous{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1.2rem}
+#builds .previous p{margin:0}
+#builds .previous strong{color:var(--ice)}
+#builds .previous a{white-space:normal}
+#install details{margin:1.2rem 0}
+#install summary{color:var(--teal);font-weight:700;cursor:pointer}
+@media(max-width:820px){#builds .featured{grid-template-columns:minmax(0,1fr)}#builds .featured figure{order:2}}
+@media(max-width:480px){#builds .button{display:block;width:100%}nav{font-size:.9rem;gap:.65rem}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Screenshots</a><a href="#builds">Build</a><a href="#install">Install</a></nav></header>
+<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Screenshots</a><a href="#builds">Downloads</a><a href="#install">Install</a></nav></header>
 <main class="wrap" id="main">
 <section class="title-screen" aria-labelledby="project-title">
 <h1 id="project-title">
@@ -45,8 +63,30 @@
 </h1>
 </section>
 <section class="hero" aria-label="About the 240p patch">
-<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">Version 1.5 · R50</h2><span class="beta">BETA</span><p class="lead">The goal is to remove every 480i mode from Chrono Cross. The patch redraws the game’s interlaced menus in native 240p so the picture stays progressive when you step out of the field and into a menu.</p><p class="lead purpose">On a PVM, alternating 480i fields can make thin lettering shimmer. Keeping both gameplay and menus in 240p also aims to cut the extra delay or black screen a scaler can add when it switches from 240p to 480i entering a menu. That scaler delay is separate from the game's own menu load time. The captures below show the game’s native video modes on the same screens.</p><div class="hero-actions"><a class="button" href="#builds">Download patches</a><a class="button outline" href="#showcase">Watch the showcase</a></div></div>
+<div><p class="eyebrow">PLAYSTATION · 4:3 · NATIVE 240p</p><h2 class="hero-release">R51 · D42a</h2><span class="beta">TEST BUILD</span><p class="lead">Another Resolution redraws the interlaced menus in Chrono Cross at 240p. On a CRT, small letters stay steady. On a scaler, opening a converted menu avoids a switch to 480i.</p>
+<p class="lead purpose">D42a brings the lettering from name confirmation to all six Party commands and keeps the first battle fix from D41a.</p>
+<div class="hero-actions"><a class="button" href="#builds">Get D42a</a><a class="button outline" href="#showcase">Watch R50 vs. PS1</a></div></div>
 <div class="signal" aria-label="Menu video changes from interlaced 480i to progressive 240p"><span>STOCK MENU</span><b>480i</b><i aria-hidden="true"></i><span>ANOTHER RESOLUTION</span><b>240p</b><p>240p draws the whole menu on each refresh instead of alternating fields, so fine text holds steadier on a PVM.</p></div>
+</section>
+<section id="builds" class="section" aria-labelledby="newbuild">
+<p class="eyebrow">R51 · D42a · 2 MB</p>
+<h2 id="newbuild">A smaller typeface for Party</h2>
+<article class="featured">
+<figure><a href="r51-d42a-party.png"><img src="r51-d42a-party.png" width="1280" height="960" alt="D42a Party menu showing Status highlighted in gold above Elements, Equip., Items, Customize and Save/Load"></a>
+<figcaption>Disc 1 · Opening dream · PCSX-ReARMed at 240p</figcaption></figure>
+<div><p class="eyebrow">U.S. PLAYSTATION · BOTH DISCS</p>
+<h3>R51 D42a <span class="beta">TEST BUILD</span></h3>
+<p>The new six-pixel labels give each command more room above its underline. Open the screenshot to inspect the lettering at full size.</p>
+<p><a class="button" href="#manual-d42a" id="get-d42a">Download D42a · 28.4 MB</a></p>
+<div id="d42a-status" class="hint" role="status" aria-live="polite"></div>
+<p class="hint">Includes a macOS and Windows patcher, an offline browser option and both BPS patches. Start with clean BINs. <a href="#install">Install guide</a> · <a href="another-resolution-r51-d42a.zip.sha256">SHA-256</a></p>
+<p class="hint">Disc 1 passed the first battle and 12 rapid L1/R1 tests in emulation. Disc 2 reached its prompt. MiSTer testing is pending.</p>
+<details id="manual-d42a"><summary>Manual download</summary>
+<p>Save all three parts in the same folder. On macOS, open Terminal in that folder and run the command below.</p>
+<p><a href="r51-d42a-608cb266.part0" download>Part 1</a> · <a href="r51-d42a-608cb266.part1" download>Part 2</a> · <a href="r51-d42a-608cb266.part2" download>Part 3</a></p>
+<code>cat r51-d42a-608cb266.part[012] &gt; another-resolution-r51-d42a.zip</code></details></div>
+</article>
+<div class="previous"><p class="hint"><strong>R50 beta</strong> · The build used in the comparison video and timing chart.</p><a class="button outline" href="another-resolution-1.5-r50.zip" download>Download R50 beta</a></div>
 </section>
 <section id="video-mode" class="section" aria-labelledby="video-mode-title">
 <p class="eyebrow">WHY 240p</p>
@@ -117,24 +157,20 @@
 <p>We alternated between viewing one profile and switching characters with R1. We pressed Triangle 16 or 30 frames after closing Party. All three portraits matched the reference image each time. Other menus and first visits to new areas can take longer. DuckStation and Beetle PSX checks are still pending.</p>
 </article>
 <article class="why-panel-copy">
-<h3>Original PS1 and MiSTer: not yet verified</h3>
+<h3>Original PS1 and MiSTer testing</h3>
 <p>The hardware checklist covers standard 2 MB play, fast menu reopens, returning to field control, save/load, and disc swaps. It also checks whether the picture stays locked through menu transitions on CRT and scaler setups. Disc 2 gameplay still needs validation.</p>
 </article>
 </div>
 </section>
 
-<section id="builds" class="section">
-<p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R50 <span class="beta">BETA</span></h2>
-<aside class="beta-note"><strong>This project is in beta.</strong> Save a backup of your memory card before playing. The scenes and routes shown here were checked in emulation.</aside>
-<article class="featured" style="grid-template-columns:1fr">
-<div><p>R50 speeds up leaving Status and reopening Party after a character switch. This download contains matching BPS patches and CUE files for both U.S. discs.</p>
-<p><a class="button" href="another-resolution-1.5-r50.zip" download>Download R50 beta · both discs</a></p>
-<p class="hint">Both patches passed full output checks. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
-</article>
-</section>
 <section id="install" class="section"><p class="eyebrow">PATCH &amp; PLAY</p><h2>Use your own U.S. discs</h2>
-<div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R50 directly to the clean BINs. Do not stack patches.</li><li>Name the outputs <code>R50-D1.bin</code> and <code>R50-D2.bin</code> and keep them beside the included CUE files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
-<aside><h3>Clean U.S. BIN checks</h3><p>Single-track MODE2/2352. Match the CRC32 before applying a standalone BPS.</p><dl><dt>Disc 1</dt><dd><code>A07898CC</code></dd><dt>Disc 2</dt><dd><code>C7F6AB73</code></dd></dl><p>Use the checksums to identify the correct source discs before patching.</p></aside></div>
+<div class="install"><div><h3>R51 D42a</h3>
+<ol><li>Back up your memory card. Extract the entire ZIP and keep the <code>support</code> folder beside the launchers.</li>
+<li>Open <code>Start Mac.command</code> or <code>Start Windows.bat</code> with Python 3.9 or newer and Tk installed. Choose both clean U.S. BINs and click <strong>Patch both discs</strong>.</li>
+<li>Copy the verified folder to your MiSTer. Set the PSX core to 2 MB and boot <code>D42a-D1.cue</code>. Use the second CUE when prompted. Load an in-game save or start fresh.</li></ol>
+<details><summary>Patch in a browser without Python</summary><p>Open <code>Patch in Browser.html</code> from the extracted folder. Select one clean BIN at a time and save each disc ZIP. Extract both ZIPs into the same folder and copy <code>D42a.m3u</code> there from <code>support</code>. Boot the Disc 1 CUE.</p></details>
+<details><summary>Install the earlier R50 beta</summary><p>Apply each R50 BPS patch to its matching clean U.S. BIN. Name the outputs <code>R50-D1.bin</code> and <code>R50-D2.bin</code>. Keep the included CUE sheets beside them and boot the Disc 1 CUE.</p></details></div>
+<aside><h3>Clean U.S. BIN checks</h3><p>Single-track MODE2/2352. Match the CRC32 before applying a standalone BPS.</p><dl><dt>Disc 1</dt><dd><code>A07898CC</code></dd><dt>Disc 2</dt><dd><code>C7F6AB73</code></dd></dl><p>Always patch clean images. Keep your existing build separate.</p></aside></div>
 </section>
 </main>
 <footer class="wrap">Unofficial fan patch. These comparisons show observed emulator results.</footer>

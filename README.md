@@ -2,7 +2,17 @@
 
 **Another Resolution redraws Chrono Cross’s interlaced PlayStation menus in native 240p.** That reduces text shimmer on a PVM and avoids the display resync some scalers need on the converted menu paths. The patch also improves menu text spacing and makes many repeat menu loads faster. Display resync and in-game loading are separate improvements.
 
-## Latest public build: 1.5 R50 Beta
+## R51 D42a test build
+
+[Download D42a for both U.S. discs](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Installation](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [ZIP checksum](docs/another-resolution-r51-d42a.zip.sha256)
+
+D42a uses six-pixel lettering for all six Party options and retains the D41a first battle fix. Start with the two clean U.S. BINs. The archive includes macOS and Windows launchers, an offline browser patcher and standalone BPS files. Use 2 MB and keep a memory card backup.
+
+[View the D42a Party menu](docs/r51-d42a-party.png)
+
+Both patch engines reproduced the verified disc hashes. Disc 1 passed the opening dream battle and 12 rapid shoulder-button tests in PCSX-ReARMed. Some taps were missed. Rapid field exits can still exceed nine frames. Disc 2 reached the disc prompt. Native macOS, MiSTer and Disc 2 gameplay remain unverified.
+
+## Earlier beta · 1.5 R50
 
 [Download R50 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r50.zip) · [Watch stock PS1 vs. R50 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Direct MP4](https://pxpxpxp.github.io/chrono-cross-another-resolution/ps1-vs-r50.mp4) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
 

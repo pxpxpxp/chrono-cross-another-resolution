@@ -33,7 +33,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Screenshots</a><a href="#builds">Build</a><a href="#install">Install</a></nav></header>
+<header class="wrap"><strong>ANOTHER RESOLUTION</strong><nav aria-label="Site"><a href="#showcase">Watch</a><a href="#compare">Screenshots</a><a href="#builds">Builds</a><a href="#install">Install</a></nav></header>
 <main class="wrap" id="main">
 <section class="title-screen" aria-labelledby="project-title">
 <h1 id="project-title">
@@ -124,6 +124,15 @@
 </section>
 
 <section id="builds" class="section">
+<article id="d42a" style="margin-bottom:2.5rem">
+<p class="eyebrow">R51 · D42a · 2 MB · U.S. DISCS</p>
+<h2>Smaller Party menu labels <span class="beta">TEST BUILD</span></h2>
+<p>The six choices in Party now use the compact lettering from the name confirmation screen. Each label is six pixels tall. The selection lines follow the new spacing, and the gold highlight moves with the cursor.</p>
+<p>D42a keeps the D41a first battle fix. In the opening dream on Disc 1, we switched characters in Member’s Condition, finished the battle, and reopened Party. All 12 rapid L1/R1 tests returned to the field in PCSX-ReARMed.</p>
+<p class="hint">Disc 2 was checked through the disc prompt. MiSTer and native macOS testing are still pending. Back up your memory card and use clean BINs for both discs.</p>
+<p><a class="button outline" href="https://github.com/pxpxpxp/chrono-cross-another-resolution/tree/r51-d42a-menu/chrono_rebuild/r51">View D42a source and test notes</a></p>
+<p class="hint">The source build requires the D41a patch archive. The standalone download is still in testing.</p>
+</article>
 <p class="eyebrow">BETA BUILD · BOTH DISCS</p><h2>Another Resolution 1.5 · R50 <span class="beta">BETA</span></h2>
 <aside class="beta-note"><strong>This project is in beta.</strong> Save a backup of your memory card before playing. The scenes and routes shown here were checked in emulation.</aside>
 <article class="featured" style="grid-template-columns:1fr">
@@ -132,7 +141,7 @@
 <p class="hint">Both patches passed full output checks. Disc 2 gameplay, MiSTer, and original hardware remain unverified.</p></div>
 </article>
 </section>
-<section id="install" class="section"><p class="eyebrow">PATCH &amp; PLAY</p><h2>Use your own U.S. discs</h2>
+<section id="install" class="section"><p class="eyebrow">PATCH &amp; PLAY</p><h2>Install R50 from your U.S. discs</h2>
 <div class="install"><ol><li>Back up your memory card and use your own unmodified U.S. Disc 1 and Disc 2 <code>.bin</code> images.</li><li>Use a BPS patcher. Apply Disc 1 to Disc 1 and Disc 2 to Disc 2. Apply R50 directly to the clean BINs. Do not stack patches.</li><li>Name the outputs <code>R50-D1.bin</code> and <code>R50-D2.bin</code> and keep them beside the included CUE files. Boot the CUE, or the M3U playlist when provided, and load your in-game memory card instead of an old save state.</li><li>Use 2 MB for a standard PlayStation configuration. On MiSTer, use the standard PSX core memory setting.</li></ol>
 <aside><h3>Clean U.S. BIN checks</h3><p>Single-track MODE2/2352. Match the CRC32 before applying a standalone BPS.</p><dl><dt>Disc 1</dt><dd><code>A07898CC</code></dd><dt>Disc 2</dt><dd><code>C7F6AB73</code></dd></dl><p>Use the checksums to identify the correct source discs before patching.</p></aside></div>
 </section>

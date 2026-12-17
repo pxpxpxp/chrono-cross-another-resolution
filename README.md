@@ -1,14 +1,16 @@
 # Chrono Cross · Another Resolution
 
-**R53 Fine Line** is a 2 MB test release for both U.S. PlayStation discs. It redraws menus in native 240p, keeping small text steady on a CRT and avoiding the switch to 480i that can make a scaler briefly lose the picture. Fine Line sets all six Party commands in a five-pixel font and keeps the R52 loading optimizations.
+**R53C Classic Type** is a 2 MB test release for both U.S. PlayStation discs. It redraws menus in native 240p, keeping small text steady on a CRT and avoiding the switch to 480i that can make a scaler briefly lose the picture. Classic Type redraws all six Party commands at 5 px with the spacing and color palette of the original PlayStation menu. All 82 tested menu timings match R53 Fine Line.
 
-[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the two-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53/R53_Fine_Line_vs_PS1.html)
+[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the two-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_Classic_Type_vs_PS1.html)
 
-## Stock PS1 vs. R53
+[![R53C Classic Type and stock PS1](docs/r53c/poster-120-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
 
-The two-minute reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [See all six Party commands at 1:50](https://pxpxpxp.github.io/chrono-cross-another-resolution/#lettering). Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
+## Stock PS1 vs. R53C
 
-| Load | Stock PS1 | R53 |
+The two-minute reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [See all six Party commands at 0:04](https://pxpxpxp.github.io/chrono-cross-another-resolution/#lettering). Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
+
+| Load | Stock PS1 | R53C |
 | --- | ---: | ---: |
 | Party with all three portraits | 127 | 8 |
 | Status profile | 97 | 9 |
@@ -18,15 +20,15 @@ The two-minute reel shows 27 synchronized comparisons from U.S. Disc 1 at normal
 | Enter Lizard Rock | 201 | 139 |
 | Open Party after battle at Lizard Rock | 97 | 49 |
 
-The six submenu entries took **85% less time** in total. One post-battle blackout lasted longer, rising from 107 to 120 calls. The natural late-game disc swap, original PlayStation hardware and MiSTer remain unverified. The two runs ended with different rewards.
+The six submenu entries took **85% less time** in total. One post-battle blackout lasted longer, rising from 107 to 120 calls. The two runs ended with different rewards. The natural late-game disc swap, original PlayStation hardware and MiSTer remain unverified.
 
 ## Install both discs
 
-1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53_Fine_Line.zip.sha256), then extract the entire kit. Keep both disc folders beside `R53.m3u`. Allow 1.6 GB of free space.
-2. Apply each BPS patch to its matching clean U.S. BIN. Save `R53-D1.bin` and `R53-D2.bin` beside their respective CUE files. The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the included Python 3.8+ installers.
-3. Boot `R53.m3u` or `R53-D1/R53-D1.cue` at 2 MB. Start fresh or load an in-game save. Older emulator states can restore code from a previous build.
+1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C_Classic_Type.zip.sha256), then extract the entire kit. Keep both disc folders beside `R53C.m3u`. Allow 1.6 GB of free space.
+2. Apply each BPS patch to its matching clean U.S. BIN. Save `R53C-D1.bin` and `R53C-D2.bin` beside their respective CUE files. The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the included Python 3.8+ installers.
+3. Boot `R53C.m3u` or `R53C-D1/R53C-D1.cue` at 2 MB. Start fresh or load an in-game save. Older emulator states can restore code from a previous build.
 
-[Build scripts and installer checks](docs/r53/R53_Fine_Line_Build_and_Tests.zip) · [Previous release · R52 First Light](https://pxpxpxp.github.io/chrono-cross-another-resolution/r52-first-light.html)
+[Compare all six commands](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/Party_Menu_PS1_Comparison.html) · [Previous build · R53 Fine Line](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53-fine-line.html)
 
 <details>
 <summary>Development archive and rebuild notes</summary>

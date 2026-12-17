@@ -1,8 +1,8 @@
 # Chrono Cross · Another Resolution
 
-**Another Resolution** is a fan patch for both U.S. PlayStation discs of *Chrono Cross*. It redraws menus in native 240p and shortens the wait for menus and room changes. R53C Classic Type is a 2 MB test release with new 5 px Party lettering based on the original menu.
+**Another Resolution** is a fan patch for both U.S. PlayStation discs of *Chrono Cross*. It redraws menus in native 240p and shortens the wait for menus and room changes. R53C is a 2 MB test release with new 5 px Party lettering based on the original menu.
 
-[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the reel](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all 692 measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_Classic_Type_vs_PS1.html#chart)
+[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the reel](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all 692 measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_vs_PS1.html#chart)
 
 ## Why 240p?
 
@@ -12,7 +12,7 @@ Another Resolution keeps the converted menus in 240p. Emulator captures show Par
 
 ## Two-minute comparison
 
-[![R53C Classic Type and stock PS1](docs/r53c/poster-120-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
+[![R53C and stock PS1](docs/r53c/poster-r53c-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
 
 The reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [See all six Party commands at 0:04](https://pxpxpxp.github.io/chrono-cross-another-resolution/#lettering). Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
 
@@ -32,7 +32,7 @@ The six submenu entries took **85% less time** in total. One post-battle blackou
 
 ## Install both discs
 
-1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C_Classic_Type.zip.sha256), then extract the entire kit. Keep both disc folders beside `R53C.m3u`. Allow 1.6 GB of free space.
+1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C.zip.sha256), then extract the entire kit. Keep both disc folders beside `R53C.m3u`. Allow 1.6 GB of free space.
 2. Apply each BPS patch to its matching clean U.S. BIN. Save `R53C-D1.bin` and `R53C-D2.bin` beside their respective CUE files. The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the included Python 3.8+ installers.
 3. Boot `R53C.m3u` or `R53C-D1/R53C-D1.cue` at 2 MB. Start fresh or load an in-game save. Older emulator states can restore code from a previous build.
 

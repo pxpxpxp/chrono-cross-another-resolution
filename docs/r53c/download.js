@@ -1,7 +1,7 @@
 (() => {
   "use strict";
-  const name = "Chrono_Cross_Another_Resolution_R53C_Classic_Type.zip";
-  const digest = "ad88143acd05cc29e051e2c7d4a8864c2d45f1c6c2affaa70701faecf2a07aab";
+  const name = "Chrono_Cross_Another_Resolution_R53C.zip";
+  const digest = "7a61161faea0fc360c493673f7f44b35c6593599bb24ebe97b0ab2181fdc60e8";
   const buttons = document.querySelectorAll("a[data-kit]");
   const notices = document.querySelectorAll("[data-progress]");
   const manual = document.querySelector("details#manual");
@@ -30,10 +30,10 @@
       controller = new AbortController();
       timeout = setTimeout(() => controller.abort(), 120000);
       const parts = await Promise.all([0, 1].map(async index => {
-        const response = await fetch("r53c/classic-type-ad88143a.part" + index, {signal: controller.signal});
+        const response = await fetch("r53c/r53c-7a61161f.part" + index, {signal: controller.signal});
         if (!response.ok) throw new Error();
         const bytes = await response.arrayBuffer();
-        if (bytes.byteLength !== [6647634, 6647633][index]) throw new Error();
+        if (bytes.byteLength !== [6647618, 6647618][index]) throw new Error();
         return bytes;
       }));
       status("Checking the ZIP…");

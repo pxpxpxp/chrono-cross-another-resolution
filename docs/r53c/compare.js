@@ -7,7 +7,7 @@
     player.classList.toggle("portrait", portrait);
     player.parentElement.classList.toggle("vertical", portrait);
     player.classList.toggle("landscape", !portrait);
-    player.poster = new URL("poster-120-" + (portrait ? "mobile" : "wide") + ".webp", player.querySelector("source").src).href;
+    player.poster = new URL("poster-r53c-" + (portrait ? "mobile" : "wide") + ".webp", player.querySelector("source").src).href;
     player.width = portrait ? 900 : 1600;
     player.height = portrait ? 1600 : 900;
   }

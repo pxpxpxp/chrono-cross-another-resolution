@@ -2,11 +2,11 @@
 
 **R52 First Light** is a 2 MB test release for both U.S. PlayStation discs. It redraws menus in native 240p, keeping small text steady on a CRT and avoiding the switch to 480i that can make a scaler briefly lose the picture. R52 also starts loading Party earlier in Arni Village and on one return from battle at Lizard Rock.
 
-[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the 60-second comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r52/R52_First_Light_vs_PS1.html)
+[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the two-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r52/R52_First_Light_vs_PS1.html)
 
 ## Stock PS1 vs. R52
 
-The reel shows 15 synchronized comparisons from U.S. Disc 1 at normal speed. Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
+The reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
 
 | Load | Stock PS1 | R52 |
 | --- | ---: | ---: |
@@ -14,6 +14,7 @@ The reel shows 15 synchronized comparisons from U.S. Disc 1 at normal speed. Bot
 | Status profile | 97 | 9 |
 | Return from Status to Party | 80 | 6 |
 | Six submenu entries combined | 273 | 41 |
+| Six room changes combined | 1,261 | 840 |
 | Enter Lizard Rock | 201 | 139 |
 | Open Party after battle at Lizard Rock | 97 | 49 |
 

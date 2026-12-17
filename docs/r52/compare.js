@@ -7,7 +7,7 @@
     player.classList.toggle("portrait", portrait);
     player.parentElement.classList.toggle("vertical", portrait);
     player.classList.toggle("landscape", !portrait);
-    player.poster = "r52/poster-" + (portrait ? "mobile" : "wide") + ".webp";
+    player.poster = new URL("poster-120-" + (portrait ? "mobile" : "wide") + ".webp", player.querySelector("source").src).href;
     player.width = portrait ? 900 : 1600;
     player.height = portrait ? 1600 : 900;
   }
@@ -17,10 +17,11 @@
   if (player.currentSrc !== preferred) player.src = preferred;
   format(usePortrait);
   player.addEventListener("loadedmetadata", () => format(player.videoHeight > player.videoWidth));
+  if (!clips.length) return;
   let active = null;
   function highlight() {
     const at = player.currentTime;
-    const link = at >= 57 ? null : clips.filter(c => Number(c.dataset.time) <= at).pop();
+    const link = at >= 116 ? null : clips.filter(c => Number(c.dataset.time) <= at).pop();
     if (active === link) return;
     if (active) active.removeAttribute("aria-current");
     active = link;

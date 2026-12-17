@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chrono Cross · Another Resolution — R52 First Light</title>
+<meta name="description" content="Native 240p menus for both U.S. PlayStation discs. Watch 27 synchronized load comparisons, explore the measurements and download R52 First Light.">
+<meta name="theme-color" content="#0a192a">
+<meta property="og:title" content="Chrono Cross · Another Resolution R52">
+<meta property="og:description" content="First Light brings 240p menus and shorter waits to Chrono Cross. Watch the two-minute comparison with stock PS1.">
+<meta property="og:image" content="https://pxpxpxp.github.io/chrono-cross-another-resolution/r52/poster-120-wide.webp">
+<link rel="icon" href="r52/dawn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="r52/site.css?v=52x120">
+<script defer src="r50-title.js"></script>
+<script defer src="r52/compare.js?v=52x120"></script>
+<script defer src="r52/download.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#main" class="brand"><img src="r52/dawn.svg" width="40" height="31" alt="">Another Resolution</a>
+<nav aria-label="Main"><a href="./">R53</a><a href="#showcase">Watch</a><a href="#compare">Results</a><a href="#video-mode">Screens</a><a href="#install">Install</a></nav>
+</div></header>
+<main class="wrap" id="main">
+<section class="hero" id="builds">
+<div class="intro">
+<div class="kicker">Archive &nbsp; / &nbsp; 2 MB PlayStation</div>
+<h1><span>R52</span> First Light</h1>
+<p class="lead">A 240p menu patch for both U.S. discs. Compare 27 menu and field loads with the original PlayStation game.</p>
+<div class="buttons"><a data-kit class="button" href="#manual">Download R52 <span aria-hidden="true">↓</span></a>
+<a class="watch" href="#showcase"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0L12 7L0 14Z" fill="currentColor"/></svg>Watch the reel <small>2:00</small></a></div>
+<p class="hint">Test release · 13.4 MB ZIP · Patches only · <a href="#install">Setup guide</a></p><p data-progress aria-live="polite"></p>
+</div>
+<div class="stage" id="showcase">
+<div class="film">
+<video id="reel" width="1600" height="900" playsinline controls preload="metadata" poster="r52/poster-120-wide.webp" aria-label="27 timed loads on the original U.S. PlayStation game and R52 First Light" aria-describedby="reelnote">
+<source media="(max-width: 620px) and (orientation: portrait)" src="r52/first-light-120-mobile.mp4" type="video/mp4">
+<source src="r52/first-light-120-wide.mp4" type="video/mp4">
+<track kind="chapters" label="Load comparisons" srclang="en" src="r52/chapters-120.vtt" default>
+<track kind="captions" label="English" srclang="en" src="r52/captions-120.vtt">
+<a href="r52/first-light-120-wide.mp4">Watch the comparison MP4</a></video>
+</div>
+<div class="source"><span>2:00 &nbsp;·&nbsp; 60 fps</span><a download href="r52/first-light-120-wide.mp4">Widescreen ↓</a><a download href="r52/first-light-120-mobile.mp4">Portrait ↓</a></div>
+<p id="reelnote">U.S. Disc 1 on PCSX-ReARMed with 2 MB and the built-in HLE BIOS. Each frame counts one emulator call, including repeated images, at roughly 60 per second. Audio comes from R52.</p>
+</div>
+</section>
+<section id="compare">
+<div class="heading"><div><div class="kicker">27 loads &nbsp; / &nbsp; 2 minutes</div>
+<h2>Stock PS1 <em>vs.</em> R52</h2></div>
+<p>Select a row to replay that load at normal speed. The counters stop when each version reaches the target screen.</p></div>
+<div class="cuebox">
+<div class="cuehead"><span>Load · frames</span><span>PS1</span><span>R52</span></div>
+<div class="cues" aria-label="Load times in frames"><a class="chapter" href="r52/first-light-120-wide.mp4#t=0" data-time="0" aria-label="Open Party with three portraits. Stock 127 frames, R52 8."><span class="time">0:00</span><span>Party · three portraits</span><b>127</b><strong>8</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=4.5" data-time="4.5" aria-label="Open the Status profile. Stock 97 frames, R52 9."><span class="time">0:04</span><span>Open Status</span><b>97</b><strong>9</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=9" data-time="9" aria-label="Switch from Serge to Kid. Stock 126 frames, R52 7."><span class="time">0:09</span><span>Switch to Kid</span><b>126</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=13.5" data-time="13.5" aria-label="Switch from Kid to Irenes. Stock 125 frames, R52 8."><span class="time">0:13</span><span>Switch to Irenes</span><b>125</b><strong>8</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=18" data-time="18" aria-label="Return from Status to Party. Stock 80 frames, R52 6."><span class="time">0:18</span><span>Exit Status</span><b>80</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=21.5" data-time="21.5" aria-label="Reopen Party after Status. Stock 104 frames, R52 8."><span class="time">0:21</span><span>After Status</span><b>104</b><strong>8</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=25.5" data-time="25.5" aria-label="Open Elements. Stock 33 frames, R52 7."><span class="time">0:25</span><span>Elements</span><b>33</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=28.5" data-time="28.5" aria-label="Return from Elements to Party. Stock 35 frames, R52 5."><span class="time">0:28</span><span>Exit Elements</span><b>35</b><strong>5</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=31.5" data-time="31.5" aria-label="Open Equipment. Stock 33 frames, R52 7."><span class="time">0:31</span><span>Equipment</span><b>33</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=34.5" data-time="34.5" aria-label="Switch equipment to Kid. Stock 33 frames, R52 6."><span class="time">0:34</span><span>Equip · Kid</span><b>33</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=37.5" data-time="37.5" aria-label="Switch equipment to Irenes. Stock 33 frames, R52 6."><span class="time">0:37</span><span>Equip · Irenes</span><b>33</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=40.5" data-time="40.5" aria-label="Open Items. Stock 43 frames, R52 6."><span class="time">0:40</span><span>Items</span><b>43</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=43.5" data-time="43.5" aria-label="Open Customize. Stock 33 frames, R52 6."><span class="time">0:43</span><span>Customize</span><b>33</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=46.5" data-time="46.5" aria-label="Return from Customize to Party. Stock 63 frames, R52 5."><span class="time">0:46</span><span>Exit Customize</span><b>63</b><strong>5</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=49.5" data-time="49.5" aria-label="Reopen Party after Customize. Stock 127 frames, R52 7."><span class="time">0:49</span><span>After Customize</span><b>127</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=53.5" data-time="53.5" aria-label="Open Save / Load. Stock 34 frames, R52 6."><span class="time">0:53</span><span>Save / Load</span><b>34</b><strong>6</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=56.5" data-time="56.5" aria-label="Return from Party to the field. Stock 21 frames, R52 9."><span class="time">0:56</span><span>Back to the field</span><b>21</b><strong>9</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=59" data-time="59" aria-label="Cross into the next room at Fort Dragonia. Stock 215 frames, R52 141."><span class="time">0:59</span><span>Fort Dragonia</span><b>215</b><strong>141</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=65.5" data-time="65.5" aria-label="Return to the previous room at Fort Dragonia. Stock 228 frames, R52 153."><span class="time">1:05</span><span>Return through fort</span><b>228</b><strong>153</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=72" data-time="72" aria-label="Open Party in Serge’s room. Stock 99 frames, R52 7."><span class="time">1:12</span><span>Serge’s room · Party</span><b>99</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=76.5" data-time="76.5" aria-label="Go downstairs in Serge’s house. Stock 187 frames, R52 112."><span class="time">1:16</span><span>Downstairs</span><b>187</b><strong>112</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=83" data-time="83" aria-label="Step outside into Arni Village. Stock 218 frames, R52 151."><span class="time">1:23</span><span>Outside in Arni</span><b>218</b><strong>151</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=89.5" data-time="89.5" aria-label="Open Party outside in Arni. Stock 88 frames, R52 7."><span class="time">1:29</span><span>Arni Village · Party</span><b>88</b><strong>7</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=94" data-time="94" aria-label="Enter the world map. Stock 212 frames, R52 144."><span class="time">1:34</span><span>World map</span><b>212</b><strong>144</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=100.5" data-time="100.5" aria-label="Enter Lizard Rock. Stock 201 frames, R52 139."><span class="time">1:40</span><span>Enter Lizard Rock</span><b>201</b><strong>139</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=107" data-time="107" aria-label="Open Party on arrival. Stock 100 frames, R52 12."><span class="time">1:47</span><span>Party on arrival</span><b>100</b><strong>12</strong></a>
+<a class="chapter" href="r52/first-light-120-wide.mp4#t=111.5" data-time="111.5" aria-label="Open Party after battle. Stock 97 frames, R52 49."><span class="time">1:51</span><span>Party after battle</span><b>97</b><strong>49</strong></a></div>
+</div>
+<div id="testing" class="results">
+<div><div class="kicker">Six submenu entries</div><h3>85% less waiting</h3>
+<p>Opening Status, Elements, Equipment, Items, Customize and Save / Load took <strong>41 frames</strong> combined, down from 273. That saves about 3.9 seconds across six selections.</p></div>
+<div class="chart" role="img" aria-label="Total for six submenu loads. Original game 273 frames or 4.55 seconds. R52 41 frames or 0.68 seconds.">
+<div class="legend"><span>Stock PS1</span><b>273 frames &nbsp;·&nbsp; 4.55 s</b></div>
+<div class="track"><div style="width:100%"></div></div>
+<div class="legend"><span>R52</span><b>41 frames &nbsp;·&nbsp; 0.68 s</b></div>
+<div class="track"><div style="width:15.02%"></div></div>
+</div></div>
+<div class="notes"><div><h3>When you press Triangle matters</h3>
+<p>In the opening dream, all three portraits settled in 8 frames, down from 127. Pressing Triangle at the earliest accepted moment after a cold boot still took 85 frames, down from 100. That earlier press is a separate test.</p></div>
+<div><h3>After the battle at Lizard Rock</h3><p>On the route shown, Party appeared in 49 frames instead of 97. A separate blackout after victory ran longer, rising from 107 to 120 frames. The two runs awarded different amounts.</p></div></div>
+<details><summary>How the comparisons were timed</summary>
+<p>For menus, frame zero is the recorded input. The opening-dream counter stops at the first of two stable matches in the target area. The later Party checks stop when enough of the menu is visible. For room changes, the clock starts when the field ID changes and stops when 64,000 pixels are lit. The six crossings in the reel total 1,261 frames on stock and 840 on R52. The separate return from Party starts at the Circle press. Each pair of bars uses the same scale within its clip.</p>
+<p>The reel keeps the waits and fades intact. It cuts between tests. Display switching and scaler delay are outside the measurements. The full report also covers repeated opens, controls, cold boots and disc changes.</p></details>
+<div class="more"><a class="report" href="r52/R52_First_Light_vs_PS1.html">Explore all 1,251 measurements →</a><a href="r52/R52_First_Light_vs_PS1.csv" download>CSV ↓</a><a href="r52/R52_First_Light_vs_PS1.png">Chart image</a></div>
+</section>
+<section id="video-mode"><div class="heading"><div><div class="kicker">R52 captures</div><h2>One signal at 240p</h2>
+<p>Opening Party in the original game switches the 320 × 240 field to a 512 × 480 interlaced menu. R52 uses 512 × 240, reducing fine text shimmer on a CRT and avoiding a resync on some scalers.</p></div>
+<div class="title-frame">
+<img class="title-capture" src="r50-title.webp" width="320" height="240" alt="Chrono Cross" loading="lazy">
+<canvas id="title-motion" width="320" height="240" aria-hidden="true" hidden></canvas>
+<img class="title-prompt" src="another-resolution-title-glyphs.webp?v=09a44b3421" width="320" height="240" alt="Another Resolution">
+</div>
+</div>
+<div class="gallery"><a href="r52/party.webp" class="still"><img src="r52/party.webp" width="1280" height="960" alt="Three portraits in the Party menu" loading="lazy"><span>Party</span></a>
+<a href="r52/status.webp" class="still"><img src="r52/status.webp" width="1280" height="960" alt="Serge’s profile and statistics" loading="lazy"><span>Status</span></a>
+<a href="r52/kid.webp" class="still"><img src="r52/kid.webp" width="1280" height="960" alt="Kid’s profile in the opening dream" loading="lazy"><span>Kid</span></a>
+<a href="r52/irenes.webp" class="still"><img src="r52/irenes.webp" width="1280" height="960" alt="Irenes on the Status screen" loading="lazy"><span>Irenes</span></a>
+<a href="r52/equipment.webp" class="still"><img src="r52/equipment.webp" width="1280" height="960" alt="Silver Swallow and equipment slots" loading="lazy"><span>Equipment</span></a>
+<a href="r52/elements.webp" class="still"><img src="r52/elements.webp" width="1280" height="960" alt="Element grid for the party" loading="lazy"><span>Elements</span></a>
+<a href="r52/customize.webp" class="still"><img src="r52/customize.webp" width="1280" height="960" alt="Sound and controller settings" loading="lazy"><span>Customize</span></a>
+<a href="r52/save.webp" class="still"><img src="r52/save.webp" width="1280" height="960" alt="Save and Load commands" loading="lazy"><span>Save / Load</span></a>
+<a href="r52/dream.webp" class="still"><img src="r52/dream.webp" width="1280" height="960" alt="The torchlit passage in Fort Dragonia" loading="lazy"><span>Fort Dragonia</span></a>
+<a href="r52/lizard.webp" class="still"><img src="r52/lizard.webp" width="1280" height="960" alt="The beach at Lizard Rock" loading="lazy"><span>Lizard Rock</span></a></div></section>
+<section id="install">
+<div class="heading"><div><div class="kicker">U.S. Disc 1 + Disc 2</div><h2>Install First Light</h2></div>
+<p>Use your own clean, single-track MODE2/2352 BINs. Back up your saves and allow 1.6 GB for the patched discs. The kit includes both BPS patches, installers, CUEs and a playlist.</p></div>
+<div class="setup">
+<div>
+<ol><li>Extract the whole ZIP. Keep <code>R52.m3u</code> beside the two disc folders.</li>
+<li>Apply each BPS to its matching original BIN. Save <code>R52-D1.bin</code> and <code>R52-D2.bin</code> next to their matching CUEs. You can also use the included installers below.</li>
+<li>Open <code>R52.m3u</code> in a playlist-compatible emulator or boot <code>R52-D1/R52-D1.cue</code> with 2 MB of RAM. Choose the second disc when prompted. Start fresh or use an in-game save, since old emulator states can restore earlier code.</li></ol>
+<details><summary>Use the Python installers</summary><p>With Python 3.8 or newer, run these commands from the folder containing the playlist. Substitute your clean BIN paths. The installers verify the source, patch and output.</p>
+<h4>macOS or Linux</h4><pre>python3 R52-D1/Apply_R52_D1.py "/path/to/clean-disc-1.bin"
+python3 R52-D2/Apply_R52_D2.py "/path/to/clean-disc-2.bin"</pre>
+<h4>Windows</h4><pre>py -3 R52-D1\Apply_R52_D1.py "C:\Games\clean-disc-1.bin"
+py -3 R52-D2\Apply_R52_D2.py "C:\Games\clean-disc-2.bin"</pre></details>
+<details id="manual"><summary>Manual download and verification</summary>
+<p>Save <a href="r52/first-light-3ca7aa61.part0" download>part 0</a> and <a href="r52/first-light-3ca7aa61.part1" download>part 1</a> together. Join the files in order before extracting the ZIP.</p>
+<h4>macOS or Linux</h4><pre>cat first-light-3ca7aa61.part0 first-light-3ca7aa61.part1 &gt; Chrono_Cross_Another_Resolution_R52_First_Light.zip</pre>
+<h4>Windows Command Prompt</h4><pre>copy /b first-light-3ca7aa61.part0+first-light-3ca7aa61.part1 Chrono_Cross_Another_Resolution_R52_First_Light.zip</pre>
+<p><a href="Chrono_Cross_Another_Resolution_R52_First_Light.zip.sha256">SHA-256</a> &nbsp;<code>3ca7aa61a71c2e18f7dd72798a85a3c38b59d2d34179adc80e8c95122c8901b2</code></p></details>
+</div>
+<aside><h3>Original BIN checks</h3>
+<dl><dt>Disc 1 CRC32</dt><dd>A07898CC</dd><dt>Disc 2 CRC32</dt><dd>C7F6AB73</dd></dl>
+<a class="button" data-kit href="#manual">Download R52 <span aria-hidden="true">↓</span></a>
+<p class="hint">Both discs &nbsp;·&nbsp; 13.4 MB &nbsp;·&nbsp; <a href="Chrono_Cross_Another_Resolution_R52_First_Light.zip.sha256">SHA-256</a></p><p data-progress aria-live="polite"></p></aside>
+</div>
+<p class="scope"><strong>Test coverage</strong> &nbsp; R52 completed a continuous ten-minute run and three separate 512-cycle menu tests. The natural late-game disc change, a full playthrough, a retail BIOS, original PlayStation hardware and MiSTer still need verification.</p>
+</section>
+</main>
+<footer class="wrap"><span>Unofficial fan patch &nbsp;·&nbsp; No game or BIOS included</span><a href="https://github.com/pxpxpxp/chrono-cross-another-resolution">Project on GitHub ↗</a></footer>
+</body></html>

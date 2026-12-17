@@ -1,14 +1,22 @@
 # Chrono Cross · Another Resolution
 
-**R53C Classic Type** is a 2 MB test release for both U.S. PlayStation discs. It redraws menus in native 240p, keeping small text steady on a CRT and avoiding the switch to 480i that can make a scaler briefly lose the picture. Classic Type redraws all six Party commands at 5 px with the spacing and color palette of the original PlayStation menu. All 82 tested menu timings match R53 Fine Line.
+**Another Resolution** is a fan patch for both U.S. PlayStation discs of *Chrono Cross*. It redraws menus in native 240p and shortens the wait for menus and room changes. R53C Classic Type is a 2 MB test release with new 5 px Party lettering based on the original menu.
 
-[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the two-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_Classic_Type_vs_PS1.html)
+[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the reel](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all 692 measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_Classic_Type_vs_PS1.html#chart)
+
+## Why 240p?
+
+The original game switches from 240p to 480i when you open Party or Equipment. The alternating lines can make fine lettering shimmer on a CRT. Some scalers briefly lose the picture while they lock onto the new signal.
+
+Another Resolution keeps the converted menus in 240p. Emulator captures show Party and Equipment at 512 × 240, Save / Load at 640 × 240 and the field at 320 × 240. The load times below exclude any delay from the scaler or display.
+
+## Two-minute comparison
 
 [![R53C Classic Type and stock PS1](docs/r53c/poster-120-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
 
-## Stock PS1 vs. R53C
+The reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [See all six Party commands at 0:04](https://pxpxpxp.github.io/chrono-cross-another-resolution/#lettering). Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
 
-The two-minute reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [See all six Party commands at 0:04](https://pxpxpxp.github.io/chrono-cross-another-resolution/#lettering). Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
+## Stock PS1 vs. R53C
 
 | Load | Stock PS1 | R53C |
 | --- | ---: | ---: |

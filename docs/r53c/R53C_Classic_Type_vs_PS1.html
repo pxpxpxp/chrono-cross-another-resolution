@@ -26,12 +26,46 @@ nav a{padding:4px 0;text-underline-offset:4px}
 @media(max-width:385px){.cards strong{font-size:20px}th{padding:10px 4px}td{padding:11px 5px}td:last-child,th:last-child{padding-right:6px}.kicker{font-size:10px}}
 @media print{.jump,.toTop{display:none}}
 </style>
+<link rel="icon" href="dawn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="why-240p.css?v=53c241">
 <script src="compare.js?v=53c120" defer></script>
-<body id=top><header><div class=wrap>
-<svg class=mark viewBox="0 0 180 115" aria-hidden=true><defs><linearGradient id=g x2="0" y2="1"><stop stop-color="#ffe09e"/><stop offset="1" stop-color="#fa906c"/></linearGradient></defs><path d="M30 65a60 60 0 0 1 120 0Z" fill="url(#g)"/><g stroke-linecap=round stroke-width=4><path stroke="#ffd190" d="M3 72h174"/><path stroke="#fbad81" d="M51 82h92M35 91h82"/><path stroke="#56c9b6" d="M71 100h61m-46 9h25"/></g></svg>
-<div class=kicker>CHRONO CROSS &nbsp; / &nbsp; ANOTHER RESOLUTION</div>
-<h1>R53C Classic Type <i>vs. stock PS1</i></h1>
-<p>US Disc 1 &nbsp;·&nbsp; PCSX-ReARMed · HLE · 2 MB &nbsp;·&nbsp; December 16, 2026</p>
+<body id="top"><a href="#chart" class="skip-chart">Skip to chart</a>
+<header class="report-top"><div class="wrap">
+<nav class="report-nav" aria-label="Report"><a href="../" class="project-link"><img src="dawn.svg" alt="" width="36" height="28">Another Resolution</a>
+<div><a href="#video-mode">Why 240p?</a><a href="#showcase">Reel</a><a href="#chart">Chart</a><a href="../#builds">Download</a></div></nav>
+<section class="report-intro" aria-labelledby="project-title">
+<div class="why-label">PlayStation &nbsp; / &nbsp; R53C Classic Type</div>
+<h1 id="project-title">Chrono Cross <i>load times</i></h1>
+<p><strong>Another Resolution</strong> is a fan patch for both U.S. PlayStation discs. It redraws menus in native 240p and speeds up menu and room transitions. This report compares R53C Classic Type with the original game.</p>
+</section>
+<section id="video-mode" class="why240" aria-labelledby="video-mode-title">
+<div class="why-head">
+<div><div class="why-label">Why 240p?</div>
+<h2 id="video-mode-title">One signal, <span>from the field to the menu.</span></h2></div>
+<div class="modes" aria-label="Menu output">
+<div>Stock PS1<strong>480i</strong></div>
+<svg width="48" height="16" viewBox="0 0 48 16" fill="none" aria-hidden="true"><path d="M1 8h44m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.5"/></svg>
+<div>R53C<strong>240p</strong></div>
+</div>
+</div>
+<div class="why-layout">
+<article class="why-panel">
+<img src="../r50-serge.webp" width="180" height="280" alt="Serge">
+<div><h3>Why stock menus shimmer</h3><p>Chrono Cross switches from 240p to 480i when you open Party or Equipment. As odd and even lines alternate, thin text can shimmer on a CRT. Some scalers briefly lose the picture while switching modes.</p></div>
+</article>
+<article class="why-panel">
+<img src="../r50-kid.webp" width="180" height="280" alt="Kid">
+<div><h3>What the patch changes</h3><p>Another Resolution draws the whole menu on every refresh. That keeps lettering steadier on a PVM and lets the scaler stay in 240p as you move between the field and the menu.</p></div>
+</article>
+<article class="why-panel">
+<img src="../r50-irenes.webp" width="180" height="304" alt="Irenes">
+<div><h3>What we’ve checked</h3><p>Emulator captures show Party and Equipment at 512&nbsp;×&nbsp;240, Save&nbsp;/&nbsp;Load at 640&nbsp;×&nbsp;240 and the field at 320&nbsp;×&nbsp;240. The chart measures in-game loading and excludes scaler delay.</p></div>
+</article>
+</div>
+</section>
+<section class="report-film" aria-labelledby="report-film-title">
+<div class="report-heading"><div class="why-label">Gameplay reel</div><h2 id="report-film-title">Stock PS1 <em>vs.</em> R53C</h2>
+<p>U.S. Disc 1 · PCSX-ReARMed · HLE · 2 MB · December 16, 2026</p></div>
 <figure id="showcase">
 <div class="film">
 <video id="reel" width="1600" height="900" playsinline controls preload="metadata" poster="poster-120-wide.webp" aria-label="27 timed loads on the original U.S. PlayStation game and R53C Classic Type" aria-describedby="report-note">
@@ -41,17 +75,14 @@ nav a{padding:4px 0;text-underline-offset:4px}
 <track kind="captions" label="English" srclang="en" src="captions-120.vtt">
 <a href="classic-type-120-wide.mp4">Watch the comparison MP4</a></video>
 </div>
-<figcaption><span id="report-note">27 loads in 2 minutes · US Disc 1 · One frame per emulator call</span><a id="detailcut" href="classic-type-120-wide.mp4#t=4">See the 5 px lettering at 0:04</a><a href="#chart">Jump to performance chart ↓</a></figcaption>
+<figcaption><span id="report-note">27 loads in 2 minutes · One frame per emulator call</span><a id="detailcut" href="classic-type-120-wide.mp4#t=4">See the 5 px lettering at 0:04</a><a href="#chart">Jump to performance chart ↓</a></figcaption>
 </figure>
+</section>
 
-<div class=cards><div><span>First stable Party menu</span><strong>127 → 8</strong><small>93.7% less wait · calls</small></div><div><span>Six submenu entries</span><strong>273 → 41</strong><small>85.0% less wait · calls</small></div><div><span>Six room changes</span><strong>1,261 → 840</strong><small>33.4% less wait · calls</small></div><div><span>Successful follow-ups</span><strong>92 → 160</strong><small>Out of 160 attempts per version</small></div></div>
+<div class=cards aria-label="Test results"><div><span>Party with three portraits</span><strong>127 → 8</strong><small>93.7% less wait · calls</small></div><div><span>Six submenu entries</span><strong>273 → 41</strong><small>85.0% less wait · calls</small></div><div><span>Six room changes</span><strong>1,261 → 840</strong><small>33.4% less wait · calls</small></div><div><span>Successful follow-ups</span><strong>92 → 160</strong><small>Out of 160 attempts per version</small></div></div>
 </div></header>
-<main><div class=ribbon>
-<p><strong>Classic Type at 240p.</strong> All six Party commands use 5 px letters, the original PS1 spacing and a gold highlight. The close-up at 0:04 shows each selection. Party runs at 512 × 240, Save / Load at 640 × 240 and the field at 320 × 240.</p>
-<p><strong>Beyond the highlights.</strong> Of 82 opening-dream actions, 69 produced visible transitions on both versions. R53C was faster on 55, tied on 8 and slower on 6. The blackout after victory at Lizard Rock lasted 120 calls on R53C and 107 on stock. The two battles paid different rewards.</p>
-</div>
-
-<div class=box id="chart"><div class=tools>
+<main>
+<div class=box id="chart" tabindex="-1"><div class=tools>
 <div class=toolhead><h2>Performance chart</h2><span id=total aria-live=polite></span></div>
 <div class=pills id=views role=group aria-label="Metric groups"></div>
 <div class=toolsrow>
@@ -64,6 +95,11 @@ nav a{padding:4px 0;text-underline-offset:4px}
 <div id=out></div>
 <noscript><p style="padding:18px">The 27 comparisons below follow the video. <a href="R53C_Classic_Type_vs_PS1.csv">Get all 692 measurements as a CSV</a> or enable JavaScript to search and filter them.</p><table><thead><tr><th>Measurement</th><th></th><th>Stock</th><th>R53C</th><th>Unit</th></tr></thead><tbody><tr><td>Open Party<small>All three portraits</small></td><td></td><td>127</td><td>8</td><td>calls</td></tr><tr><td>Open Status<small>Profile text</small></td><td></td><td>97</td><td>9</td><td>calls</td></tr><tr><td>Switch to Kid<small>Profile text</small></td><td></td><td>126</td><td>7</td><td>calls</td></tr><tr><td>Switch to Irenes<small>Profile text</small></td><td></td><td>125</td><td>8</td><td>calls</td></tr><tr><td>Exit Status<small>Party menu</small></td><td></td><td>80</td><td>6</td><td>calls</td></tr><tr><td>Reopen Party<small>After Status</small></td><td></td><td>104</td><td>8</td><td>calls</td></tr><tr><td>Elements<small>Menu ready</small></td><td></td><td>33</td><td>7</td><td>calls</td></tr><tr><td>Exit Elements<small>Party menu</small></td><td></td><td>35</td><td>5</td><td>calls</td></tr><tr><td>Equipment<small>Menu ready</small></td><td></td><td>33</td><td>7</td><td>calls</td></tr><tr><td>Kid’s equipment<small>Menu ready</small></td><td></td><td>33</td><td>6</td><td>calls</td></tr><tr><td>Irenes’ equipment<small>Menu ready</small></td><td></td><td>33</td><td>6</td><td>calls</td></tr><tr><td>Items<small>Menu ready</small></td><td></td><td>43</td><td>6</td><td>calls</td></tr><tr><td>Customize<small>Menu ready</small></td><td></td><td>33</td><td>6</td><td>calls</td></tr><tr><td>Exit Customize<small>Party menu</small></td><td></td><td>63</td><td>5</td><td>calls</td></tr><tr><td>Reopen Party<small>After Customize</small></td><td></td><td>127</td><td>7</td><td>calls</td></tr><tr><td>Save / Load<small>Menu ready</small></td><td></td><td>34</td><td>6</td><td>calls</td></tr><tr><td>Back to the field<small>Field fade-in</small></td><td></td><td>21</td><td>9</td><td>calls</td></tr><tr><td>Fort Dragonia<small>Field fade-in</small></td><td></td><td>215</td><td>141</td><td>calls</td></tr><tr><td>Fort Dragonia return<small>Field fade-in</small></td><td></td><td>228</td><td>153</td><td>calls</td></tr><tr><td>Serge’s room<small>Party visible</small></td><td></td><td>99</td><td>7</td><td>calls</td></tr><tr><td>Serge’s house<small>Field fade-in</small></td><td></td><td>187</td><td>112</td><td>calls</td></tr><tr><td>Arni Village<small>Field fade-in</small></td><td></td><td>218</td><td>151</td><td>calls</td></tr><tr><td>Party in Arni<small>Party visible</small></td><td></td><td>88</td><td>7</td><td>calls</td></tr><tr><td>World map<small>Field fade-in</small></td><td></td><td>212</td><td>144</td><td>calls</td></tr><tr><td>Lizard Rock<small>Field fade-in</small></td><td></td><td>201</td><td>139</td><td>calls</td></tr><tr><td>On arrival<small>Party visible</small></td><td></td><td>100</td><td>12</td><td>calls</td></tr><tr><td>After battle<small>Party visible</small></td><td></td><td>97</td><td>49</td><td>calls</td></tr></tbody></table></noscript>
 </div>
+<div class=ribbon>
+<p><strong>Classic Type at 240p.</strong> All six Party commands use 5 px letters, the original PS1 spacing and a gold highlight. <a href="Party_Menu_PS1_Comparison.html">Compare the six commands up close</a> or replay the selection sequence at 0:04.</p>
+<p><strong>Beyond the highlights.</strong> Of 82 opening-dream actions, 69 produced visible transitions on both versions. R53C was faster on 55, tied on 8 and slower on 6. The blackout after victory at Lizard Rock lasted 120 calls on R53C and 107 on stock. The two battles paid different rewards.</p>
+</div>
+
 <div class=more>
 <article class=box><h3>When does Party appear?</h3><p>In the opening dream, the first visible Party frame appears after 98 calls on stock and 8 on R53C. The stable menu takes 127 and 8 calls respectively. These waits start at the scripted Triangle press.</p><p>Stock waits 23 extra calls at the title screen so both runs start with Serge, Kid and Irenes. The menu inputs then match.</p><p>On a separate Disc 1 boot, the earliest successful press tested at call 4,594 takes 100 → 85 calls. Pressing at 4,977 leaves more time to preload and takes 97 → 8.</p></article>
 <article class=box><h3>How menu timing works</h3><p>The button press is call zero. The timer stops at the first of two consecutive pictures matching pixels that stay fixed over the last 24 calls. The test ignores the clock. Status checks the text panel and selected member while the character model moves.</p><p>Black frames already count toward the wait. The total for six submenu entries excludes Party and the character selection prompts.</p></article>

@@ -1,32 +1,29 @@
-# Chrono Cross: Another Resolution
+# Chrono Cross · Another Resolution
 
-**Another Resolution redraws Chrono Cross’s interlaced PlayStation menus in native 240p.** That reduces text shimmer on a PVM and avoids the display resync some scalers need on the converted menu paths. The patch also improves menu text spacing and makes many repeat menu loads faster. Display resync and in-game loading are separate improvements.
+**R52 First Light** is a 2 MB test release for both U.S. PlayStation discs. It redraws menus in native 240p, keeping small text steady on a CRT and avoiding the switch to 480i that can make a scaler briefly lose the picture. R52 also starts loading Party earlier in Arni Village and on one return from battle at Lizard Rock.
 
-## R51 D42a test build
+[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the 60-second comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r52/R52_First_Light_vs_PS1.html)
 
-[Download D42a for both U.S. discs](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Installation](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [ZIP checksum](docs/another-resolution-r51-d42a.zip.sha256)
+## Stock PS1 vs. R52
 
-D42a uses six-pixel lettering for all six Party options and retains the D41a first battle fix. Start with the two clean U.S. BINs. The archive includes macOS and Windows launchers, an offline browser patcher and standalone BPS files. Use 2 MB and keep a memory card backup.
+The reel shows 15 synchronized comparisons from U.S. Disc 1 at normal speed. Both versions ran in PCSX-ReARMed with 2 MB of RAM. Times count emulator calls, roughly 60 per second, and exclude any delay from a display or scaler.
 
-[View the D42a Party menu](docs/r51-d42a-party.png)
+| Load | Stock PS1 | R52 |
+| --- | ---: | ---: |
+| Party with all three portraits | 127 | 8 |
+| Status profile | 97 | 9 |
+| Return from Status to Party | 80 | 6 |
+| Six submenu entries combined | 273 | 41 |
+| Enter Lizard Rock | 201 | 139 |
+| Open Party after battle at Lizard Rock | 97 | 49 |
 
-Both patch engines reproduced the verified disc hashes. Disc 1 passed the opening dream battle and 12 rapid shoulder-button tests in PCSX-ReARMed. Some taps were missed. Rapid field exits can still exceed nine frames. Disc 2 reached the disc prompt. Native macOS, MiSTer and Disc 2 gameplay remain unverified.
+The six submenu entries took **85% less time** in total. One post-battle blackout lasted longer, rising from 107 to 120 calls. The natural late-game disc swap, original PlayStation hardware and MiSTer remain unverified.
 
-## Earlier beta · 1.5 R50
+## Install both discs
 
-[Download R50 Beta: both U.S. disc patches](https://pxpxpxp.github.io/chrono-cross-another-resolution/another-resolution-1.5-r50.zip) · [Watch stock PS1 vs. R50 at standard 2 MB](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Direct MP4](https://pxpxpxp.github.io/chrono-cross-another-resolution/ps1-vs-r50.mp4) · [Project site](https://pxpxpxp.github.io/chrono-cross-another-resolution/)
-
-The ZIP contains a BPS patch and CUE for each U.S. disc, an M3U playlist, verification tools and test data. In the video, exiting Status takes **6 frames on R50 versus 80 on stock PS1**. Reopening Party after Status takes **7 frames versus 107**. The two Disc 1 runs use identical inputs and different third party members.
-
-In 20 consecutive Fort Dragonia cycles on PCSX-ReARMed with 2 MB, Status exits took 6–8 frames and reopens took 7–9. The test alternated character switches and used 16- and 30-frame gaps before reopening. The ZIP includes the measurements and additional replay tests.
-
-**Beta scope:** Disc 1 gameplay was tested in software emulation. Disc 2 gameplay, MiSTer, and original PlayStation hardware are not verified. The comparisons do not establish that every 480i switch is gone.
-
-## Install
-
-1. Back up your memory card. Start with clean U.S. single-track MODE2/2352 BINs: Disc 1 CRC32 `A07898CC`; Disc 2 CRC32 `C7F6AB73`.
-2. Apply each BPS to its matching clean disc. Do not stack patches. Name each output BIN exactly as specified in its included CUE.
-3. Boot the CUE or the included M3U at standard 2 MB. Load your in-game save rather than an old emulator save state.
+1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R52_First_Light.zip.sha256), then extract the entire kit. Keep both disc folders beside `R52.m3u`. Allow 1.6 GB of free space.
+2. Apply each BPS patch to its matching clean U.S. BIN. Save `R52-D1.bin` and `R52-D2.bin` beside their respective CUE files. The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the included Python 3.8+ installers.
+3. Boot `R52.m3u` or `R52-D1/R52-D1.cue` at 2 MB. Start fresh or load an in-game save. Older emulator states can restore code from a previous build.
 
 <details>
 <summary>Development archive and rebuild notes</summary>
@@ -60,3 +57,4 @@ Read `docs/RESUME.md` before building. Do not run historical scripts indiscrimin
 ## Attribution
 
 This is an unofficial fan project. See [third-party notices](THIRD_PARTY_NOTICES.md) for credits.
+

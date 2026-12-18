@@ -2,7 +2,7 @@
 
 **Another Resolution** is a fan patch for the U.S. PlayStation release of *Chrono Cross*. It keeps the picture in 240p when you open a menu and speeds up menu and room transitions. The download covers both discs.
 
-[Download R53E with the offline installer](https://github.com/pxpxpxp/chrono-cross-another-resolution/releases/download/R53E/Chrono_Cross_Another_Resolution_R53E.zip) · [Watch the two-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Installation guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [SHA-256](docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256)
+[Download the patch and offline installer](https://github.com/pxpxpxp/chrono-cross-another-resolution/releases/download/R53E/Chrono_Cross_Another_Resolution_R53E.zip) · [Watch the one-minute comparison](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Installation guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [SHA-256](docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256)
 
 ## Why 240p?
 
@@ -12,9 +12,9 @@ The patch redraws the menus at 240p. You can move from the field to a character�
 
 ## How much faster is it?
 
-[![Watch the original and patched game side by side](docs/reference/poster-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
+[![Watch the original and patched game side by side](docs/film/wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
 
-In the side-by-side comparison, opening six submenus took **41 frames combined**, down from 273. That’s about 3.9 seconds saved across six selections. The reel shows 27 examples at normal speed.
+In the side-by-side comparison, opening six submenus took **41 frames combined**, down from 273. That’s about 3.9 seconds saved across six selections. The one-minute movie shows 12 comparisons at normal speed. [Select a timing](https://pxpxpxp.github.io/chrono-cross-another-resolution/#compare) to see any of the 27 examples in the full reel.
 
 | Load | Stock PS1 | Patched |
 | --- | ---: | ---: |
@@ -26,7 +26,7 @@ In the side-by-side comparison, opening six submenus took **41 frames combined**
 | Enter Lizard Rock | 201 | 139 |
 | Open Party after battle at Lizard Rock | 97 | 49 |
 
-These reference timings come from U.S. Disc 1 in PCSX-ReARMed with 2 MB of RAM. Each frame represents one emulator call, roughly 60 per second. The measurements exclude display and scaler delays. Timing varies by scene and when you press the button.
+These reference timings come from U.S. Disc 1 in PCSX-ReARMed with 2 MB of RAM. Each frame represents one emulator call, roughly 60 per second. The measurements exclude display and scaler delays. Timing varies by scene and when you press the button. A Party reopen after Status took 8 frames in the filmed example with a 30-frame interval. Reopening 10 frames after returning to the field in a separate post-battle test took 94–97 frames across 47 attempts.
 
 [Explore all 692 measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/reference/Comparison.html#chart) · [Compare the six Party commands](https://pxpxpxp.github.io/chrono-cross-another-resolution/reference/Party_Menu_PS1_Comparison.html)
 

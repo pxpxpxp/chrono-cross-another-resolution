@@ -1,63 +1,90 @@
 (() => {
   "use strict";
   const player = document.getElementById("reel");
-  const clips = Array.from(document.querySelectorAll("a[data-time]")).sort((a,b) => +a.dataset.time - +b.dataset.time);
-  const narrow = window.matchMedia("(max-width: 620px) and (orientation:portrait)");
-  function format(portrait) {
-    player.classList.toggle("portrait", portrait);
-    player.parentElement.classList.toggle("vertical", portrait);
-    player.classList.toggle("landscape", !portrait);
-    player.poster = new URL("poster-" + (portrait ? "mobile" : "wide") + ".webp", player.querySelector("source").src).href;
-    player.width = portrait ? 900 : 1600;
-    player.height = portrait ? 1600 : 900;
-  }
-  // Browsers that ignore the media attribute select the first source on every screen.
-  const usePortrait = narrow.matches;
-  const preferred = player.querySelectorAll("source")[usePortrait ? 0 : 1].src;
-  if (player.currentSrc !== preferred) player.src = preferred;
-  format(usePortrait);
-  player.addEventListener("loadedmetadata", () => format(player.videoHeight > player.videoWidth));
-  if (!clips.length) return;
-  let active = null;
+  const vertical = window.matchMedia("(max-width: 620px) and (orientation:portrait)").matches;
+  const buttons = [...document.querySelectorAll("[data-cut]")];
+  const quick = [...document.querySelectorAll("[data-start]")];
+  const clips = [...document.querySelectorAll("a[data-time]")];
+  const links = [...quick,...clips];
+  const films = {
+    short: ["film/wide.mp4", "film/portrait.mp4", "film/chapters.vtt", "film/highlights.vtt"],
+    full: ["reference/comparison-wide.mp4", "reference/comparison-mobile.mp4", "reference/chapters.vtt", "reference/captions-120.vtt"]
+  };
+  let current = "";
+  const timeOf = a => Number(a.dataset.time ?? a.dataset.start);
   function highlight() {
-    const at = player.currentTime;
-    const link = at >= 116 ? null : clips.filter(c => Number(c.dataset.time) <= at).pop();
-    if (active === link) return;
-    if (active) active.removeAttribute("aria-current");
-    active = link;
-    if (link) link.setAttribute("aria-current", "true");
+    const t = player.currentTime;
+    const full = current === "full";
+    const selected = t >= (full ? 116 : 56.5) ? null :
+      (full ? clips : quick).filter(a => timeOf(a) <= t).pop();
+    for (const a of links) {
+      if (selected === a) a.setAttribute("aria-current","true");
+      else a.removeAttribute("aria-current");
+    }
   }
-  function start(at) {
-    if (player.error || !player.canPlayType("video/mp4")) return false;
-    player.currentTime = at;
-    player.play().catch(() => {});
-    player.scrollIntoView({block:"center"});
+  function choose(cut, time, play) {
+    if (current !== cut) {
+      const full = cut === "full";
+      const files = films[cut];
+      const src = new URL(files[vertical ? 1 : 0], document.baseURI).href;
+      const keepCaptions = player.textTracks[1]?.mode === "showing";
+      current = cut;
+      player.classList.toggle("portrait", vertical);
+      player.classList.toggle("landscape", !vertical);
+      player.parentElement.classList.toggle("vertical", vertical);
+      player.width = vertical ? 900 : 1600;
+      player.height = vertical ? 1600 : 900;
+      player.poster = full ? "reference/poster-" + (vertical ? "mobile" : "wide") + ".webp"
+                           : "film/" + (vertical ? "portrait" : "wide") + ".webp";
+      player.setAttribute("aria-label","Chrono Cross on PS1 and Another Resolution, " +
+        (full ? "all 27 comparisons" : "one-minute highlights"));
+      for (const button of buttons) {
+        if (button.dataset.cut === current) button.setAttribute("aria-current","true");
+        else button.removeAttribute("aria-current");
+      }
+      document.querySelector(".jump").hidden = full;
+      document.getElementById("download-label").textContent = full ? "Download full comparison" : "Download highlights";
+      ["wide-dl","phone-dl"].forEach((id,i) => {
+        const a = document.getElementById(id);
+        a.href = files[i];
+        a.download = "Chrono_Cross_PS1_vs_Another_Resolution" + (full ? "_Full" : "") + (i ? "_Portrait" : "") + ".mp4";
+      });
+      player.querySelectorAll("track").forEach((track,i) => {
+        if (track.getAttribute("src") !== files[i+2]) track.src = files[i+2];
+      });
+      if ((player.src || player.currentSrc) !== src) {
+        player.src = src;
+        player.load();
+      }
+      if (keepCaptions) player.textTracks[1].mode = "showing";
+    }
+    if (time || play) player.currentTime = time;
+    if (play) player.play().catch(() => {});
     highlight();
-    return true;
   }
+  function activate(link,cut,t) {
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !player.canPlayType("video/mp4")) return;
+      event.preventDefault();
+      choose(cut,t,true);
+      player.scrollIntoView({block:"center"});
+    });
+  }
+  buttons.forEach(b => activate(b,b.dataset.cut,0));
+  clips.forEach(a => activate(a,"full",timeOf(a)));
+  quick.forEach(a => activate(a,"short",timeOf(a)));
+  activate(document.querySelector(".watch"),"short",0);
   player.addEventListener("timeupdate", highlight);
   player.addEventListener("seeked", highlight);
-  clips.forEach(link => link.addEventListener("click", event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    if (start(Number(link.dataset.time))) event.preventDefault();
-  }));
-  document.querySelector(".watch").addEventListener("click", event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    if (start(0)) event.preventDefault();
-  });
-  const manual = document.getElementById("manual");
-  function reveal() {
-    if (location.hash === "#manual") manual.open = true;
+  function deepLink() {
+    if (location.hash === "#manual") document.getElementById("manual").open = true;
+    if (location.hash === "#lettering" || location.hash === "#full") {
+      const full = location.hash === "#full";
+      choose(full ? "full" : "short", full ? 0 : 7, false);
+      player.scrollIntoView({block:"center"});
+    }
   }
-  function seekDetail() {
-    if (location.hash !== "#lettering") return;
-    player.currentTime = 4;
-    player.scrollIntoView({block:"center"});
-    highlight();
-  }
-  if (player.readyState) seekDetail();
-  else player.addEventListener("loadedmetadata", seekDetail, {once:true});
-  window.addEventListener("hashchange", seekDetail);
-  reveal();
-  window.addEventListener("hashchange", reveal);
+  choose("short",0,false);
+  deepLink();
+  window.addEventListener("hashchange", deepLink);
 })();

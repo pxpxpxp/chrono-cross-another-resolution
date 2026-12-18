@@ -1,0 +1,42 @@
+name: Refresh R53E release materials
+on:
+  push:
+    branches: [main]
+    paths: ['docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'pxpxpxp/chrono-cross-another-resolution' && github.event.before == 'c48e348dc5bee28f31461f8f8df8741d6f70c222'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Assemble the R53E kit from the Pages files
+        shell: bash
+        run: |
+          set -euo pipefail
+          kit="Chrono_Cross_Another_Resolution_R53E.zip"
+          for part in 0 1 2; do
+            curl --fail --silent --show-error --retry 4 \
+              "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/docs/r53e/r53e-782d54c4.part$part" >> "$kit"
+          done
+          echo "782d54c47c2721aac6827bc0adbad57912a90e61a4c6faa7d7a041b089c7ed6b  $kit" > "$kit.sha256"
+          sha256sum --check "$kit.sha256"
+          unzip -t "$kit"
+      - name: Publish the verified kit and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          kit="Chrono_Cross_Another_Resolution_R53E.zip"
+          existing=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/R53E" --jq '.assets[] | select(.name=="Chrono_Cross_Another_Resolution_R53E.zip") | .digest')
+          test "$existing" = "sha256:9689b0daaf62d4dde85112642b6a366ea932789e25d8a5c698afa99f6427d489"
+          gh release upload R53E "$kit" "$kit.sha256" --repo "$GITHUB_REPOSITORY" --clobber
+          gh release edit R53E --repo "$GITHUB_REPOSITORY" --latest --notes-file - <<'NOTES'
+          **MiSTer PSX hardware confirmed.** R53E fixes the freeze at the end of the Fort Dragonia introduction, including when the controller is idle. The opening passed with the standard CPU, normal CD speed and 2 MB RAM.
+
+          Download **Chrono_Cross_Another_Resolution_R53E.zip** and open the included offline HTML installer. Use your own U.S. Disc 1 and Disc 2 BIN files. The kit also includes BPS patches, Python installers and CUE files.
+
+          Cold boot `R53E-D1/R53E-D1.cue`. Start fresh or use an in-game save. A full playthrough, the late-game disc change and original PlayStation hardware remain unverified.
+
+          [Installation guide and comparison footage](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · No game or BIOS included.
+          NOTES

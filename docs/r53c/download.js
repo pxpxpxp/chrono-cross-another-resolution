@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const name = "Chrono_Cross_Another_Resolution_R53C.zip";
-  const digest = "7a61161faea0fc360c493673f7f44b35c6593599bb24ebe97b0ab2181fdc60e8";
+  const digest = "47c5eef12eefb9a1cca919a6244407629fc8a552550cb1f3e9ff3581961e3917";
   const buttons = document.querySelectorAll("a[data-kit]");
   const notices = document.querySelectorAll("[data-progress]");
   const manual = document.querySelector("details#manual");
@@ -26,14 +26,15 @@
       if (!window.crypto?.subtle || !window.fetch || !window.AbortController ||
           !URL.createObjectURL || !("download" in button)) throw new Error();
       failure = "The download was interrupted.";
-      status("Downloading both disc patches…");
+      status("Downloading the offline installer and both patches…");
       controller = new AbortController();
       timeout = setTimeout(() => controller.abort(), 120000);
-      const parts = await Promise.all([0, 1].map(async index => {
-        const response = await fetch("r53c/r53c-7a61161f.part" + index, {signal: controller.signal});
+      const sizes = [6710539, 6710539, 6710537];
+      const parts = await Promise.all(sizes.map(async (size, index) => {
+        const response = await fetch("r53c/r53c-47c5eef1.part" + index, {signal: controller.signal});
         if (!response.ok) throw new Error();
         const bytes = await response.arrayBuffer();
-        if (bytes.byteLength !== [6647618, 6647618][index]) throw new Error();
+        if (bytes.byteLength !== size) throw new Error();
         return bytes;
       }));
       status("Checking the ZIP…");

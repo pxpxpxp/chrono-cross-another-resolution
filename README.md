@@ -32,9 +32,13 @@ The six submenu entries took **85% less time** in total. One post-battle blackou
 
 ## Install both discs
 
-1. Back up your saves and check the [ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C.zip.sha256), then extract the entire kit. Keep both disc folders beside `R53C.m3u`. Allow 1.6 GB of free space.
-2. Apply each BPS patch to its matching clean U.S. BIN. Save `R53C-D1.bin` and `R53C-D2.bin` beside their respective CUE files. The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the included Python 3.8+ installers.
-3. Boot `R53C.m3u` or `R53C-D1/R53C-D1.cue` at 2 MB. Start fresh or load an in-game save. Older emulator states can restore code from a previous build.
+The [R53C ZIP](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) includes an offline HTML installer, BPS patches and Python installers. [Check the ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C.zip.sha256) and back up your saves.
+
+1. Extract the kit, then open `Chrono_Cross_Another_Resolution_R53C_Installer.html` locally in a desktop browser. Allow about 5 GB of free space for both discs.
+2. Select your clean U.S. single-track MODE2/2352 BIN files. Click **Build patched ZIP** and then **Save R53C.zip**. Both files stay on your computer.
+3. Extract the new `R53C.zip` into a separate folder. Keep the two disc folders beside `R53C.m3u` and open the playlist or `R53C-D1/R53C-D1.cue` with 2 MB of RAM. Start fresh or load an in-game save.
+
+The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the BPS and Python options.
 
 [Compare all six commands](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/Party_Menu_PS1_Comparison.html) · [Previous build · R53 Fine Line](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53-fine-line.html)
 

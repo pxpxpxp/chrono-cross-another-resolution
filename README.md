@@ -2,7 +2,7 @@
 
 **Latest build · R53E** &nbsp; | &nbsp; **MiSTer PSX confirmed** &nbsp; | &nbsp; U.S. Disc 1 + Disc 2 · 2 MB RAM
 
-[Download R53E with the offline installer](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Installation guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [SHA-256](docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256)
+[Download R53E with the offline installer](https://github.com/pxpxpxp/chrono-cross-another-resolution/releases/download/R53E/Chrono_Cross_Another_Resolution_R53E.zip) · [Release notes](https://github.com/pxpxpxp/chrono-cross-another-resolution/releases/tag/R53E) · [Installation guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [SHA-256](docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256)
 
 Another Resolution keeps the menus of *Chrono Cross* in 240p and speeds up menu and room transitions. **R53E fixes the freeze at the end of the Fort Dragonia introduction.** In R53C, the music could keep playing while the game stopped responding, even with no controller input.
 

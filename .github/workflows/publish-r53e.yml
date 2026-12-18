@@ -1,0 +1,42 @@
+name: Publish Another Resolution R53E
+on:
+  push:
+    branches: [main]
+    paths: ['docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'pxpxpxp/chrono-cross-another-resolution' && github.event.before == 'e55daf78df30f5429541033f7a53ae53c7f160d9'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Assemble the original R53E kit from the Pages files
+        shell: bash
+        run: |
+          set -euo pipefail
+          kit="Chrono_Cross_Another_Resolution_R53E.zip"
+          for part in 0 1 2; do
+            curl --fail --silent --show-error --retry 4 \
+              "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/docs/r53e/r53e-9689b0da.part$part" >> "$kit"
+          done
+          echo "9689b0daaf62d4dde85112642b6a366ea932789e25d8a5c698afa99f6427d489  $kit" > "$kit.sha256"
+          sha256sum --check "$kit.sha256"
+          unzip -t "$kit"
+      - name: Publish the verified kit and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          kit="Chrono_Cross_Another_Resolution_R53E.zip"
+          gh release create R53E "$kit" "$kit.sha256" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Another Resolution R53E · Fort Dragonia fix" \
+            --notes-file - <<'NOTES'
+          **Confirmed on MiSTer PSX.** R53E fixes the freeze at the end of the Fort Dragonia introduction that could occur with no controller input. The opening passed with the standard CPU, normal CD speed and 2 MB RAM. This hardware check took place after the kit was packaged.
+
+          Download **Chrono_Cross_Another_Resolution_R53E.zip** below and open the included offline HTML installer. It accepts clean U.S. BIN files or an R53C installation. Both discs are supported. The standalone BPS and Python installers require clean U.S. images.
+
+          Cold boot `R53E-D1/R53E-D1.cue` and use an in-game save or start fresh. Loading an R53C save state can restore the freeze. A full playthrough, the late-game disc change and original PlayStation hardware remain unverified.
+
+          [Installation guide and comparison footage](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · No game or BIOS included.
+          NOTES

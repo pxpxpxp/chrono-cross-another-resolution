@@ -1,8 +1,27 @@
 # Chrono Cross · Another Resolution
 
-**Another Resolution** is a fan patch for both U.S. PlayStation discs of *Chrono Cross*. It redraws menus in native 240p and shortens the wait for menus and room changes. R53C is a 2 MB test release with new 5 px Party lettering based on the original menu.
+**Latest build · R53E** &nbsp; | &nbsp; **MiSTer PSX confirmed** &nbsp; | &nbsp; U.S. Disc 1 + Disc 2 · 2 MB RAM
 
-[Download the two-disc kit](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Watch the reel](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase) · [Explore all 692 measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_vs_PS1.html#chart)
+[Download R53E with the offline installer](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) · [Installation guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) · [SHA-256](docs/Chrono_Cross_Another_Resolution_R53E.zip.sha256)
+
+Another Resolution keeps the menus of *Chrono Cross* in 240p and speeds up menu and room transitions. **R53E fixes the freeze at the end of the Fort Dragonia introduction.** In R53C, the music could keep playing while the game stopped responding, even with no controller input.
+
+The opening passed on MiSTer PSX with the standard CPU, normal CD speed and 2 MB RAM. This confirmation came after packaging, so the original ZIP still lists the hardware check as pending.
+
+## Install or upgrade
+
+1. Back up your saves and extract the kit. Open `Chrono_Cross_Another_Resolution_R53E_Installer.html` locally in a desktop browser. Allow about 5 GB of free space for both discs.
+2. Select clean U.S. or R53C single-track MODE2/2352 BINs. Choose **Build patched ZIP**, then **Save R53E.zip** for both discs. You can also build Disc 1 alone to try the opening. The separate BPS and Python options require clean U.S. BINs.
+3. Extract the result into a new folder. Cold boot `R53E-D1/R53E-D1.cue` or use `R53E.m3u` on players that support playlists. Start fresh or load an in-game save. A save state from R53C can bring back the freeze.
+4. Use R53E on both discs before the story asks you to change discs. Load `R53E-D2.cue` at the prompt.
+
+## What changed in R53E
+
+A background Party menu read could run a misaligned load in a MIPS jump delay slot. R53E moves that load out of the delay slot and separates it from the comparison that uses the result. The patch changes four instructions in sector 228 of each disc. Menu preloading, controller behavior and 5 px Party lettering are unchanged.
+
+Beetle PSX with OpenBIOS reproduced the R53C freeze. R53E passed the intro, idle, movement, first room change, Party and Status checks. PCSX-ReARMed also passed repeated room changes and the Disc 2 New Game prompt followed by loading Disc 1. Original PlayStation hardware, the natural late-game swap and a full playthrough remain unverified.
+
+[Previous build · R53C](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c.html) · [R53 Fine Line archive](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53-fine-line.html)
 
 ## Why 240p?
 
@@ -10,7 +29,7 @@ The original game switches from 240p to 480i when you open Party or Equipment. T
 
 Another Resolution keeps the converted menus in 240p. Emulator captures show Party and Equipment at 512 × 240, Save / Load at 640 × 240 and the field at 320 × 240. The load times below exclude any delay from the scaler or display.
 
-## Two-minute comparison
+## R53C comparison footage
 
 [![R53C and stock PS1](docs/r53c/poster-r53c-wide.webp)](https://pxpxpxp.github.io/chrono-cross-another-resolution/#showcase)
 
@@ -28,19 +47,9 @@ The reel shows 27 synchronized comparisons from U.S. Disc 1 at normal speed. [Se
 | Enter Lizard Rock | 201 | 139 |
 | Open Party after battle at Lizard Rock | 97 | 49 |
 
-The six submenu entries took **85% less time** in total. One post-battle blackout lasted longer, rising from 107 to 120 calls. The two runs ended with different rewards. The natural late-game disc swap, original PlayStation hardware and MiSTer remain unverified.
+The six submenu entries took **85% less time** in total. One post-battle blackout lasted longer, rising from 107 to 120 calls. The two runs ended with different rewards. These timings and captures are from R53C. R53E has not been timed separately.
 
-## Install both discs
-
-The [R53C ZIP](https://pxpxpxp.github.io/chrono-cross-another-resolution/#builds) includes an offline HTML installer, BPS patches and Python installers. [Check the ZIP checksum](docs/Chrono_Cross_Another_Resolution_R53C.zip.sha256) and back up your saves.
-
-1. Extract the kit, then open `Chrono_Cross_Another_Resolution_R53C_Installer.html` locally in a desktop browser. Allow about 5 GB of free space for both discs.
-2. Select your clean U.S. single-track MODE2/2352 BIN files. Click **Build patched ZIP** and then **Save R53C.zip**. Both files stay on your computer.
-3. Extract the new `R53C.zip` into a separate folder. Keep the two disc folders beside `R53C.m3u` and open the playlist or `R53C-D1/R53C-D1.cue` with 2 MB of RAM. Start fresh or load an in-game save.
-
-The [install guide](https://pxpxpxp.github.io/chrono-cross-another-resolution/#install) also covers the BPS and Python options.
-
-[Compare all six commands](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/Party_Menu_PS1_Comparison.html) · [Previous build · R53 Fine Line](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53-fine-line.html)
+[Explore all 692 R53C measurements](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/R53C_vs_PS1.html#chart) · [Compare all six Party commands](https://pxpxpxp.github.io/chrono-cross-another-resolution/r53c/Party_Menu_PS1_Comparison.html)
 
 <details>
 <summary>Development archive and rebuild notes</summary>

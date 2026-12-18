@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const name = "Chrono_Cross_Another_Resolution_R53E.zip";
-  const digest = "782d54c47c2721aac6827bc0adbad57912a90e61a4c6faa7d7a041b089c7ed6b";
+  const digest = "98f57794cd0a8872e5379f4d6b340441f46d5ad40d1dd91d8470940d4980b205";
   const buttons = document.querySelectorAll("a[data-kit]");
   const notices = document.querySelectorAll("[data-progress]");
   const manual = document.querySelector("details#manual");
@@ -29,9 +29,9 @@
       status("Downloading the offline installer and both patches…");
       controller = new AbortController();
       timeout = setTimeout(() => controller.abort(), 120000);
-      const sizes = [6711083, 6711083, 6711081];
+      const sizes = [6710849, 6710849, 6710847];
       const parts = await Promise.all(sizes.map(async (size, index) => {
-        const response = await fetch("r53e/r53e-782d54c4.part" + index, {signal: controller.signal});
+        const response = await fetch("r53e/r53e-98f57794.part" + index, {signal: controller.signal});
         if (!response.ok) throw new Error();
         const bytes = await response.arrayBuffer();
         if (bytes.byteLength !== size) throw new Error();
